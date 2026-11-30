@@ -1,0 +1,14 @@
+{
+  "initialization": "upstream",
+  "initial_checkpoint_sha256": "fdfe793c9472c1e8209b834e8a63159498ee86a5a8d9bc4b09331a5e6e53276e",
+  "baseline_reference": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_mixed_losses_20261111/cases/bce_edge",
+  "producers": {
+    "hrnet": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/hrnet_median_oof_20261031",
+    "unet2d": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/unet2d_median_oof_20261108"
+  },
+  "existing_oof_authorized": true,
+  "loss": "bce_edge",
+  "epochs": 30,
+  "patience": 6,
+  "learning_rate": 0.0000225
+}

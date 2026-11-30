@@ -1,0 +1,49 @@
+{
+  "refined": {
+    "iou": 0.707980300108334,
+    "precision": 0.8240234224792129,
+    "recall": 0.8340903100225066,
+    "gtc": 0.28496239678151697,
+    "ap": 0.3424187823315173,
+    "ar": 0.4160574631903652,
+    "patches": 482,
+    "valid_pixels": 7120106,
+    "tp": 2303644,
+    "fp": 491961,
+    "fn": 458220,
+    "gtc_weighted": 796642.3012543927,
+    "prediction_area": 2795605.0,
+    "target_objects4": 23572,
+    "ap_sum": 165.04585308379134,
+    "ar_sum": 200.53969725775602,
+    "predicted_objects8": 17929,
+    "target_objects8": 20363,
+    "boundary_iou": 0.734739705057037,
+    "by_size": {
+      "all": {
+        "ap50": 0.3424187823315173,
+        "ar50": 0.4160574631903652
+      },
+      "small": {
+        "ap50": 0.336245756500557,
+        "ar50": 0.40897723560162436
+      },
+      "medium": {
+        "ap50": 0.15805670816044262,
+        "ar50": 0.1649723374827109
+      }
+    }
+  },
+  "preservation": {
+    "valid_pixels": 7120106,
+    "changed_valid_pixels": 290739,
+    "fixed_errors": 168798,
+    "introduced_errors": 121941,
+    "net_errors_removed": 46857,
+    "harmful_edit_fraction": 0.4194174156201954,
+    "original_errors": 997038,
+    "remaining_errors": 950181
+  },
+  "source_validation_sha256": "2cd870c894e2e039c78a2af72d4a216140eca69ca10bacf620dfb72321c65128",
+  "source_completion_sha256": "e26d2f89cee364dd905f57561be938c5884928c7074ae08ea96720955d7b8cbf"
+}

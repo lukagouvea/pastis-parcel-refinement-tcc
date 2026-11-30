@@ -1,0 +1,46 @@
+{
+  "status": "completed",
+  "stages_sha256": "b4198cee1955d49ba9630f45f6aa7a6efe276c5ea7f4d84deaa57d8b3dd3439e",
+  "jobs": [
+    {
+      "name": "dice",
+      "status": "completed",
+      "started_at": "2026-11-01T19:57:36.075410+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_delineation_pilot_20261101/logs/01_dice.log",
+      "completed_at": "2026-11-01T20:18:03.193873+00:00"
+    },
+    {
+      "name": "bce_dice",
+      "status": "completed",
+      "started_at": "2026-11-01T20:18:03.195231+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_delineation_pilot_20261101/logs/02_bce_dice.log",
+      "completed_at": "2026-11-01T20:38:37.564750+00:00"
+    },
+    {
+      "name": "bce_boundary",
+      "status": "completed",
+      "started_at": "2026-11-01T20:38:37.567017+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_delineation_pilot_20261101/logs/03_bce_boundary.log",
+      "completed_at": "2026-11-01T20:59:14.769396+00:00"
+    },
+    {
+      "name": "bce_boundary_dice",
+      "status": "completed",
+      "started_at": "2026-11-01T20:59:14.771401+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_delineation_pilot_20261101/logs/04_bce_boundary_dice.log",
+      "completed_at": "2026-11-01T21:18:02.974364+00:00"
+    },
+    {
+      "name": "bce_edge",
+      "status": "completed",
+      "started_at": "2026-11-01T21:18:02.976615+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_delineation_pilot_20261101/logs/05_bce_edge.log",
+      "completed_at": "2026-11-01T21:36:38.907790+00:00"
+    }
+  ],
+  "created_at": "2026-11-01T19:40:47.910772+00:00",
+  "pid": 2115,
+  "updated_at": "2026-11-01T21:18:02.976630+00:00",
+  "current_stage": "bce_edge",
+  "completed_at": "2026-11-01T21:36:38.909588+00:00"
+}

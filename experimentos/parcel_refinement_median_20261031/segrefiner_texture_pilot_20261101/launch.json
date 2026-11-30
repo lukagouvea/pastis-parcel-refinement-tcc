@@ -1,0 +1,12 @@
+{
+  "requested_at": "2026-11-01T17:25:47.323727+00:00",
+  "container": "pastis-median-campaign",
+  "tensorboard": "http://localhost:6007",
+  "tensorboard_prefix": "texture_pilot",
+  "initial_estimate_minutes": [
+    50,
+    60
+  ],
+  "test_evaluated": false,
+  "long_training_automatic": false
+}

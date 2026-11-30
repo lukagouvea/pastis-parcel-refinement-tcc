@@ -1,0 +1,37 @@
+{
+  "counts": {
+    "train": 1455,
+    "val": 482,
+    "test": 496
+  },
+  "cases": [
+    {
+      "name": "control",
+      "weight": 0.0
+    },
+    {
+      "name": "preserve_025",
+      "weight": 0.25
+    },
+    {
+      "name": "preserve_05",
+      "weight": 0.5
+    },
+    {
+      "name": "preserve_1",
+      "weight": 1.0
+    }
+  ],
+  "maximum_epochs": 10,
+  "patience": 3,
+  "samples_per_epoch": 7275,
+  "source_counts": {
+    "unet2d_oof": 5820,
+    "synthetic_strong": 1455
+  },
+  "retention_minimum": 0.9,
+  "selection": "min_new_errors_subject_to_correction_retention_and_nonregression_iou_boundary_ap",
+  "test_evaluated": false,
+  "automatic_test": "one validation winner only, or cached baseline reuse",
+  "independent_outer_test": false
+}

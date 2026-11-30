@@ -1,0 +1,10 @@
+{
+  "identical_split_manifest_to_tanimoto": true,
+  "train_patches": 1455,
+  "val_subset_patches": 64,
+  "val_full_patches": 482,
+  "test_arrays_accessed": false,
+  "cpu_tests_passed": 64,
+  "review": "No remaining concrete important defects; direct trial guard fixed",
+  "gpu_preflight": "queued after previous pilot"
+}

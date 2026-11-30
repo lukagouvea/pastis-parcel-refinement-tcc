@@ -1,0 +1,109 @@
+[
+  {
+    "name": "preflight",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_preservation_unet_oof80_20261110/code/scripts/run_cascade_preservation.py",
+      "preflight",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_preservation_unet_oof80_20261110"
+    ]
+  },
+  {
+    "name": "baseline",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_preservation_unet_oof80_20261110/code/scripts/run_cascade_preservation.py",
+      "baseline",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_preservation_unet_oof80_20261110"
+    ]
+  },
+  {
+    "name": "trial_control",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_preservation_unet_oof80_20261110/code/scripts/run_cascade_preservation.py",
+      "trial",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_preservation_unet_oof80_20261110",
+      "--case",
+      "control"
+    ]
+  },
+  {
+    "name": "trial_preserve_025",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_preservation_unet_oof80_20261110/code/scripts/run_cascade_preservation.py",
+      "trial",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_preservation_unet_oof80_20261110",
+      "--case",
+      "preserve_025"
+    ]
+  },
+  {
+    "name": "trial_preserve_05",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_preservation_unet_oof80_20261110/code/scripts/run_cascade_preservation.py",
+      "trial",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_preservation_unet_oof80_20261110",
+      "--case",
+      "preserve_05"
+    ]
+  },
+  {
+    "name": "trial_preserve_1",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_preservation_unet_oof80_20261110/code/scripts/run_cascade_preservation.py",
+      "trial",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_preservation_unet_oof80_20261110",
+      "--case",
+      "preserve_1"
+    ]
+  },
+  {
+    "name": "select",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_preservation_unet_oof80_20261110/code/scripts/run_cascade_preservation.py",
+      "select",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_preservation_unet_oof80_20261110"
+    ]
+  },
+  {
+    "name": "test",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_preservation_unet_oof80_20261110/code/scripts/run_cascade_preservation.py",
+      "test",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_preservation_unet_oof80_20261110"
+    ]
+  },
+  {
+    "name": "report",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_preservation_unet_oof80_20261110/code/scripts/run_cascade_preservation.py",
+      "report",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_preservation_unet_oof80_20261110"
+    ]
+  }
+]

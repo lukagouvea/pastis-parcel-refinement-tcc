@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-12",
+  "campaign": "cascade_upstream_oof80_edge_20261112",
+  "ordinary_tests": {"count": 253, "passed": true, "log": "/tmp/upstream80_full_tests.log"},
+  "checkpoint_staging_tests": {"count": 7, "passed": true, "log": "/tmp/upstream80_staging_tests.log"},
+  "independent_review": "No important defects found",
+  "gpu_preflight": {"passed": true, "initialization": "upstream", "synthetic_warm_start_loaded": false, "additional_bands_initially_zero": true, "additional_bands_updated": true},
+  "launch": "detached Docker controller; train, test_hrnet, test_unet2d, report",
+  "initial_stage": "training with epoch-zero validation",
+  "waiting_policy": "No assistant polling while long training runs"
+}

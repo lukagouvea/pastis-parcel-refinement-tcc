@@ -1,0 +1,18 @@
+{
+  "queued_at": "2026-11-01T16:41:05.383692-03:00",
+  "estimated_minutes_after_previous_pilot": [
+    100,
+    125
+  ],
+  "estimated_completion_brt": "2026-11-01 18:35\u201319:00",
+  "gpu_preflight": "deferred until prior pilot completed",
+  "candidates": [
+    "dice",
+    "bce_dice",
+    "bce_boundary",
+    "bce_boundary_dice",
+    "bce_edge"
+  ],
+  "test_evaluated": false,
+  "automatic_long_run": false
+}

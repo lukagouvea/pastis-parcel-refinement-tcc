@@ -29,11 +29,7 @@ sys.path.insert(0, str(ROOT / 'scripts'))
 from fontes_figuras import configurar_fontes
 
 FIGURES = Path(__file__).resolve().parent
-BENCHMARK = ROOT / (
-    "experimentos/experimentos_pastis_refinamento_20261013/"
-    "pastis-refinement/reports/refinement_comparison_20261008/"
-    "scripts/four_metrics.py"
-)
+BENCHMARK = Path(__file__).resolve().parent / "four_metrics.py"  # cópia da implementação usada nos experimentos
 
 INK = "#17242B"
 MUTED = "#47545C"

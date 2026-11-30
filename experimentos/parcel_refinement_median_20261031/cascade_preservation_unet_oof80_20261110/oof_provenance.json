@@ -1,0 +1,11 @@
+{
+  "source": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/unet2d_median_oof_20261108",
+  "source_sha256": "bb4464d230759f8d3335df0a205a2fae7d2cd2a678cdf7a74edb9b94856cf942",
+  "audit_sha256": "3077725131fb5ea4ecd4f6c9d394ccb65e4da85f1d1ff5196c57fb886b08c9d7",
+  "user_instruction": "Use existing OOF dataset; do not regenerate coarses",
+  "indirect_test_fold_dependency": true,
+  "producer_exposure_counts_train_and_val": {
+    "test5_in_producer_train": 1450,
+    "test5_in_producer_validation": 487
+  }
+}

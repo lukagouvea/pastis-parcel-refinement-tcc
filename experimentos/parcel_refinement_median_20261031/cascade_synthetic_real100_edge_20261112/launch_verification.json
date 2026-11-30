@@ -1,0 +1,10 @@
+{
+  "date": "2026-11-12",
+  "campaign": "cascade_synthetic_real100_edge_20261112",
+  "tests": {"ordinary": 257, "checkpoint_staging": 7, "all_passed": true},
+  "independent_review": "No important defects found",
+  "source_protocol": "Same synthetic BCE epoch43 checkpoint as previous best mixed BCE+Edge",
+  "fine_tuning": {"loss": "bce_edge", "real_fraction": 1.0, "synthetic_fraction": 0.0, "real_producer_probability": {"hrnet": 0.5, "unet2d": 0.5}, "presentations_per_patch": 5},
+  "splits": {"train": [1,2,3], "validation": [4], "test": [5]},
+  "waiting_policy": "Detached queue; no assistant polling during long training"
+}

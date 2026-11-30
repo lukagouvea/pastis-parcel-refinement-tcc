@@ -22,6 +22,7 @@ sobre a mediana temporal de dez bandas Sentinel-2 do PASTIS.
 | `reports/` | Relatórios intermediários das campanhas |
 | `docs/historico/` | Diários de cada experimento, na ordem em que foram feitos (inclui variantes descartadas) |
 | `docker/` | Ambiente com versões fixadas |
+| `reproducao/` | Preparação do layout de dados e conferência dos pesos (SHA256) |
 | `third_party/` | Upstreams externos fixados por commit, com patches |
 
 O código de `parcel_*/` evoluiu durante o trabalho. **Para reproduzir um resultado
@@ -37,10 +38,12 @@ Pasta-base: `experimentos/parcel_refinement_median_20261031/`.
 | Produtor HRNet + OCR (máscaras OOF) | `hrnet_median_oof_20261031` | `code/scripts/run_hrnet.py` |
 | Produtor U-Net 2D (máscaras OOF) | `unet2d_median_oof_20261108` | `code/scripts/run_unet2d.py` |
 | Produtor NeuroFuser CNN (Exp. II) | `neurofuser_cnn_123_4_5_20261115` (fold 1), `neurofuser_cnn_cross_validation_20261115` (folds 2–5) | `code/scripts/run_neurofuser_cnn.py`, `code/scripts/run_neurofuser_cv.py` |
-| CascadePSP | `cascade_mixed_losses_20261111` (fold 1), `cascade_cross_validation_80_20_20261112` (folds 2–5) | `code/scripts/run_cascade_mixed_losses.py`, `code/scripts/run_cascade_cross_validation.py` (na pasta da validação cruzada) |
+| CascadePSP | `cascade_mixed_losses_20261111` (fold 1), `cascade_cross_validation_80_20_20261112` (folds 2–5) | fold 1: código de `cascade_hrnet_unet_oof80_strong20_20261110` (ver `experimentos/README.md`); folds 2–5: `code/scripts/run_cascade_cross_validation.py` |
 | SegRefiner | `segrefiner_cross_validation_80_20_20261124` | `launch.sh {prepare\|verify\|run}` |
-| SAMRefiner++ HyperFree-H | `hyperfree_lora_cross_validation_20261128` | `launch.sh` |
-| SAMRefiner++ HyperFree-B | `hyperfree_base_lora_cross_validation_20261129` | `launch.sh` |
+| SAMRefiner++ HyperFree-B (resultado principal) | `hyperfree_base_lora_cross_validation_20261129` | `launch.sh` |
+| SAMRefiner++ HyperFree-H (ablação LoRA Base × Huge) | `hyperfree_lora_cross_validation_20261128` | `launch.sh` |
+| Ablações do CascadePSP (fold 1) | `cascade_mixed_losses_20261111`, `cascade_preservation_unet_oof80_20261110`, `cascade_synthetic_real100_edge_20261112`, `cascade_upstream_oof80_edge_20261112` | ver `README.md` de cada campanha |
+| Triagens curtas do SegRefiner | `segrefiner_texture_pilot_20261101`, `segrefiner_tanimoto_pilot_20261101`, `segrefiner_delineation_pilot_20261101` | ver `docs/historico/SEGREFINER_*_PILOT.md` |
 
 As demais pastas em `experimentos/` são campanhas anteriores cujo código é
 importado pelas campanhas acima (cada `code/` congelado pode carregar o `code/`
@@ -150,11 +153,10 @@ função auxiliar com prefixo `test_`, não um teste.
 
 ### 6. Tabelas e figuras do TCC
 
-Os scripts em `analise_tcc/scripts/parcelas/` leem as avaliações das campanhas
-e geram `analise_tcc/tabelas/parcelas/` (métricas por patch, por fold,
-estatística pareada por blocos espaciais e tabelas LaTeX). As tabelas já
-geradas estão versionadas, incluindo `por_patch.csv` com as métricas de cada
-patch, para conferência sem reexecutar as campanhas.
+Ver [`analise_tcc/README.md`](analise_tcc/README.md): qual script gera cada
+tabela e figura do texto, ordem de execução e lacunas conhecidas. As tabelas e
+as figuras finais estão versionadas, incluindo `por_patch.csv` com as métricas
+de cada patch, para conferência sem reexecutar as campanhas.
 
 ## O que não está no repositório
 

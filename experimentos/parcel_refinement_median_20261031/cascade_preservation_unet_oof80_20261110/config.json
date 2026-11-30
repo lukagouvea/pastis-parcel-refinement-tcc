@@ -1,0 +1,104 @@
+{
+  "request": {
+    "source_run": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/unet_oof80_strong20_refiners_20261109",
+    "warm_sha256": "3de85e125ec346a5c275eff19b5b643958a35c59775357dbac18f97a14110dcf",
+    "cases": [
+      {
+        "name": "control",
+        "weight": 0.0
+      },
+      {
+        "name": "preserve_025",
+        "weight": 0.25
+      },
+      {
+        "name": "preserve_05",
+        "weight": 0.5
+      },
+      {
+        "name": "preserve_1",
+        "weight": 1.0
+      }
+    ],
+    "epochs": 10,
+    "patience": 3,
+    "retention": 0.9,
+    "margin": 0.25,
+    "learning_rate": 1e-05
+  },
+  "base_config": {
+    "initial_checkpoint": "/workspace/CascadePSP/weights/cascadepsp_pretrained.pth",
+    "image_channels": 10,
+    "synthetic_repeats": 1,
+    "synthetic_generator": "aggressive_compositions_v1",
+    "synthetic_identity_probability": 0.0,
+    "epochs": 10,
+    "early_stopping": true,
+    "seed": 42,
+    "device": "cuda",
+    "amp": true,
+    "cpu_threads": 4,
+    "batch_size": 4,
+    "learning_rate": 1e-05,
+    "weight_decay": 0.0001,
+    "grad_clip": 1.0,
+    "min_delta": 0.0001,
+    "boundary_tolerance_pixels": 2,
+    "tensorboard_images": 4,
+    "coarse_run": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/unet2d_median_oof_20261108",
+    "synthetic_policy": {
+      "iou_band": [
+        0.2,
+        0.55
+      ],
+      "empty_fp_band": [
+        0.15,
+        0.4
+      ],
+      "max_attempts": 32,
+      "strength_range": [
+        0.55,
+        1.0
+      ]
+    },
+    "temporal_mode": "median",
+    "model_size": 256,
+    "pad_width": 20,
+    "warm_start": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/unet_oof80_strong20_refiners_20261109/training/cascade/best_model.pth",
+    "patience": 3,
+    "training_source": "oof",
+    "mixed_coarse_ratio": {
+      "unet2d_oof": 0.8,
+      "synthetic_strong": 0.2
+    },
+    "selection_source": "fold4_preservation_constraints",
+    "presentations_per_patch": 5,
+    "name": "cascade_preservation",
+    "validation_source": "real_oof"
+  },
+  "cases": [
+    {
+      "name": "control",
+      "weight": 0.0
+    },
+    {
+      "name": "preserve_025",
+      "weight": 0.25
+    },
+    {
+      "name": "preserve_05",
+      "weight": 0.5
+    },
+    {
+      "name": "preserve_1",
+      "weight": 1.0
+    }
+  ],
+  "retention": 0.9,
+  "margin": 0.25,
+  "coarse_run": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/unet2d_median_oof_20261108",
+  "source_run": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/unet_oof80_strong20_refiners_20261109",
+  "existing_oof_authorized": true,
+  "indirect_test_fold_dependency": true,
+  "independent_outer_test": false
+}

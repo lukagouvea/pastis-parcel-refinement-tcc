@@ -1,0 +1,32 @@
+{
+  "started_at": "2026-11-01T17:25:55.194095+00:00",
+  "stages_sha256": "e6bf8451141b4fa1e1d0b9003d8ed58f31ad96a88c193298be18c510bed37a71",
+  "jobs": [
+    {
+      "name": "texture_5",
+      "status": "completed",
+      "started_at": "2026-11-01T17:25:55.194151+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_texture_pilot_20261101/logs/01_texture_5.log",
+      "completed_at": "2026-11-01T17:44:38.953106+00:00"
+    },
+    {
+      "name": "texture_1",
+      "status": "completed",
+      "started_at": "2026-11-01T17:44:38.954232+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_texture_pilot_20261101/logs/02_texture_1.log",
+      "completed_at": "2026-11-01T18:03:07.906972+00:00"
+    },
+    {
+      "name": "texture_0",
+      "status": "completed",
+      "started_at": "2026-11-01T18:03:07.910934+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_texture_pilot_20261101/logs/03_texture_0.log",
+      "completed_at": "2026-11-01T18:21:41.885128+00:00"
+    }
+  ],
+  "status": "completed",
+  "pid": 1424,
+  "updated_at": "2026-11-01T18:03:07.911097+00:00",
+  "current_stage": "texture_0",
+  "completed_at": "2026-11-01T18:21:41.887992+00:00"
+}

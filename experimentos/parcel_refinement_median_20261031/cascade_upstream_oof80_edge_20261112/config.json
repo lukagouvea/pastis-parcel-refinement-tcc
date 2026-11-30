@@ -1,0 +1,88 @@
+{
+  "request": {
+    "initialization": "upstream",
+    "initial_checkpoint_sha256": "fdfe793c9472c1e8209b834e8a63159498ee86a5a8d9bc4b09331a5e6e53276e",
+    "baseline_reference": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_mixed_losses_20261111/cases/bce_edge",
+    "producers": {
+      "hrnet": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/hrnet_median_oof_20261031",
+      "unet2d": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/unet2d_median_oof_20261108"
+    },
+    "existing_oof_authorized": true,
+    "loss": "bce_edge",
+    "epochs": 30,
+    "patience": 6,
+    "learning_rate": 2.25e-05
+  },
+  "training": {
+    "initial_checkpoint": "/workspace/CascadePSP/weights/cascadepsp_pretrained.pth",
+    "image_channels": 10,
+    "synthetic_repeats": 1,
+    "synthetic_generator": "aggressive_compositions_v1",
+    "synthetic_identity_probability": 0.0,
+    "epochs": 30,
+    "early_stopping": true,
+    "seed": 42,
+    "device": "cuda",
+    "amp": true,
+    "cpu_threads": 4,
+    "batch_size": 4,
+    "learning_rate": 2.25e-05,
+    "weight_decay": 0.0001,
+    "grad_clip": 1.0,
+    "min_delta": 0.0001,
+    "boundary_tolerance_pixels": 2,
+    "tensorboard_images": 4,
+    "coarse_run": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/unet2d_median_oof_20261108",
+    "synthetic_policy": {
+      "iou_band": [
+        0.2,
+        0.55
+      ],
+      "empty_fp_band": [
+        0.15,
+        0.4
+      ],
+      "max_attempts": 32,
+      "strength_range": [
+        0.55,
+        1.0
+      ]
+    },
+    "temporal_mode": "median",
+    "model_size": 256,
+    "pad_width": 20,
+    "warm_start": null,
+    "producers": {
+      "hrnet": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/hrnet_median_oof_20261031",
+      "unet2d": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/unet2d_median_oof_20261108"
+    },
+    "name": "cascade_hrnet_unet_oof80_strong20_bce_edge_upstream",
+    "loss": "bce_edge",
+    "patience": 6,
+    "training_source": "mixed_producer_oof",
+    "selection_source": "mean_geometry_both_producers_fold4",
+    "validation_source": "both_real_oof",
+    "presentations_per_patch": 5,
+    "mixed_coarse_ratio": {
+      "real": 0.8,
+      "synthetic_strong": 0.2
+    },
+    "conditional_real_producer_probability": {
+      "hrnet": 0.5,
+      "unet2d": 0.5
+    },
+    "initialization": "upstream"
+  },
+  "producers": {
+    "hrnet": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/hrnet_median_oof_20261031",
+    "unet2d": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/unet2d_median_oof_20261108"
+  },
+  "existing_oof_authorized": true,
+  "indirect_test_fold_dependency": true,
+  "independent_outer_test": false,
+  "selection_metric": "mean_geometry_both_producers",
+  "mixture_ratio": {
+    "real": 0.8,
+    "synthetic_strong": 0.2
+  }
+}

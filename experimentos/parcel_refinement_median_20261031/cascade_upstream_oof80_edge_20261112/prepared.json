@@ -1,0 +1,26 @@
+{
+  "counts": {
+    "train": 1455,
+    "val": 482,
+    "test": 496
+  },
+  "samples_per_epoch": 7275,
+  "source_counts_per_epoch": {
+    "real": 5820,
+    "synthetic_strong": 1455
+  },
+  "conditional_producer_probability": {
+    "hrnet": 0.5,
+    "unet2d": 0.5
+  },
+  "maximum_epochs": 30,
+  "patience": 6,
+  "warm_start_synthetic_epoch": null,
+  "initialization": "upstream",
+  "synthetic_pretraining_used": false,
+  "existing_oof_reused": true,
+  "new_producers_trained": false,
+  "test_evaluated": false,
+  "indirect_test_fold_dependency": true,
+  "independent_outer_test": false
+}

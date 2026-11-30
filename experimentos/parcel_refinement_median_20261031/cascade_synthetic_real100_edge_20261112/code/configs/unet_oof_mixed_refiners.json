@@ -1,0 +1,10 @@
+{
+  "unet_source": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/unet2d_median_oof_20261108",
+  "cascade_source": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_agnostic_v2_60_20261109",
+  "segrefiner_source": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_agnostic_v2_60_20261107",
+  "existing_oof_authorized": true,
+  "indirect_test_fold_dependency": true,
+  "epochs": 30,
+  "patience": 6,
+  "learning_rates": {"cascade": 0.0000225, "segrefiner": 0.000001}
+}

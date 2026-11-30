@@ -1,0 +1,5 @@
+{
+  "source": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/unet_oof80_strong20_refiners_20261109/test/cascade",
+  "summary_sha256": "7d929c89e997a3511ee1c2ef49c0904601c6400493909aa2a5f36961d53d4109",
+  "completion_sha256": "3858774fcff2fabe1315ccf4112df1f6fb95c4c48234ee7c1ace81d562edd2dc"
+}

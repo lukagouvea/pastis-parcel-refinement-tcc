@@ -1,0 +1,74 @@
+{
+  "started_at": "2026-11-10T14:05:39.466597+00:00",
+  "stages_sha256": "191cbb7d2ac5855d195bab45a6c9f73cc33f0fd4157c472079a7a57463471f92",
+  "jobs": [
+    {
+      "name": "preflight",
+      "status": "completed",
+      "started_at": "2026-11-10T14:05:39.466638+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_preservation_unet_oof80_20261110/logs/01_preflight.log",
+      "completed_at": "2026-11-10T14:05:47.430776+00:00"
+    },
+    {
+      "name": "baseline",
+      "status": "completed",
+      "started_at": "2026-11-10T14:05:47.431823+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_preservation_unet_oof80_20261110/logs/02_baseline.log",
+      "completed_at": "2026-11-10T14:05:58.709110+00:00"
+    },
+    {
+      "name": "trial_control",
+      "status": "completed",
+      "started_at": "2026-11-10T14:05:58.710202+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_preservation_unet_oof80_20261110/logs/03_trial_control.log",
+      "completed_at": "2026-11-10T14:21:59.225874+00:00"
+    },
+    {
+      "name": "trial_preserve_025",
+      "status": "completed",
+      "started_at": "2026-11-10T14:21:59.226948+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_preservation_unet_oof80_20261110/logs/04_trial_preserve_025.log",
+      "completed_at": "2026-11-10T14:38:05.678305+00:00"
+    },
+    {
+      "name": "trial_preserve_05",
+      "status": "completed",
+      "started_at": "2026-11-10T14:38:05.681404+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_preservation_unet_oof80_20261110/logs/05_trial_preserve_05.log",
+      "completed_at": "2026-11-10T14:54:18.778377+00:00"
+    },
+    {
+      "name": "trial_preserve_1",
+      "status": "completed",
+      "started_at": "2026-11-10T14:54:18.780359+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_preservation_unet_oof80_20261110/logs/06_trial_preserve_1.log",
+      "completed_at": "2026-11-10T15:10:38.675097+00:00"
+    },
+    {
+      "name": "select",
+      "status": "completed",
+      "started_at": "2026-11-10T15:10:38.678144+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_preservation_unet_oof80_20261110/logs/07_select.log",
+      "completed_at": "2026-11-10T15:11:41.484110+00:00"
+    },
+    {
+      "name": "test",
+      "status": "completed",
+      "started_at": "2026-11-10T15:11:41.487169+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_preservation_unet_oof80_20261110/logs/08_test.log",
+      "completed_at": "2026-11-10T15:13:23.081393+00:00"
+    },
+    {
+      "name": "report",
+      "status": "completed",
+      "started_at": "2026-11-10T15:13:23.083010+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_preservation_unet_oof80_20261110/logs/09_report.log",
+      "completed_at": "2026-11-10T15:15:47.620923+00:00"
+    }
+  ],
+  "status": "completed",
+  "pid": 2655,
+  "updated_at": "2026-11-10T15:13:23.083018+00:00",
+  "current_stage": "report",
+  "completed_at": "2026-11-10T15:15:47.622512+00:00"
+}

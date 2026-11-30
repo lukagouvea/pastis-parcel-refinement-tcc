@@ -1,0 +1,13 @@
+{
+  "created_at": "2026-11-01T17:25:01.734370+00:00",
+  "weights": [
+    5.0,
+    1.0,
+    0.0
+  ],
+  "epochs_per_candidate": 3,
+  "train_patches": 1455,
+  "subset_validation_patches": 64,
+  "full_validation_patches": 482,
+  "test_evaluated": false
+}

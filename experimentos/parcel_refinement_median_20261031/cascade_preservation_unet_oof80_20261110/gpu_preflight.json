@@ -1,0 +1,34 @@
+{
+  "valid": true,
+  "finite": true,
+  "zero_lambda_exact_bce": true,
+  "warm_start_verified": true,
+  "source_sha256": "e20e0df1517b0fc8fc5ea559eac693ce9ed9bb5c7a9c3cbddc5e74bc8e45a201",
+  "sources": [
+    "unet2d_oof",
+    "unet2d_oof",
+    "synthetic_strong",
+    "unet2d_oof"
+  ],
+  "head_update_l1": 0.0003202110528945923,
+  "extra_band_updates": [
+    0.03135356307029724,
+    0.0313577875494957,
+    0.03135666251182556,
+    0.031357742846012115,
+    0.0313575454056263,
+    0.031356193125247955,
+    0.03135686740279198
+  ],
+  "optimization": {
+    "loss": 0.5386809706687927,
+    "base_bce": 0.49297985434532166,
+    "preservation_penalty": 0.045701105147600174,
+    "updates": 1,
+    "skipped_steps": 0,
+    "seconds": 0.7821658109896816
+  },
+  "batch_seconds": 0.7875466469849925,
+  "validation_patch_seconds": 0.11982692699530162,
+  "peak_memory_gib": 1.4571661949157715
+}
