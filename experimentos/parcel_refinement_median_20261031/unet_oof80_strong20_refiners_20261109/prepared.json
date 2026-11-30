@@ -1,0 +1,25 @@
+{
+  "counts": {
+    "train": 1455,
+    "val": 482,
+    "test": 496
+  },
+  "source_counts_per_epoch": {
+    "unet2d_oof": 5820,
+    "synthetic_strong": 1455
+  },
+  "samples_per_epoch": 7275,
+  "epochs": 30,
+  "patience": 6,
+  "test_evaluated": false,
+  "existing_oof_reused": true,
+  "new_producers_trained": false,
+  "severity_audit": {
+    "patches": 64,
+    "mean_iou": 0.4175576596957138,
+    "accepted": 64,
+    "fallbacks": 0
+  },
+  "indirect_test_fold_dependency": true,
+  "independent_outer_test": false
+}

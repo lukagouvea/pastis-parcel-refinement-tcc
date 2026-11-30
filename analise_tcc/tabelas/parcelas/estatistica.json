@@ -1,0 +1,31 @@
+{
+ "reamostras": 10000,
+ "semente": 20261125,
+ "numpy": "1.26.4",
+ "unidade": "célula de 25 km",
+ "modo": "area",
+ "unidades_por_estrato": {
+  "t30uxv": 21,
+  "t31tfj": 24,
+  "t31tfm": 25,
+  "t32ulu": 24
+ },
+ "origens": [
+  "hrnet",
+  "unet2d",
+  "neurofuser_cnn"
+ ],
+ "metodos_completos": [
+  "cascadepsp",
+  "segrefiner",
+  "samrefiner_pp_hf",
+  "segrefiner_pretrain",
+  "samrefiner_hf_base",
+  "samrefiner_hf",
+  "samrefiner_pp_hf_gt"
+ ],
+ "metodos_incompletos": [],
+ "comparacoes": 42,
+ "intervalo": "percentis 2,5 e 97,5 da média dos ganhos por fold; individual, sem correção",
+ "sinal": "ganho positivo = melhora; GTC com sinal invertido"
+}

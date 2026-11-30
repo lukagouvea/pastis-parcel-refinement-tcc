@@ -1,0 +1,8 @@
+{
+  "epoch": 18,
+  "best_epoch": 1,
+  "best_score": 0.7266337939485024,
+  "stage": "late_encoder",
+  "action": "stop",
+  "updated_at": 1793552011.8532374
+}

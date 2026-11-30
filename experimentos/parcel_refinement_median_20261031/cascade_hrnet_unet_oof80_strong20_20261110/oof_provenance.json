@@ -1,0 +1,35 @@
+{
+  "user_instruction": "Reuse existing OOF; do not regenerate producers",
+  "source_sha256": {
+    "hrnet": "a9428c260e04c7bb830826585510a63787d9f680abb84e7eea00b21fcaaeeaa8",
+    "unet2d": "bb4464d230759f8d3335df0a205a2fae7d2cd2a678cdf7a74edb9b94856cf942"
+  },
+  "producer_checkpoints_sha256": {
+    "hrnet": {
+      "1": "628db1d0a95c89e2993de4c16664f9046757a81bad44e11eceb943d855e6fd60",
+      "2": "80e1872b83791cc778c310a48ed724c01f9b55d4c8e9159aa2092531c665b154",
+      "3": "27fbd7f313501995d1a79ac3f9ff80738ffdb572add6eee7abda57eb1e63b41a",
+      "4": "69a8e7b94942be7e3eda8d3cace097af930eb22fc40ec3a2573da5d7985c4d66",
+      "5": "4e6f7c7e045d857e857f506c4291512599b117f5648fbeac6e3fda2f185f2072"
+    },
+    "unet2d": {
+      "1": "0c69f2676d4de9588dd9915fef2286a3187e081e7d13a4574100fad4d42344ab",
+      "2": "e3d3e4352bc7db65fe6e11e0be41dbb7a9decbbcdbfe51aeb1755bc5ab7c7883",
+      "3": "aca0caa11bdce7e66e2cbbc3e3153efa664ab1ec68dca64395a5cc41057154f9",
+      "4": "2a572facc9000a42417ad606f3305b59cc9593f3097fc06d3f0f90673d745a28",
+      "5": "5b385b7fba3bb2ab3434f9089368e9be862a87c5479655c1a643db67ad4fe6d4"
+    }
+  },
+  "train_val_exposures": {
+    "hrnet": {
+      "test5_in_producer_train": 1450,
+      "test5_in_producer_validation": 487
+    },
+    "unet2d": {
+      "test5_in_producer_train": 1450,
+      "test5_in_producer_validation": 487
+    }
+  },
+  "indirect_test_fold_dependency": true,
+  "independent_outer_test": false
+}

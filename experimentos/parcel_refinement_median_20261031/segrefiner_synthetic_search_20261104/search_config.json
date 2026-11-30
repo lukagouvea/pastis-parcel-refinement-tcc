@@ -1,0 +1,93 @@
+{
+  "source_training_run": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_oof_20261103/synthetic",
+  "image_channels": [
+    3,
+    10
+  ],
+  "learning_rates": {
+    "adamw": [
+      1e-05,
+      3e-06,
+      3e-05
+    ],
+    "sgd": [
+      0.001,
+      0.003,
+      0.01
+    ]
+  },
+  "epochs_per_candidate": 3,
+  "validation_subset_size": 64,
+  "requested_settings": {
+    "source_training_run": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_oof_20261103/synthetic",
+    "image_channels": [
+      3,
+      10
+    ],
+    "learning_rates": {
+      "adamw": [
+        1e-05,
+        3e-06,
+        3e-05
+      ],
+      "sgd": [
+        0.001,
+        0.003,
+        0.01
+      ]
+    },
+    "epochs_per_candidate": 3,
+    "validation_subset_size": 64
+  },
+  "base_config": {
+    "coarse_run": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/hrnet_median_oof_20261031",
+    "initial_checkpoint": "/workspace/pastis-parcel-refinement/checkpoints/refiners/segrefiner_lr_initial.pth",
+    "splits": {
+      "train": [
+        1,
+        2,
+        3
+      ],
+      "val": [
+        4
+      ],
+      "test": [
+        5
+      ]
+    },
+    "timestamp_index": null,
+    "positive_class": 1,
+    "margin_to_background": true,
+    "ignore_void": true,
+    "area_thr": 0,
+    "empty_coarse": "keep_empty_and_evaluate",
+    "model_size": 256,
+    "pad_width": 20,
+    "epochs": 5,
+    "batch_size": 3,
+    "accumulation_steps": 1,
+    "learning_rate": 1e-05,
+    "encoder_learning_rate": 1e-06,
+    "weight_decay": 0.0,
+    "texture_weight": 0.0,
+    "grad_clip": 1.0,
+    "initial_stage": "decoder",
+    "unfreeze_on_plateau": true,
+    "unfreeze_patience": 5,
+    "min_stage_epochs": 5,
+    "patience": 12,
+    "min_delta": 0.0001,
+    "seed": 42,
+    "num_workers": 0,
+    "cpu_threads": 4,
+    "amp": true,
+    "device": "cuda",
+    "boundary_tolerance_pixels": 2,
+    "tensorboard_images": 4,
+    "max_samples": null,
+    "temporal_mode": "median",
+    "training_source": "synthetic",
+    "synthetic_repeats": 8,
+    "synthetic_identity_probability": 0.1
+  }
+}

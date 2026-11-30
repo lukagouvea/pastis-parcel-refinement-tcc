@@ -1,0 +1,84 @@
+{
+  "root": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_4_full_20261105",
+  "prepared": {
+    "candidate": {
+      "name": "ten_bands_adamw_3em06",
+      "image_channels": 10,
+      "optimizer": "adamw",
+      "learning_rate": 3e-06
+    },
+    "counts": {
+      "train": 1455,
+      "val_full": 482,
+      "test": 496
+    },
+    "synthetic_masks_per_patch": 4,
+    "presentations_per_mask": 1,
+    "training_samples_per_epoch": 5820,
+    "batches_per_epoch": 1940,
+    "max_epochs": 30,
+    "patience": 6,
+    "test_evaluated": false
+  },
+  "launch": {
+    "pid": 12616,
+    "started_at": "2026-11-05T19:42:19.548402+00:00",
+    "root": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_4_full_20261105",
+    "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_4_full_20261105/logs/controller.log"
+  },
+  "source_provenance_sha256": "054e8db1e9d1538e1bcbc0cff88551a92deccfdfe3ee9c8234acd390af509c66",
+  "cpu_tests_passed": 174,
+  "gpu_preflight": {
+    "valid": true,
+    "finite": true,
+    "parameter_update_l1": 0.0034559292253106833,
+    "extra_band_updates": [
+      0.0034549846313893795,
+      0.0034556942991912365,
+      0.0034555005840957165,
+      0.0034552724100649357,
+      0.0034556768368929625,
+      0.003455416765064001,
+      0.0034554912708699703
+    ],
+    "original_buffers_unchanged": true,
+    "peak_memory_gib": 5.151853561401367
+  },
+  "pipeline_status_at_capture": {
+    "started_at": "2026-11-05T19:42:35.149557+00:00",
+    "stages_sha256": "21475a74e0f06556de76e5e895ee28f2031699e7b908cbbff75910f0f877a5c6",
+    "jobs": [
+      {
+        "name": "validation_coarses",
+        "status": "completed",
+        "started_at": "2026-11-05T19:42:35.149608+00:00",
+        "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_4_full_20261105/logs/01_validation_coarses.log",
+        "completed_at": "2026-11-05T19:43:01.890975+00:00"
+      },
+      {
+        "name": "preflight",
+        "status": "completed",
+        "started_at": "2026-11-05T19:43:01.891941+00:00",
+        "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_4_full_20261105/logs/02_preflight.log",
+        "completed_at": "2026-11-05T19:43:22.013974+00:00"
+      },
+      {
+        "name": "full",
+        "status": "running",
+        "started_at": "2026-11-05T19:43:22.015045+00:00",
+        "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_4_full_20261105/logs/03_full.log"
+      },
+      {
+        "name": "test",
+        "status": "queued"
+      }
+    ],
+    "status": "running",
+    "pid": 12616,
+    "updated_at": "2026-11-05T19:43:22.015058+00:00",
+    "current_stage": "full"
+  },
+  "last_training_log_at_capture": "validation epoch=0 patch=32/482 elapsed=28.6s\n",
+  "test_evaluated": false,
+  "captured_at": "2026-11-05T19:44:20.124062+00:00"
+}

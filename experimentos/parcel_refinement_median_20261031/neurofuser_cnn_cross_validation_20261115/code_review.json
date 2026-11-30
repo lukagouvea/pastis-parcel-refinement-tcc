@@ -1,0 +1,16 @@
+{
+  "review": "Focused independent read-only review",
+  "critical": 0,
+  "important": 0,
+  "reviewed": [
+    "rotated split wiring",
+    "matching Cascade checkpoints",
+    "train-only normalization",
+    "validation-IoU selection",
+    "read-only split1 reuse",
+    "OOF provenance",
+    "paired sample-SD aggregation",
+    "controller recovery"
+  ],
+  "created_at": "2026-11-15T21:27:41.714012+00:00"
+}

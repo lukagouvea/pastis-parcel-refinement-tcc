@@ -1,0 +1,82 @@
+{
+  "candidates": [
+    {
+      "name": "rgb_adamw_1em05",
+      "image_channels": 3,
+      "optimizer": "adamw",
+      "learning_rate": 1e-05
+    },
+    {
+      "name": "ten_bands_adamw_1em05",
+      "image_channels": 10,
+      "optimizer": "adamw",
+      "learning_rate": 1e-05
+    },
+    {
+      "name": "rgb_adamw_3em06",
+      "image_channels": 3,
+      "optimizer": "adamw",
+      "learning_rate": 3e-06
+    },
+    {
+      "name": "ten_bands_adamw_3em06",
+      "image_channels": 10,
+      "optimizer": "adamw",
+      "learning_rate": 3e-06
+    },
+    {
+      "name": "rgb_adamw_3em05",
+      "image_channels": 3,
+      "optimizer": "adamw",
+      "learning_rate": 3e-05
+    },
+    {
+      "name": "ten_bands_adamw_3em05",
+      "image_channels": 10,
+      "optimizer": "adamw",
+      "learning_rate": 3e-05
+    },
+    {
+      "name": "rgb_sgd_0p001",
+      "image_channels": 3,
+      "optimizer": "sgd",
+      "learning_rate": 0.001
+    },
+    {
+      "name": "ten_bands_sgd_0p001",
+      "image_channels": 10,
+      "optimizer": "sgd",
+      "learning_rate": 0.001
+    },
+    {
+      "name": "rgb_sgd_0p003",
+      "image_channels": 3,
+      "optimizer": "sgd",
+      "learning_rate": 0.003
+    },
+    {
+      "name": "ten_bands_sgd_0p003",
+      "image_channels": 10,
+      "optimizer": "sgd",
+      "learning_rate": 0.003
+    },
+    {
+      "name": "rgb_sgd_0p01",
+      "image_channels": 3,
+      "optimizer": "sgd",
+      "learning_rate": 0.01
+    },
+    {
+      "name": "ten_bands_sgd_0p01",
+      "image_channels": 10,
+      "optimizer": "sgd",
+      "learning_rate": 0.01
+    }
+  ],
+  "epochs_per_candidate": 3,
+  "training_samples_per_epoch": 11640,
+  "train_patches": 1455,
+  "validation_subset_patches": 64,
+  "validation_full_patches": 482,
+  "test_evaluated": false
+}

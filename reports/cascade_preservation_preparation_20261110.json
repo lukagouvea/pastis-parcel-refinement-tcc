@@ -1,0 +1,248 @@
+{
+  "campaign": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_preservation_unet_oof80_20261110",
+  "reported_at": "2026-11-10T14:07:48.805134+00:00",
+  "pipeline": {
+    "started_at": "2026-11-10T14:05:39.466597+00:00",
+    "stages_sha256": "191cbb7d2ac5855d195bab45a6c9f73cc33f0fd4157c472079a7a57463471f92",
+    "jobs": [
+      {
+        "name": "preflight",
+        "status": "completed",
+        "started_at": "2026-11-10T14:05:39.466638+00:00",
+        "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_preservation_unet_oof80_20261110/logs/01_preflight.log",
+        "completed_at": "2026-11-10T14:05:47.430776+00:00"
+      },
+      {
+        "name": "baseline",
+        "status": "completed",
+        "started_at": "2026-11-10T14:05:47.431823+00:00",
+        "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_preservation_unet_oof80_20261110/logs/02_baseline.log",
+        "completed_at": "2026-11-10T14:05:58.709110+00:00"
+      },
+      {
+        "name": "trial_control",
+        "status": "running",
+        "started_at": "2026-11-10T14:05:58.710202+00:00",
+        "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_preservation_unet_oof80_20261110/logs/03_trial_control.log"
+      },
+      {
+        "name": "trial_preserve_025",
+        "status": "queued"
+      },
+      {
+        "name": "trial_preserve_05",
+        "status": "queued"
+      },
+      {
+        "name": "trial_preserve_1",
+        "status": "queued"
+      },
+      {
+        "name": "select",
+        "status": "queued"
+      },
+      {
+        "name": "test",
+        "status": "queued"
+      },
+      {
+        "name": "report",
+        "status": "queued"
+      }
+    ],
+    "status": "running",
+    "pid": 2655,
+    "updated_at": "2026-11-10T14:05:58.710213+00:00",
+    "current_stage": "trial_control"
+  },
+  "prepared": {
+    "counts": {
+      "train": 1455,
+      "val": 482,
+      "test": 496
+    },
+    "cases": [
+      {
+        "name": "control",
+        "weight": 0.0
+      },
+      {
+        "name": "preserve_025",
+        "weight": 0.25
+      },
+      {
+        "name": "preserve_05",
+        "weight": 0.5
+      },
+      {
+        "name": "preserve_1",
+        "weight": 1.0
+      }
+    ],
+    "maximum_epochs": 10,
+    "patience": 3,
+    "samples_per_epoch": 7275,
+    "source_counts": {
+      "unet2d_oof": 5820,
+      "synthetic_strong": 1455
+    },
+    "retention_minimum": 0.9,
+    "selection": "min_new_errors_subject_to_correction_retention_and_nonregression_iou_boundary_ap",
+    "test_evaluated": false,
+    "automatic_test": "one validation winner only, or cached baseline reuse",
+    "independent_outer_test": false
+  },
+  "baseline": {
+    "coarse": {
+      "iou": 0.6997274158899882,
+      "precision": 0.8061824770713508,
+      "recall": 0.8412452604472921,
+      "gtc": 0.31265647211347486,
+      "ap": 0.31260417642315974,
+      "ar": 0.3885124618377242,
+      "patches": 482,
+      "valid_pixels": 7120106,
+      "tp": 2323405,
+      "fp": 558579,
+      "fn": 438459,
+      "gtc_weighted": 901070.9501274808,
+      "prediction_area": 2881984.0,
+      "target_objects4": 23572,
+      "ap_sum": 150.675213035963,
+      "ar_sum": 187.26300660578306,
+      "predicted_objects8": 19745,
+      "target_objects8": 20363,
+      "boundary_iou": 0.7354672746767914,
+      "by_size": {
+        "all": {
+          "ap50": 0.31260417642315974,
+          "ar50": 0.3885124618377242
+        },
+        "small": {
+          "ap50": 0.3078615706328039,
+          "ar50": 0.38120089908111127
+        },
+        "medium": {
+          "ap50": 0.15225910557860764,
+          "ar50": 0.16718533886583678
+        }
+      }
+    },
+    "refined": {
+      "iou": 0.707980300108334,
+      "precision": 0.8240234224792129,
+      "recall": 0.8340903100225066,
+      "gtc": 0.28496239678151697,
+      "ap": 0.3424187823315173,
+      "ar": 0.4160574631903652,
+      "patches": 482,
+      "valid_pixels": 7120106,
+      "tp": 2303644,
+      "fp": 491961,
+      "fn": 458220,
+      "gtc_weighted": 796642.3012543927,
+      "prediction_area": 2795605.0,
+      "target_objects4": 23572,
+      "ap_sum": 165.04585308379134,
+      "ar_sum": 200.53969725775602,
+      "predicted_objects8": 17929,
+      "target_objects8": 20363,
+      "boundary_iou": 0.734739705057037,
+      "by_size": {
+        "all": {
+          "ap50": 0.3424187823315173,
+          "ar50": 0.4160574631903652
+        },
+        "small": {
+          "ap50": 0.336245756500557,
+          "ar50": 0.40897723560162436
+        },
+        "medium": {
+          "ap50": 0.15805670816044262,
+          "ar50": 0.1649723374827109
+        }
+      }
+    },
+    "gains": {
+      "iou": 0.008252884218345802,
+      "recall": -0.007154950424785533,
+      "precision": 0.017840945407862074,
+      "ap": 0.02981460590835755,
+      "ar": 0.027545001352640985,
+      "boundary_iou": -0.0007275696197543979,
+      "gtc_reduction": 0.02769407533195789
+    },
+    "preservation": {
+      "valid_pixels": 7120106,
+      "changed_valid_pixels": 290739,
+      "fixed_errors": 168798,
+      "introduced_errors": 121941,
+      "net_errors_removed": 46857,
+      "original_errors": 997038,
+      "remaining_errors": 950181,
+      "harmful_edit_fraction": 0.4194174156201954
+    },
+    "loss_components": {
+      "loss": 0.3866457362964564,
+      "base_bce": 0.3866457362964564,
+      "preservation_penalty": 0.014655817494139496
+    },
+    "patches": 482,
+    "seconds": 20.543370841012802
+  },
+  "gpu_preflight": {
+    "valid": true,
+    "finite": true,
+    "zero_lambda_exact_bce": true,
+    "warm_start_verified": true,
+    "source_sha256": "e20e0df1517b0fc8fc5ea559eac693ce9ed9bb5c7a9c3cbddc5e74bc8e45a201",
+    "sources": [
+      "unet2d_oof",
+      "unet2d_oof",
+      "synthetic_strong",
+      "unet2d_oof"
+    ],
+    "head_update_l1": 0.0003202110528945923,
+    "extra_band_updates": [
+      0.03135356307029724,
+      0.0313577875494957,
+      0.03135666251182556,
+      0.031357742846012115,
+      0.0313575454056263,
+      0.031356193125247955,
+      0.03135686740279198
+    ],
+    "optimization": {
+      "loss": 0.5386809706687927,
+      "base_bce": 0.49297985434532166,
+      "preservation_penalty": 0.045701105147600174,
+      "updates": 1,
+      "skipped_steps": 0,
+      "seconds": 0.7821658109896816
+    },
+    "batch_seconds": 0.7875466469849925,
+    "validation_patch_seconds": 0.11982692699530162,
+    "peak_memory_gib": 1.4571661949157715
+  },
+  "cpu_tests": {
+    "passed": 235,
+    "ordinary": 228,
+    "ssd_staging": 7
+  },
+  "review": "No remaining Important/Critical findings after per-patch metric audit fix",
+  "source_sha256": "e20e0df1517b0fc8fc5ea559eac693ce9ed9bb5c7a9c3cbddc5e74bc8e45a201",
+  "estimated_total_hours": [
+    1,
+    3.5
+  ],
+  "estimate_basis": "First100training batches15.4s, initial482patch validation19.5s,4cases with3\u201310epochs each; approximate",
+  "indirect_test_fold_dependency": true,
+  "independent_outer_test": false,
+  "post_launch_verify_exit_code": 0,
+  "last_training_lines": [
+    "PRESERVE TRAIN epoch=1 batch=850/1819 loss=0.39470 seconds=128.4",
+    "PRESERVE TRAIN epoch=1 batch=900/1819 loss=0.34527 seconds=136.1",
+    "PRESERVE TRAIN epoch=1 batch=950/1819 loss=0.32823 seconds=143.5",
+    "PRESERVE TRAIN epoch=1 batch=1000/1819 loss=0.31566 seconds=150.9"
+  ]
+}

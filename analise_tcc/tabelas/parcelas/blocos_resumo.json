@@ -1,0 +1,252 @@
+{
+ "tamanho_escolhido_km": 25,
+ "limite_correlacao": 0.02,
+ "regra": "a menor distância da grade candidata a partir da qual a correlação de todas as séries de ganho fica abaixo de 0,02 em todas as faixas seguintes.",
+ "por_tamanho": {
+  "10km": {
+   "celulas": 431,
+   "por_particao": {
+    "1": {
+     "blocos": 266,
+     "patches": 487,
+     "mediana_patches": 2.0,
+     "max_patches": 6
+    },
+    "2": {
+     "blocos": 271,
+     "patches": 494,
+     "mediana_patches": 1.0,
+     "max_patches": 7
+    },
+    "3": {
+     "blocos": 272,
+     "patches": 474,
+     "mediana_patches": 1.0,
+     "max_patches": 8
+    },
+    "4": {
+     "blocos": 286,
+     "patches": 482,
+     "mediana_patches": 1.0,
+     "max_patches": 7
+    },
+    "5": {
+     "blocos": 276,
+     "patches": 496,
+     "mediana_patches": 2.0,
+     "max_patches": 8
+    }
+   }
+  },
+  "15km": {
+   "celulas": 210,
+   "por_particao": {
+    "1": {
+     "blocos": 165,
+     "patches": 487,
+     "mediana_patches": 2.0,
+     "max_patches": 12
+    },
+    "2": {
+     "blocos": 175,
+     "patches": 494,
+     "mediana_patches": 2.0,
+     "max_patches": 9
+    },
+    "3": {
+     "blocos": 178,
+     "patches": 474,
+     "mediana_patches": 2.0,
+     "max_patches": 8
+    },
+    "4": {
+     "blocos": 173,
+     "patches": 482,
+     "mediana_patches": 3.0,
+     "max_patches": 9
+    },
+    "5": {
+     "blocos": 170,
+     "patches": 496,
+     "mediana_patches": 2.0,
+     "max_patches": 12
+    }
+   }
+  },
+  "20km": {
+   "celulas": 133,
+   "por_particao": {
+    "1": {
+     "blocos": 112,
+     "patches": 487,
+     "mediana_patches": 4.0,
+     "max_patches": 11
+    },
+    "2": {
+     "blocos": 118,
+     "patches": 494,
+     "mediana_patches": 3.0,
+     "max_patches": 14
+    },
+    "3": {
+     "blocos": 118,
+     "patches": 474,
+     "mediana_patches": 4.0,
+     "max_patches": 11
+    },
+    "4": {
+     "blocos": 120,
+     "patches": 482,
+     "mediana_patches": 3.0,
+     "max_patches": 17
+    },
+    "5": {
+     "blocos": 112,
+     "patches": 496,
+     "mediana_patches": 4.0,
+     "max_patches": 12
+    }
+   }
+  },
+  "25km": {
+   "celulas": 94,
+   "por_particao": {
+    "1": {
+     "blocos": 84,
+     "patches": 487,
+     "mediana_patches": 5.0,
+     "max_patches": 21
+    },
+    "2": {
+     "blocos": 82,
+     "patches": 494,
+     "mediana_patches": 5.0,
+     "max_patches": 17
+    },
+    "3": {
+     "blocos": 86,
+     "patches": 474,
+     "mediana_patches": 5.5,
+     "max_patches": 16
+    },
+    "4": {
+     "blocos": 84,
+     "patches": 482,
+     "mediana_patches": 6.0,
+     "max_patches": 21
+    },
+    "5": {
+     "blocos": 82,
+     "patches": 496,
+     "mediana_patches": 5.0,
+     "max_patches": 17
+    }
+   }
+  },
+  "30km": {
+   "celulas": 62,
+   "por_particao": {
+    "1": {
+     "blocos": 58,
+     "patches": 487,
+     "mediana_patches": 7.0,
+     "max_patches": 22
+    },
+    "2": {
+     "blocos": 60,
+     "patches": 494,
+     "mediana_patches": 7.0,
+     "max_patches": 22
+    },
+    "3": {
+     "blocos": 60,
+     "patches": 474,
+     "mediana_patches": 8.0,
+     "max_patches": 15
+    },
+    "4": {
+     "blocos": 60,
+     "patches": 482,
+     "mediana_patches": 7.0,
+     "max_patches": 17
+    },
+    "5": {
+     "blocos": 60,
+     "patches": 496,
+     "mediana_patches": 8.0,
+     "max_patches": 20
+    }
+   }
+  },
+  "40km": {
+   "celulas": 35,
+   "por_particao": {
+    "1": {
+     "blocos": 35,
+     "patches": 487,
+     "mediana_patches": 13.0,
+     "max_patches": 29
+    },
+    "2": {
+     "blocos": 35,
+     "patches": 494,
+     "mediana_patches": 13.0,
+     "max_patches": 34
+    },
+    "3": {
+     "blocos": 35,
+     "patches": 474,
+     "mediana_patches": 12.0,
+     "max_patches": 27
+    },
+    "4": {
+     "blocos": 35,
+     "patches": 482,
+     "mediana_patches": 13.0,
+     "max_patches": 30
+    },
+    "5": {
+     "blocos": 34,
+     "patches": 496,
+     "mediana_patches": 14.0,
+     "max_patches": 29
+    }
+   }
+  },
+  "50km": {
+   "celulas": 34,
+   "por_particao": {
+    "1": {
+     "blocos": 31,
+     "patches": 487,
+     "mediana_patches": 10.0,
+     "max_patches": 44
+    },
+    "2": {
+     "blocos": 29,
+     "patches": 494,
+     "mediana_patches": 14.0,
+     "max_patches": 44
+    },
+    "3": {
+     "blocos": 32,
+     "patches": 474,
+     "mediana_patches": 11.5,
+     "max_patches": 43
+    },
+    "4": {
+     "blocos": 31,
+     "patches": 482,
+     "mediana_patches": 12.0,
+     "max_patches": 41
+    },
+    "5": {
+     "blocos": 30,
+     "patches": 496,
+     "mediana_patches": 12.5,
+     "max_patches": 46
+    }
+   }
+  }
+ }
+}

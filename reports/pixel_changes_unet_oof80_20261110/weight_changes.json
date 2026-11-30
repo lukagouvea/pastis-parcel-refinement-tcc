@@ -1,0 +1,46 @@
+{
+  "cascade": {
+    "selected": {
+      "floating_state_values": 67769803,
+      "changed_floating_state_values": 3039829,
+      "changed_state_tensors": 361,
+      "changed_floating_state_pct": 4.485521375943796,
+      "absolute_state_l1_change": 2589.6376497847778,
+      "head_parameter_values": 33,
+      "changed_head_parameters": 33,
+      "head_parameter_l1_change": 0.09804941341280937
+    },
+    "last": {
+      "floating_state_values": 67769803,
+      "changed_floating_state_values": 3039829,
+      "changed_state_tensors": 361,
+      "changed_floating_state_pct": 4.485521375943796,
+      "absolute_state_l1_change": 2745.631267416258,
+      "head_parameter_values": 33,
+      "changed_head_parameters": 33,
+      "head_parameter_l1_change": 0.23150647804141045
+    }
+  },
+  "segrefiner": {
+    "selected": {
+      "floating_state_values": 118612737,
+      "changed_floating_state_values": 0,
+      "changed_state_tensors": 0,
+      "changed_floating_state_pct": 0.0,
+      "absolute_state_l1_change": 0.0,
+      "head_parameter_values": 1409,
+      "changed_head_parameters": 0,
+      "head_parameter_l1_change": 0.0
+    },
+    "last": {
+      "floating_state_values": 118612737,
+      "changed_floating_state_values": 85243155,
+      "changed_state_tensors": 294,
+      "changed_floating_state_pct": 71.86678020927887,
+      "absolute_state_l1_change": 6502.315926534124,
+      "head_parameter_values": 1409,
+      "changed_head_parameters": 1409,
+      "head_parameter_l1_change": 0.3299718517810106
+    }
+  }
+}

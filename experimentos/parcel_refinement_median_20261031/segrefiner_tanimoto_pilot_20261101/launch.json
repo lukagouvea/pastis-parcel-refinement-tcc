@@ -1,0 +1,17 @@
+{
+  "launched_at": "2026-11-01T16:10:40.272075-03:00",
+  "estimated_minutes": [
+    35,
+    45
+  ],
+  "estimated_completion_brt": [
+    "2026-11-01T16:45:40.272075-03:00",
+    "2026-11-01T16:55:40.272075-03:00"
+  ],
+  "candidates": [
+    "bce",
+    "bce_tanimoto"
+  ],
+  "test_evaluated": false,
+  "automatic_long_run": false
+}

@@ -1,0 +1,12 @@
+{
+  "requested_at": "2026-10-31T13:08:13.516680+00:00",
+  "container": "pastis-median-campaign",
+  "tensorboard_url": "http://localhost:6007",
+  "pipeline_log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/pipeline.log",
+  "initial_estimate_hours": [
+    27,
+    35
+  ],
+  "estimate_basis": "previous first-timestamp campaign on the same GPU; refiner early stopping is unknown",
+  "preflight": "all five stages passed on five real patches, independent median equality checked"
+}

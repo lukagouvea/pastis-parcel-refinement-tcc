@@ -1,0 +1,137 @@
+{
+  "created_at": "2026-11-11T21:45:09.862997+00:00",
+  "inputs_sha256": {
+    "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_mixed_losses_20261111/cases/bce_edge/test/hrnet/summary.json": "82f0b91beaf75ac16e00bd8ca12b5b6169df04f166c7803643feb9a0c9a15452",
+    "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_mixed_losses_20261111/cases/bce_edge/test/hrnet/completion.json": "543aecbf56a02ffa698c3dc4440c33af12e7f0d9cac30b4ed9ce331aede02e82",
+    "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_mixed_losses_20261111/cases/bce_edge/test/unet2d/summary.json": "004db8201081ff0ff62747538aae6d3a9c06661374a03441580f6aedd10a2b32",
+    "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_mixed_losses_20261111/cases/bce_edge/test/unet2d/completion.json": "7dc9e1b83bf766483965c50a26209d4178800f6486434b370154ff03e8179761",
+    "/workspace/pastis-parcel-refinement/reports/bce_edge_panel_fold5_20261111/provenance.json": "7e40cfedc1b0c5898e4f46021822271be625461bfb50bee82f76fb77dc24f639"
+  },
+  "checkpoint_sha256": "27f31032b169bc92c1dfef82b7eccc903dde79146e1ff76d75e8eb4a1d2e100d",
+  "metrics": {
+    "hrnet": {
+      "iou": {
+        "before": 72.01422818714562,
+        "after": 72.16194931624659,
+        "delta_pp": 0.147721129100975
+      },
+      "boundary_iou": {
+        "before": 73.51262429485772,
+        "after": 74.01093573071323,
+        "delta_pp": 0.4983114358555252
+      },
+      "precision": {
+        "before": 81.80389953392364,
+        "after": 82.29828216967721,
+        "delta_pp": 0.4943826357535652
+      },
+      "recall": {
+        "before": 85.75013900997439,
+        "after": 85.4204622682309,
+        "delta_pp": -0.3296767417434898
+      },
+      "ap": {
+        "before": 37.035878949937754,
+        "after": 37.69278526977807,
+        "delta_pp": 0.6569063198403169
+      },
+      "ar": {
+        "before": 45.47666369530572,
+        "after": 46.58213515655866,
+        "delta_pp": 1.1054714612529382
+      }
+    },
+    "unet2d": {
+      "iou": {
+        "before": 71.31699094672005,
+        "after": 71.65354809123643,
+        "delta_pp": 0.33655714451638064
+      },
+      "boundary_iou": {
+        "before": 73.0202777824933,
+        "after": 73.69186741268628,
+        "delta_pp": 0.6715896301929924
+      },
+      "precision": {
+        "before": 80.8895731438281,
+        "after": 82.02171761012892,
+        "delta_pp": 1.1321444663008218
+      },
+      "recall": {
+        "before": 85.76791855731672,
+        "after": 85.00401584370474,
+        "delta_pp": -0.7639027136119858
+      },
+      "ap": {
+        "before": 33.3355929075485,
+        "after": 35.744951470773934,
+        "delta_pp": 2.4093585632254335
+      },
+      "ar": {
+        "before": 41.420255556168215,
+        "after": 44.41863540087605,
+        "delta_pp": 2.998379844707838
+      }
+    }
+  },
+  "patches": [
+    {
+      "patch_id": 40494,
+      "hrnet": {
+        "before": 59.100607254226155,
+        "after": 61.98492021742942,
+        "delta_pp": 2.8843129632032642
+      },
+      "unet2d": {
+        "before": 61.47064009874802,
+        "after": 62.59429622815087,
+        "delta_pp": 1.1236561294028462
+      }
+    },
+    {
+      "patch_id": 40442,
+      "hrnet": {
+        "before": 57.14463375202089,
+        "after": 57.70120853689894,
+        "delta_pp": 0.5565747848780518
+      },
+      "unet2d": {
+        "before": 57.19063545150501,
+        "after": 58.18610129564193,
+        "delta_pp": 0.9954658441369233
+      }
+    },
+    {
+      "patch_id": 30103,
+      "hrnet": {
+        "before": 80.95303867403315,
+        "after": 81.32187889704863,
+        "delta_pp": 0.36884022301548214
+      },
+      "unet2d": {
+        "before": 81.74417000137989,
+        "after": 82.05804749340369,
+        "delta_pp": 0.3138774920238063
+      }
+    },
+    {
+      "patch_id": 20622,
+      "hrnet": {
+        "before": 89.05115580405575,
+        "after": 90.57030399464031,
+        "delta_pp": 1.5191481905845592
+      },
+      "unet2d": {
+        "before": 89.75276783484559,
+        "after": 89.01273885350318,
+        "delta_pp": -0.7400289813424052
+      }
+    }
+  ],
+  "script_sha256": "e9d6036369a8d525bfb4e943a96c2dc2aac6b46210017c9137303edbcbab35ef",
+  "outputs_sha256": {
+    "tabela_metricas.pdf": "c9553e609f8219bf7cdde98d2748124e2d4be2fc9ae371d55614c80da45e50fd",
+    "tabela_metricas.png": "82fce1e35f46fa42d079a8cffc09b8f797ec486b68fd335eca42ce249a06c9ff",
+    "tabela_metricas_preview.png": "d15e6164e1bfec81ba3c1dbba3699fa86aae2694009f64f26d280c55f0def6d9"
+  }
+}

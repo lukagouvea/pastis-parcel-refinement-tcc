@@ -1,0 +1,171 @@
+diff --git a/sam_refiner.py b/sam_refiner.py
+index 78e2a55..212104b 100644
+--- a/sam_refiner.py
++++ b/sam_refiner.py
+@@ -5,7 +5,7 @@ from collections import defaultdict
+ import cv2
+ from tqdm import tqdm
+ from segment_anything.utils.transforms import ResizeLongestSide
+-from utils import prepare_image, extract_bboxes_expand, extract_points, extract_mask
++from SAMRefiner.utils import prepare_image, extract_bboxes_expand, extract_points, extract_mask
+ 
+ 
+ def sam_input_prepare(image, pred_masks, image_embeddings=None, resize_transform=None, use_point=True, use_box=True, use_mask=True, add_neg=True, margin=0.0, gamma=1.0, strength=15):
+diff --git a/SAMRefiner_plus/iou_adaptation.py b/SAMRefiner_plus/iou_adaptation.py
+new file mode 100644
+index 0000000..81dfaf4
+--- /dev/null
++++ b/SAMRefiner_plus/iou_adaptation.py
+@@ -0,0 +1,151 @@
++import os
++import torch
++import numpy as np
++import argparse
++from tqdm import tqdm
++import cv2
++from segment_anything import sam_model_registry
++from sam_refiner import sam_refiner
++from torch.utils.data import Dataset, DataLoader
++
++# =====================================================================
++# 1. NOVO DATASET: Lê a estrutura exportada do QGIS
++# =====================================================================
++class TccEucalyptusDataset(Dataset):
++    def __init__(self, dataset_path):
++        super().__init__()
++        self.dataset_path = dataset_path
++        
++        # Lê todos os arquivos .tif da pasta satelite
++        sat_dir = os.path.join(self.dataset_path, 'satelite')
++        self.dataset_samples = sorted([f for f in os.listdir(sat_dir) if f.endswith('.tif')])
++
++    def __getitem__(self, index):
++        filename = self.dataset_samples[index]
++        
++        # Monta os caminhos exatos
++        image_path = os.path.join(self.dataset_path, 'satelite', filename)
++        coarse_path = os.path.join(self.dataset_path, 'coarse', filename)
++        gt_path = os.path.join(self.dataset_path, 'gt', filename)
++        
++        return image_path, coarse_path, gt_path
++
++    def __len__(self):
++        return len(self.dataset_samples)
++
++def get_iou(gt_mask, pred_mask, ignore_label=-1):
++    ignore_gt_mask_inv = gt_mask != ignore_label
++    obj_gt_mask = gt_mask == 1
++
++    intersection = np.logical_and(np.logical_and(pred_mask, obj_gt_mask), ignore_gt_mask_inv).sum()
++    union = np.logical_and(np.logical_or(pred_mask, obj_gt_mask), ignore_gt_mask_inv).sum()
++    
++    # Previne divisão por zero
++    if union == 0:
++        return 0.0
++    return intersection / union
++
++# =====================================================================
++# 2. LOOP DE TREINAMENTO ADAPTADO PARA USAR O GROUND TRUTH
++# =====================================================================
++def main():
++    sam.train()
++    loader = DataLoader(dataset, batch_size=1, shuffle=True, num_workers=1)
++    loss_fn = torch.nn.MarginRankingLoss(margin=0.02, reduction='sum')
++    
++    # Otimizador ataca apenas a cabeça do SAMRefiner (LoRA)
++    optimizer = torch.optim.SGD(sam.mask_decoder.parameters(), lr=args.lr, momentum=0.9, weight_decay=5e-4)
++    scheduler = torch.optim.lr_scheduler.MultiStepLR(optimizer, milestones=[60, 100], gamma=0.1)
++    
++    for name, param in sam.named_parameters():
++        if 'lora' in name:  
++            param.requires_grad = True
++            print('>>> Atualizando pesos de: {}'.format(name))
++        else:
++            param.requires_grad = False
++
++    train_iters = 0
++    
++    print("\nIniciando calibração IoU Adaptation com Ground Truth...")
++    for epoch in range(args.train_epoch):
++        acc_loss = 0
++        
++        for image_path, coarse_path, gt_path in tqdm(loader):
++            # Lê as imagens em tons de cinza e binariza (>128)
++            init_mask = cv2.imread(coarse_path[0], cv2.IMREAD_GRAYSCALE) > 128
++            gt_mask = cv2.imread(gt_path[0], cv2.IMREAD_GRAYSCALE) > 128
++
++            # O SAM recebe a máscara COARSE (TerraClass) para gerar as 3 propostas
++            sam_masks, sam_ious, sam_masks3 = sam_refiner(
++                image_path[0], 
++                [init_mask],
++                sam,
++                iters=1,
++                is_train=True,
++                use_point=False,
++                use_box=True,
++                use_mask=False,
++                add_neg=False,
++            )
++
++            # O PULO DO GATO: Aqui substituímos 'init_mask' por 'gt_mask'
++            # O GT perfeito desenhado por você julgará as propostas do SAM
++            sam_ious_gt = torch.tensor([get_iou(gt_mask, sm.cpu().numpy() > 0) for sm in sam_masks[0]]).reshape(sam_masks.shape[0], -1)
++            
++            sam_ious_gt = sam_ious_gt.to(sam_ious.device)
++            
++            # Encontra a máscara que chegou mais perto do seu desenho manual
++            pos_ind = torch.argmax(sam_ious_gt[0])
++            
++            # Pega o índice das outras duas máscaras inferiores
++            neg_ind = [i_ for i_ in range(3) if i_ != pos_ind]
++
++            # Calcula o erro: forçando a máscara 'pos_ind' a ter nota maior que as 'neg_ind'
++            loss1 = loss_fn(sam_ious[:, pos_ind], sam_ious[:, neg_ind[0]], torch.ones_like(sam_ious[:, pos_ind]).to(sam_ious.device))
++            loss2 = loss_fn(sam_ious[:, pos_ind], sam_ious[:, neg_ind[1]], torch.ones_like(sam_ious[:, pos_ind]).to(sam_ious.device))
++
++            loss = (loss1 + loss2) / 5.0
++            acc_loss += loss
++
++            train_iters += 1
++
++            # Atualiza a rede neural a cada 5 iterações
++            if train_iters % 5 == 0:
++                optimizer.zero_grad()
++                acc_loss.backward()
++                optimizer.step()
++                scheduler.step()
++                current_lr = scheduler.get_last_lr()[0]
++                print(' | LR: {:.6f}, LOSS: {:.4f}'.format(current_lr, acc_loss.item()))
++                acc_loss = 0
++
++        # Salva o modelo treinado com o seu Ground Truth
++        save_path = args.sam_checkpoint.replace('.pth', '_tcc_calibrated.pth')
++        print(f"\n>> Época {epoch+1} finalizada. Salvando modelo em {save_path}")
++        torch.save(sam.state_dict(), save_path)
++
++
++if __name__ == "__main__":
++    parser = argparse.ArgumentParser()
++    parser.add_argument('--sam_checkpoint', type=str, default='sam_vit_h_4b8939.pth')
++    # Aponte para a pasta base que contém as pastas 'satelite', 'coarse' e 'gt'
++    parser.add_argument('--dataset_path', type=str, required=True) 
++    parser.add_argument('--lr', type=float, default=1e-2)
++    parser.add_argument('--train_epoch', type=int, default=10) # 10 épocas costuma ser ideal para pequenos datasets
++    parser.add_argument('--seed', type=int, default=0)
++    args = parser.parse_args()
++
++    torch.manual_seed(args.seed)
++    torch.cuda.manual_seed_all(args.seed)
++
++    model_type = "vit_h"
++    device = "cuda"
++
++    sam = sam_model_registry[model_type](checkpoint=args.sam_checkpoint)
++    sam.to(device=device)
++    print(">>> Modelo carregado de {}".format(args.sam_checkpoint))
++
++    dataset = TccEucalyptusDataset(args.dataset_path)
++    print(f">>> Dataset carregado com {len(dataset)} talhões para treino.")
++
++    main()
+\ No newline at end of file

@@ -1,0 +1,114 @@
+{
+  "campaign": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_agnostic_v2_60_20261109",
+  "reported_at": "2026-11-09T17:19:49.729355+00:00",
+  "prepared": {
+    "counts": {
+      "train": 1455,
+      "val": 482,
+      "test": 496
+    },
+    "epochs": 60,
+    "training_samples_per_epoch": 5820,
+    "batches_per_epoch": 1455,
+    "coarses_per_patch": 4,
+    "selection_metric": "mean_iou_boundary_iou",
+    "training_source": "synthetic",
+    "validation_source": "synthetic",
+    "primary_ap_confidence": "refiner_own",
+    "auxiliary_ap_confidence": "original_producer",
+    "producer_predictions_used_for_training_or_selection": false,
+    "test_evaluated": false
+  },
+  "gpu_preflight": {
+    "valid": true,
+    "finite": true,
+    "source_provenance_sha256": "12d32088302abeaa7fc23bf79dd07aa159156818fcd9ea3b9fe2b4eee318fa41",
+    "head_update_l1": 0.0071999505162239075,
+    "extra_band_updates": [
+      0.705481231212616,
+      0.705547571182251,
+      0.7050962448120117,
+      0.7055318355560303,
+      0.7052927017211914,
+      0.7054746150970459,
+      0.7054896950721741
+    ],
+    "optimization": {
+      "loss_components": {
+        "loss": 1.5314899682998657,
+        "bce": 1.5314899682998657,
+        "l1": 0.0,
+        "l2": 0.0,
+        "sobel": 0.0
+      },
+      "updates": 1,
+      "skipped_steps": 0,
+      "seconds": 1.4736411190024228
+    },
+    "batch_seconds": 1.4747245120015577,
+    "validation_patch_seconds": 0.11998347599728731,
+    "peak_memory_gib": 1.4571661949157715,
+    "producer_predictions_accessed": false,
+    "test_evaluated": false
+  },
+  "source_provenance_sha256": "12d32088302abeaa7fc23bf79dd07aa159156818fcd9ea3b9fe2b4eee318fa41",
+  "cpu_tests": {
+    "passed": 218,
+    "ordinary_tests": 211,
+    "ssd_staging_tests": 7
+  },
+  "review": "No Critical/Important findings; independent reviewer also passed five new tests and checked shared test metadata without opening fold5 arrays",
+  "pipeline": {
+    "started_at": "2026-11-09T17:18:05.063097+00:00",
+    "stages_sha256": "2dbc06d49aed5e7dd58c992909f42de6b39d16050539d6f58f6d3158ce05acd2",
+    "jobs": [
+      {
+        "name": "preflight",
+        "status": "completed",
+        "started_at": "2026-11-09T17:18:05.063137+00:00",
+        "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_agnostic_v2_60_20261109/logs/01_preflight.log",
+        "completed_at": "2026-11-09T17:18:11.802503+00:00"
+      },
+      {
+        "name": "train",
+        "status": "running",
+        "started_at": "2026-11-09T17:18:11.803208+00:00",
+        "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_agnostic_v2_60_20261109/logs/02_train.log"
+      },
+      {
+        "name": "hrnet",
+        "status": "queued"
+      },
+      {
+        "name": "unet2d",
+        "status": "queued"
+      },
+      {
+        "name": "summary",
+        "status": "queued"
+      }
+    ],
+    "status": "running",
+    "pid": 1108,
+    "updated_at": "2026-11-09T17:18:11.803217+00:00",
+    "current_stage": "train"
+  },
+  "initial_timing": {
+    "training_batches": 100,
+    "training_seconds": 19.1,
+    "initial_validation_patches": 482,
+    "initial_validation_seconds": 16.3,
+    "estimated_total_hours": [
+      5,
+      6
+    ],
+    "preliminary": true
+  },
+  "frozen_verify_after_launch": true,
+  "last_training_lines": [
+    "train batch=200/1455 loss=0.31647 seconds=38.0",
+    "train batch=250/1455 loss=0.33822 seconds=47.2",
+    "train batch=300/1455 loss=0.25026 seconds=56.4",
+    "train batch=350/1455 loss=0.26120 seconds=65.6"
+  ]
+}

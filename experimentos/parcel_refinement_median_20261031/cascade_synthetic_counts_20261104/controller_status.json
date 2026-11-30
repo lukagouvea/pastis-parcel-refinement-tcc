@@ -1,0 +1,10 @@
+{
+  "status": "completed",
+  "pid": 10098,
+  "after_campaign": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_search_20261104",
+  "started_at": "2026-11-05T02:01:49.057497+00:00",
+  "test_evaluated": false,
+  "updated_at": "2026-11-05T04:11:35.689503+00:00",
+  "gpu_released_at": "2026-11-05T04:11:50.699771+00:00",
+  "completed_at": "2026-11-05T11:28:38.707877+00:00"
+}

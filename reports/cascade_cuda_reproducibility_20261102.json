@@ -1,0 +1,19 @@
+{
+  "torch_version": "2.12.0.dev20260407+cu128",
+  "original_and_replay_initial_validation_identical": true,
+  "replay_epoch1_iou_original": 0.6899253596144788,
+  "replay_epoch1_iou_new": 0.6897662078505181,
+  "repeated_backward_same_weights_batch_seed": true,
+  "repeated_loss": [
+    2.2881217002868652,
+    2.2881217002868652
+  ],
+  "gradient_identical": false,
+  "maximum_conv1_gradient_difference": 0.000152587890625,
+  "strict_determinism_error": "Strict deterministic backward: adaptive_avg_pool2d_backward_cuda does not have a deterministic implementation, but you set 'torch.use_deterministic_algorithms(True)'. You can turn off determinism just for this operation, or you can use the 'warn_only=True' option, if that's acceptable for your application. You can also file an issue at https://github.com/pytorch/pytorch/issues to help us prioritize adding deterministic support for this operation.",
+  "decision": "Exact recovery rejected; run every candidate anew for three epochs with online AP/AR selection; do not mix old and recovered metrics",
+  "sources": [
+    "https://docs.pytorch.org/docs/2.12/notes/randomness.html",
+    "https://docs.pytorch.org/docs/2.12/generated/torch.nn.functional.interpolate.html"
+  ]
+}

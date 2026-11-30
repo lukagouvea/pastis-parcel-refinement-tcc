@@ -1,0 +1,11 @@
+{
+  "same_train_and_validation_as_segrefiner": true,
+  "train": 1455,
+  "val_subset": 64,
+  "val_full": 482,
+  "test": 496,
+  "test_arrays_accessed": false,
+  "selection_scope": "per_input",
+  "cpu_tests_passed": 74,
+  "independent_review": "No unresolved important defects"
+}

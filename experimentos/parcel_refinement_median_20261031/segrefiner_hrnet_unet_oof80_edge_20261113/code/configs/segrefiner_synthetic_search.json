@@ -1,0 +1,10 @@
+{
+  "source_training_run": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_oof_20261103/synthetic",
+  "image_channels": [3, 10],
+  "learning_rates": {
+    "adamw": [0.00001, 0.000003, 0.00003],
+    "sgd": [0.001, 0.003, 0.01]
+  },
+  "epochs_per_candidate": 3,
+  "validation_subset_size": 64
+}

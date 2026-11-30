@@ -1,0 +1,63 @@
+{
+  "model": "SAMRefiner_IoU_LoRA",
+  "split_id": 1,
+  "train_folds": [
+    1,
+    2,
+    3
+  ],
+  "val_fold": 4,
+  "test_fold": 5,
+  "producers": [
+    "hrnet",
+    "unet2d"
+  ],
+  "conditional_producer_probability": {
+    "hrnet": 0.5,
+    "unet2d": 0.5
+  },
+  "rank": 4,
+  "alpha": 1.0,
+  "margin": 0.02,
+  "optimizer": "SGD",
+  "momentum": 0.9,
+  "weight_decay": 0.0005,
+  "batch_size": 5,
+  "seed": 42,
+  "learning_rates": [
+    0.001,
+    0.01,
+    0.1
+  ],
+  "max_epochs": 20,
+  "patience": 5,
+  "train_prompts": "box only",
+  "evaluation_prompts": "original multi-prompt",
+  "params": {
+    "name": "s60_g1_i1",
+    "backbone": "vit_b",
+    "strength": 60.0,
+    "gamma": 1.0,
+    "iterations": 1,
+    "metrics": {
+      "hrnet": {
+        "iou": 0.6891217644584312,
+        "boundary_iou": 0.731487301452476
+      },
+      "unet2d": {
+        "iou": 0.6673759049274761,
+        "boundary_iou": 0.7071249345929933
+      }
+    }
+  },
+  "variants": {
+    "coarse_rank": "coarse-IoU ranking, original-style self-supervision",
+    "gt_rank": "GT-IoU ranking, supervised adaptation"
+  },
+  "independent_outer_test": false,
+  "indirect_test_fold_dependency": true,
+  "neurofuser_seen_during_training": false,
+  "selection": "Mean IoU and BoundaryIoU over HRNet/U-Net2D validation fold4; epoch0 included; no NeuroFuser access before selection",
+  "ties": "Equal target-IoU candidates do not contribute a ranking constraint",
+  "cache": "Only last-layer input/features and candidate statistics; no image embeddings"
+}

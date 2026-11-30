@@ -1,0 +1,101 @@
+[
+  {
+    "name": "preflight_gdl",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_mixed_losses_20261111/cases/gdl/code/scripts/run_cascade_mixed_producers.py",
+      "preflight",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_mixed_losses_20261111/cases/gdl"
+    ]
+  },
+  {
+    "name": "train_gdl",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_mixed_losses_20261111/cases/gdl/code/scripts/run_cascade_mixed_producers.py",
+      "train",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_mixed_losses_20261111/cases/gdl"
+    ]
+  },
+  {
+    "name": "preflight_bce_edge",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_mixed_losses_20261111/cases/bce_edge/code/scripts/run_cascade_mixed_producers.py",
+      "preflight",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_mixed_losses_20261111/cases/bce_edge"
+    ]
+  },
+  {
+    "name": "train_bce_edge",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_mixed_losses_20261111/cases/bce_edge/code/scripts/run_cascade_mixed_producers.py",
+      "train",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_mixed_losses_20261111/cases/bce_edge"
+    ]
+  },
+  {
+    "name": "test_gdl_hrnet",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_mixed_losses_20261111/cases/gdl/code/scripts/run_cascade_mixed_producers.py",
+      "test_hrnet",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_mixed_losses_20261111/cases/gdl"
+    ]
+  },
+  {
+    "name": "test_gdl_unet2d",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_mixed_losses_20261111/cases/gdl/code/scripts/run_cascade_mixed_producers.py",
+      "test_unet2d",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_mixed_losses_20261111/cases/gdl"
+    ]
+  },
+  {
+    "name": "test_bce_edge_hrnet",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_mixed_losses_20261111/cases/bce_edge/code/scripts/run_cascade_mixed_producers.py",
+      "test_hrnet",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_mixed_losses_20261111/cases/bce_edge"
+    ]
+  },
+  {
+    "name": "test_bce_edge_unet2d",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_mixed_losses_20261111/cases/bce_edge/code/scripts/run_cascade_mixed_producers.py",
+      "test_unet2d",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_mixed_losses_20261111/cases/bce_edge"
+    ]
+  },
+  {
+    "name": "report",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_mixed_losses_20261111/cases/gdl/code/scripts/run_cascade_mixed_losses.py",
+      "report",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_mixed_losses_20261111"
+    ]
+  }
+]

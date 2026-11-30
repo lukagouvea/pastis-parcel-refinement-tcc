@@ -1,0 +1,7 @@
+{
+  "root": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/unet_oof80_strong20_refiners_20261109",
+  "verified_at": "2026-11-10T13:05:55.251838+00:00",
+  "verification_exit_code": 0,
+  "summary_sha256": "2c930fc9c412fe718741fce69a24ed253c33b94b2855494a1235ab99a5461ad1",
+  "completion_sha256": "e3fb93c6e131f837679b66b19fe803a8e104f622dce4f2926834e8848732c8a5"
+}

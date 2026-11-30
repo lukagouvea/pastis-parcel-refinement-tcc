@@ -1,0 +1,378 @@
+{
+  "reference": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_mixed_losses_20261111/cases/bce_edge",
+  "synthetic_reference": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_agnostic_v2_60_20261109",
+  "producers": {
+    "hrnet": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/hrnet_median_oof_20261031",
+    "unet2d": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/unet2d_median_oof_20261108"
+  },
+  "synthetic_template": {
+    "request": {
+      "synthetic_reference": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_agnostic_v2_60_20261107",
+      "initial_checkpoint_sha256": "fdfe793c9472c1e8209b834e8a63159498ee86a5a8d9bc4b09331a5e6e53276e",
+      "test_references": {
+        "HRNet": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_v2_hrnet_fold5_20261108",
+        "U-Net2D": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_v2_unet2d_fold5_20261108"
+      },
+      "training": {
+        "initial_checkpoint": "/workspace/CascadePSP/weights/cascadepsp_pretrained.pth",
+        "image_channels": 10,
+        "synthetic_repeats": 4,
+        "synthetic_generator": "model_agnostic_v2",
+        "synthetic_identity_probability": 0.05,
+        "epochs": 60,
+        "early_stopping": false,
+        "seed": 42,
+        "device": "cuda",
+        "amp": true,
+        "cpu_threads": 4,
+        "batch_size": 4,
+        "learning_rate": 0.000225,
+        "weight_decay": 0.0001,
+        "grad_clip": 1.0,
+        "min_delta": 0.0001,
+        "boundary_tolerance_pixels": 2,
+        "tensorboard_images": 4
+      }
+    },
+    "base_config": {
+      "initial_checkpoint": "/workspace/CascadePSP/weights/cascadepsp_pretrained.pth",
+      "image_channels": 10,
+      "synthetic_repeats": 4,
+      "synthetic_generator": "model_agnostic_v2",
+      "synthetic_identity_probability": 0.05,
+      "epochs": 60,
+      "early_stopping": false,
+      "seed": 42,
+      "device": "cuda",
+      "amp": true,
+      "cpu_threads": 4,
+      "batch_size": 4,
+      "learning_rate": 0.000225,
+      "weight_decay": 0.0001,
+      "grad_clip": 1.0,
+      "min_delta": 0.0001,
+      "boundary_tolerance_pixels": 2,
+      "tensorboard_images": 4,
+      "coarse_run": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/hrnet_median_oof_20261031",
+      "synthetic_policy": {
+        "version": "model_agnostic_v2",
+        "replicas": 4,
+        "max_attempts": 16,
+        "proportions": {
+          "identity": 0.05,
+          "light": 0.2,
+          "medium": 0.5,
+          "strong": 0.25
+        },
+        "iou_bands": {
+          "light": [
+            0.85,
+            0.95
+          ],
+          "medium": [
+            0.65,
+            0.85
+          ],
+          "strong": [
+            0.35,
+            0.65
+          ]
+        },
+        "empty_fp_bands": {
+          "light": [
+            0.01,
+            0.05
+          ],
+          "medium": [
+            0.05,
+            0.15
+          ],
+          "strong": [
+            0.15,
+            0.3
+          ]
+        },
+        "recipes": {
+          "train": [
+            [
+              "boundary"
+            ],
+            [
+              "shift"
+            ],
+            [
+              "holes"
+            ],
+            [
+              "blobs"
+            ],
+            [
+              "resample"
+            ],
+            [
+              "component_drop"
+            ],
+            [
+              "region_add"
+            ],
+            [
+              "split"
+            ],
+            [
+              "merge"
+            ],
+            [
+              "boundary",
+              "holes"
+            ],
+            [
+              "shift",
+              "region_add"
+            ],
+            [
+              "boundary",
+              "component_drop"
+            ],
+            [
+              "resample",
+              "blobs"
+            ],
+            [
+              "split",
+              "region_add"
+            ],
+            [
+              "merge",
+              "holes"
+            ],
+            [
+              "component_drop",
+              "blobs"
+            ],
+            [
+              "boundary",
+              "region_add"
+            ]
+          ],
+          "stress": [
+            [
+              "boundary",
+              "component_drop",
+              "region_add"
+            ],
+            [
+              "shift",
+              "holes",
+              "merge"
+            ],
+            [
+              "split",
+              "region_add",
+              "boundary"
+            ],
+            [
+              "resample",
+              "component_drop",
+              "blobs"
+            ]
+          ]
+        },
+        "calibration": "fixed_geometric_priors_no_producer_predictions",
+        "acceptance_resolution": "native_valid_pixels",
+        "stress_used_for_selection": false
+      },
+      "temporal_mode": "median",
+      "model_size": 256,
+      "pad_width": 20
+    },
+    "selection_metric": "mean_iou_boundary_iou",
+    "validation_seed": 1729,
+    "stress_seed": 1733,
+    "validation_identity_probability": 0.05,
+    "test_references": {
+      "HRNet": {
+        "root": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_v2_hrnet_fold5_20261108",
+        "files": {
+          "config.json": "f52d6c747416cfac692e7565ebecb8cbc11f72f7524f494eca37d68dc7eaf77f",
+          "rows.json": "961cd3211cae19664a61dbfd387619fc10cf4f85b11fca72a8a874b6f6cf0a9f",
+          "data_provenance.json": "51b492f7474df62769e29a013ca939586d0a7eed94f79ebae7920892cee374ee",
+          "source_provenance.json": "f7cc1d873766981e7688007dc07c082265c67e1cb561fef43380036def159395",
+          "completion.json": "32ccf9bad433f78f37a3eea053b32d6f8aac1abac09ef33aa2a3775a79964fab"
+        }
+      },
+      "U-Net2D": {
+        "root": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_v2_unet2d_fold5_20261108",
+        "files": {
+          "config.json": "5b4189e401e8784fa1796069c5b3b8f65f3b605d98c85e89b6200b2c0770c204",
+          "rows.json": "961cd3211cae19664a61dbfd387619fc10cf4f85b11fca72a8a874b6f6cf0a9f",
+          "data_provenance.json": "19ee7003c4876706c3e8097b02b697fbbb27d783682e08c1b8ef55aff9a264b0",
+          "source_provenance.json": "4f50df11c8d20b403d6ab49225226d9b635d0cfc0fd705f3d20ac568a6a931b9",
+          "completion.json": "217cb63078c65c4a05fa5a3786db560213eeb259227bf432c1d4adf0083d1ee1"
+        }
+      }
+    }
+  },
+  "mixed_template": {
+    "request": {
+      "producers": {
+        "hrnet": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/hrnet_median_oof_20261031",
+        "unet2d": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/unet2d_median_oof_20261108"
+      },
+      "cascade_source": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_agnostic_v2_60_20261109",
+      "existing_oof_authorized": true,
+      "epochs": 30,
+      "patience": 6,
+      "learning_rate": 2.25e-05,
+      "loss": "bce_edge"
+    },
+    "training": {
+      "initial_checkpoint": "/workspace/CascadePSP/weights/cascadepsp_pretrained.pth",
+      "image_channels": 10,
+      "synthetic_repeats": 1,
+      "synthetic_generator": "aggressive_compositions_v1",
+      "synthetic_identity_probability": 0.0,
+      "epochs": 30,
+      "early_stopping": true,
+      "seed": 42,
+      "device": "cuda",
+      "amp": true,
+      "cpu_threads": 4,
+      "batch_size": 4,
+      "learning_rate": 2.25e-05,
+      "weight_decay": 0.0001,
+      "grad_clip": 1.0,
+      "min_delta": 0.0001,
+      "boundary_tolerance_pixels": 2,
+      "tensorboard_images": 4,
+      "coarse_run": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/unet2d_median_oof_20261108",
+      "synthetic_policy": {
+        "iou_band": [
+          0.2,
+          0.55
+        ],
+        "empty_fp_band": [
+          0.15,
+          0.4
+        ],
+        "max_attempts": 32,
+        "strength_range": [
+          0.55,
+          1.0
+        ]
+      },
+      "temporal_mode": "median",
+      "model_size": 256,
+      "pad_width": 20,
+      "warm_start": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_agnostic_v2_60_20261109/training/best_model.pth",
+      "producers": {
+        "hrnet": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/hrnet_median_oof_20261031",
+        "unet2d": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/unet2d_median_oof_20261108"
+      },
+      "name": "cascade_hrnet_unet_oof80_strong20_bce_edge",
+      "loss": "bce_edge",
+      "patience": 6,
+      "training_source": "mixed_producer_oof",
+      "selection_source": "mean_geometry_both_producers_fold4",
+      "validation_source": "both_real_oof",
+      "presentations_per_patch": 5,
+      "mixed_coarse_ratio": {
+        "real": 0.8,
+        "synthetic_strong": 0.2
+      },
+      "conditional_real_producer_probability": {
+        "hrnet": 0.5,
+        "unet2d": 0.5
+      }
+    },
+    "producers": {
+      "hrnet": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/hrnet_median_oof_20261031",
+      "unet2d": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/unet2d_median_oof_20261108"
+    },
+    "existing_oof_authorized": true,
+    "indirect_test_fold_dependency": true,
+    "independent_outer_test": false,
+    "selection_metric": "mean_geometry_both_producers",
+    "mixture_ratio": {
+      "real": 0.8,
+      "synthetic_strong": 0.2
+    }
+  },
+  "splits": {
+    "1": {
+      "train": [
+        1,
+        2,
+        3
+      ],
+      "val": [
+        4
+      ],
+      "test": [
+        5
+      ]
+    },
+    "2": {
+      "train": [
+        2,
+        3,
+        4
+      ],
+      "val": [
+        5
+      ],
+      "test": [
+        1
+      ]
+    },
+    "3": {
+      "train": [
+        3,
+        4,
+        5
+      ],
+      "val": [
+        1
+      ],
+      "test": [
+        2
+      ]
+    },
+    "4": {
+      "train": [
+        4,
+        5,
+        1
+      ],
+      "val": [
+        2
+      ],
+      "test": [
+        3
+      ]
+    },
+    "5": {
+      "train": [
+        5,
+        1,
+        2
+      ],
+      "val": [
+        3
+      ],
+      "test": [
+        4
+      ]
+    }
+  },
+  "reused_split": 1,
+  "remaining_splits": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "existing_oof_authorized": true,
+  "indirect_test_fold_dependency": true,
+  "independent_outer_test": false,
+  "created_at": "2026-11-12T16:09:57.460758+00:00"
+}

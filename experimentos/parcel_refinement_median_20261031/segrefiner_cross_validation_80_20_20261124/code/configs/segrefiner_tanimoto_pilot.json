@@ -1,0 +1,9 @@
+{
+  "source_training_run": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_median_split123_4_5_20261031",
+  "loss_candidates": [
+    {"name": "bce", "texture_weight": 0.0, "tanimoto_weight": 0.0},
+    {"name": "bce_tanimoto", "texture_weight": 0.0, "tanimoto_weight": 1.0}
+  ],
+  "epochs_per_candidate": 3,
+  "validation_subset_size": 64
+}

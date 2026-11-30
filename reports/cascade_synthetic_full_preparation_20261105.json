@@ -1,0 +1,85 @@
+{
+  "root": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_rgb4_full_20261105",
+  "prepared": {
+    "candidate": {
+      "name": "rgb_synthetic_4",
+      "input": "rgb",
+      "loss": "bce",
+      "coarses_per_patch": 4,
+      "coarse_source": "synthetic"
+    },
+    "counts": {
+      "train": 1455,
+      "val_full": 482,
+      "test": 496
+    },
+    "max_epochs": 30,
+    "training_samples_per_epoch": 23280,
+    "batches_per_epoch": 5820,
+    "coarses_per_patch": 4,
+    "presentations_per_coarse": 4,
+    "test_evaluated": false
+  },
+  "pipeline_status_at_capture": {
+    "started_at": "2026-11-05T13:18:20.655436+00:00",
+    "stages_sha256": "8e3f2cff76562e3643d224c249a7e072b4e8e938906ee7c2abb749f68733a22f",
+    "jobs": [
+      {
+        "name": "validation_coarses",
+        "status": "completed",
+        "started_at": "2026-11-05T13:18:20.655483+00:00",
+        "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_rgb4_full_20261105/logs/01_validation_coarses.log",
+        "completed_at": "2026-11-05T13:18:46.127417+00:00"
+      },
+      {
+        "name": "preflight",
+        "status": "completed",
+        "started_at": "2026-11-05T13:18:46.128443+00:00",
+        "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_rgb4_full_20261105/logs/02_preflight.log",
+        "completed_at": "2026-11-05T13:19:02.200164+00:00"
+      },
+      {
+        "name": "full",
+        "status": "running",
+        "started_at": "2026-11-05T13:19:02.201714+00:00",
+        "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_rgb4_full_20261105/logs/03_full.log"
+      },
+      {
+        "name": "test",
+        "status": "queued"
+      }
+    ],
+    "status": "running",
+    "pid": 11463,
+    "updated_at": "2026-11-05T13:19:02.201724+00:00",
+    "current_stage": "full"
+  },
+  "launch": {
+    "pid": 11463,
+    "started_at": "2026-11-05T13:18:12.409396+00:00",
+    "root": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_rgb4_full_20261105",
+    "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_rgb4_full_20261105/logs/controller.log"
+  },
+  "source_provenance_sha256": "e2201f05c36fe2fb4bc77b5fe9786f1fc221dec22aca1fd87c26a9a8d1500048",
+  "cpu_tests_passed": 170,
+  "current_training_validation_hrnet": {
+    "train": [
+      1,
+      2,
+      3
+    ],
+    "val": [
+      4
+    ],
+    "test": [
+      5
+    ],
+    "best_epoch": 21
+  },
+  "source_screen_validation_used_global_oof": true,
+  "test_evaluated": false,
+  "captured_at": "2026-11-05T13:19:05.853617+00:00",
+  "gpu_preflight_valid": true,
+  "validation_export_patches": 482,
+  "last_training_log_at_capture": "eval epoch=0 patch=64/482 seconds=3.1\neval epoch=0 patch=128/482 seconds=5.6\neval epoch=0 patch=192/482 seconds=8.2\neval epoch=0 patch=256/482 seconds=10.7\neval epoch=0 patch=320/482 seconds=13.2\neval epoch=0 patch=384/482 seconds=15.7\neval epoch=0 patch=448/482 seconds=18.3\neval epoch=0 patch=482/482 seconds=19.6\nrgb_synthetic_4 epoch=1/30 full=True\ntrain batch=50/5820 loss=0.30662 seconds=8.1\ntrain batch=100/5820 loss=0.41902 seconds=15.7\ntrain batch=150/5820 loss=0.41902 seconds=23.1\ntrain batch=200/5820 loss=0.49671 seconds=30.6\n"
+}

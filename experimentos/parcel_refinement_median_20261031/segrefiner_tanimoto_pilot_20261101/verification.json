@@ -1,0 +1,11 @@
+{
+  "gpu_preflight_completed": true,
+  "candidates": [
+    "bce",
+    "bce_tanimoto"
+  ],
+  "tensorboard_components_verified": true,
+  "test_evaluated": false,
+  "unit_tests_passed": 52,
+  "independent_review": "No important concrete defects"
+}

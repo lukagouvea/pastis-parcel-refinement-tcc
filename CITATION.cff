@@ -1,0 +1,218 @@
+cff-version: 1.2.0
+message: Se usar este código, cite o TCC abaixo e os trabalhos originais dos métodos utilizados (seção references).
+title: Avaliação de refinadores de máscaras de segmentação agrícola no conjunto PASTIS
+type: software
+license: MIT
+authors:
+- family-names: Gouvêa
+  given-names: Luka Emanuell Freitas de Souza
+preferred-citation:
+  type: thesis
+  title: Avaliação de refinadores de máscaras de segmentação agrícola no conjunto PASTIS
+  authors:
+  - family-names: Gouvêa
+    given-names: Luka Emanuell Freitas de Souza
+  thesis-type: Trabalho de Conclusão de Curso
+  institution:
+    name: Universidade Federal de Viçosa
+    city: Viçosa
+    region: MG
+    country: BR
+  year: 2026
+references:
+- type: conference-paper
+  title: Panoptic Segmentation of Satellite Image Time Series with Convolutional Temporal Attention Networks
+  authors:
+  - family-names: Sainte Fare Garnot
+    given-names: Vivien
+  - family-names: Landrieu
+    given-names: Loic
+  collection-title: Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV)
+  year: 2021
+  start: 4872
+  end: 4881
+  repository-code: https://github.com/VSainteuf/pastis-benchmark
+- type: article
+  title: Deep High-Resolution Representation Learning for Visual Recognition
+  authors:
+  - family-names: Wang
+    given-names: Jingdong
+  - family-names: Sun
+    given-names: Ke
+  - family-names: Cheng
+    given-names: Tianheng
+  - family-names: Jiang
+    given-names: Borui
+  - family-names: Deng
+    given-names: Chaorui
+  - family-names: Zhao
+    given-names: Yang
+  - family-names: Liu
+    given-names: Dong
+  - family-names: Mu
+    given-names: Yadong
+  - family-names: Tan
+    given-names: Mingkui
+  - family-names: Wang
+    given-names: Xinggang
+  - family-names: Liu
+    given-names: Wenyu
+  - family-names: Xiao
+    given-names: Bin
+  journal: IEEE Transactions on Pattern Analysis and Machine Intelligence
+  volume: 43
+  issue: 10
+  start: 3349
+  end: 3364
+  year: 2021
+  doi: 10.1109/TPAMI.2020.2983686
+  repository-code: https://github.com/HRNet/HRNet-Semantic-Segmentation
+- type: conference-paper
+  title: Object-Contextual Representations for Semantic Segmentation
+  authors:
+  - family-names: Yuan
+    given-names: Yuhui
+  - family-names: Chen
+    given-names: Xilin
+  - family-names: Wang
+    given-names: Jingdong
+  collection-title: Computer Vision – ECCV 2020
+  year: 2020
+  start: 173
+  end: 190
+  doi: 10.1007/978-3-030-58539-6_11
+- type: software
+  title: NeuroFixer
+  authors:
+  - family-names: Erişen
+    given-names: Serdar
+  year: 2026
+  repository-code: https://github.com/serdarch/NeuroFixer
+  commit: 9462835bb69dae53423b2982de0bc9250c77e238
+- type: conference-paper
+  title: 'CascadePSP: Toward Class-Agnostic and Very High-Resolution Segmentation via Global and Local Refinement'
+  authors:
+  - family-names: Cheng
+    given-names: Ho Kei
+  - family-names: Chung
+    given-names: Jihoon
+  - family-names: Tai
+    given-names: Yu-Wing
+  - family-names: Tang
+    given-names: Chi-Keung
+  collection-title: Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  year: 2020
+  start: 8887
+  end: 8896
+  doi: 10.1109/CVPR42600.2020.00891
+  repository-code: https://github.com/hkchengrex/CascadePSP
+- type: conference-paper
+  title: 'SegRefiner: Towards Model-Agnostic Segmentation Refinement with Discrete Diffusion Process'
+  authors:
+  - family-names: Wang
+    given-names: Mengyu
+  - family-names: Ding
+    given-names: Henghui
+  - family-names: Liew
+    given-names: Jun Hao
+  - family-names: Liu
+    given-names: Jiajun
+  - family-names: Zhao
+    given-names: Yao
+  - family-names: Wei
+    given-names: Yunchao
+  collection-title: Advances in Neural Information Processing Systems (NeurIPS)
+  volume: 36
+  year: 2023
+  start: 79761
+  end: 79780
+  doi: 10.52202/075280-3492
+  repository-code: https://github.com/MengyuWang826/SegRefiner
+- type: conference-paper
+  title: 'SAMRefiner: Taming Segment Anything Model for Universal Mask Refinement'
+  authors:
+  - family-names: Lin
+    given-names: Yuqi
+  - family-names: Li
+    given-names: Hengjia
+  - family-names: Shao
+    given-names: Wenqi
+  - family-names: Yang
+    given-names: Zheng
+  - family-names: Zhao
+    given-names: Jun
+  - family-names: He
+    given-names: Xiaofei
+  - family-names: Luo
+    given-names: Ping
+  - family-names: Zhang
+    given-names: Kaipeng
+  collection-title: International Conference on Learning Representations (ICLR)
+  year: 2025
+  start: 57368
+  end: 57392
+  repository-code: https://github.com/linyq2117/SAMRefiner
+- type: conference-paper
+  title: 'HyperFree: A Channel-adaptive and Tuning-free Foundation Model for Hyperspectral Remote Sensing Imagery'
+  authors:
+  - family-names: Li
+    given-names: Jingtao
+  - family-names: Liu
+    given-names: Yingyi
+  - family-names: Wang
+    given-names: Xinyu
+  - family-names: Peng
+    given-names: Yunning
+  - family-names: Sun
+    given-names: Chen
+  - family-names: Wang
+    given-names: Shaoyu
+  - family-names: Sun
+    given-names: Zhendong
+  - family-names: Ke
+    given-names: Tian
+  - family-names: Jiang
+    given-names: Xiao
+  - family-names: Lu
+    given-names: Tangwei
+  - family-names: Zhao
+    given-names: Anran
+  - family-names: Zhong
+    given-names: Yanfei
+  collection-title: Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  year: 2025
+  start: 23048
+  end: 23058
+  repository-code: https://github.com/Jingtao-Li-CVer/HyperFree
+- type: conference-paper
+  title: Segment Anything
+  authors:
+  - family-names: Kirillov
+    given-names: Alexander
+  - family-names: Mintun
+    given-names: Eric
+  - family-names: Ravi
+    given-names: Nikhila
+  - family-names: Mao
+    given-names: Hanzi
+  - family-names: Rolland
+    given-names: Chloe
+  - family-names: Gustafson
+    given-names: Laura
+  - family-names: Xiao
+    given-names: Tete
+  - family-names: Whitehead
+    given-names: Spencer
+  - family-names: Berg
+    given-names: Alexander C.
+  - family-names: Lo
+    given-names: Wan-Yen
+  - family-names: Dollár
+    given-names: Piotr
+  - family-names: Girshick
+    given-names: Ross
+  collection-title: Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV)
+  year: 2023
+  start: 4015
+  end: 4026
+  repository-code: https://github.com/facebookresearch/segment-anything

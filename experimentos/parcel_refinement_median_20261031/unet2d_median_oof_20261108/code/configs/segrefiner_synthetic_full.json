@@ -1,0 +1,6 @@
+{
+  "winner_campaign": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_search_20261104",
+  "full_epochs": 30,
+  "full_synthetic_repeats": 4,
+  "full_patience": 6
+}

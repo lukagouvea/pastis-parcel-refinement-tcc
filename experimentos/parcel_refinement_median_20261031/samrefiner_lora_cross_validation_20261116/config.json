@@ -1,0 +1,22 @@
+{
+  "cases": {
+    "1": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_iou_lora_123_4_5_20261116",
+    "2": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_lora_cross_validation_20261116/splits/split_2",
+    "3": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_lora_cross_validation_20261116/splits/split_3",
+    "4": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_lora_cross_validation_20261116/splits/split_4",
+    "5": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_lora_cross_validation_20261116/splits/split_5"
+  },
+  "reused_split": 1,
+  "producers": [
+    "hrnet",
+    "unet2d",
+    "neurofuser_cnn"
+  ],
+  "variants": [
+    "coarse_rank",
+    "gt_rank"
+  ],
+  "selection": "Independent HRNet/U-Net2D validation per split; NeuroFuser transfer only",
+  "summary_averaging": "5-fold unweighted mean/sampleSD ddof1; paired fold differences",
+  "independent_outer_test": false
+}

@@ -1,0 +1,165 @@
+{
+  "status": "completed",
+  "stages_sha256": "b9e630cae3587e5246a2832b8f3e53b2f8297475960edb30b1cd3397fafde0fa",
+  "jobs": [
+    {
+      "name": "gpu_preflight",
+      "status": "completed",
+      "started_at": "2026-11-02T00:17:13.891527+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/logs/01_gpu_preflight.log",
+      "completed_at": "2026-11-02T00:17:22.480570+00:00"
+    },
+    {
+      "name": "trial_rgb_native",
+      "status": "completed",
+      "started_at": "2026-11-02T00:17:22.481970+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/logs/02_trial_rgb_native.log",
+      "completed_at": "2026-11-02T00:21:37.194443+00:00"
+    },
+    {
+      "name": "trial_rgb_bce",
+      "status": "completed",
+      "started_at": "2026-11-02T00:21:37.195923+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/logs/03_trial_rgb_bce.log",
+      "completed_at": "2026-11-02T00:25:45.475775+00:00"
+    },
+    {
+      "name": "trial_rgb_bce_tanimoto",
+      "status": "completed",
+      "started_at": "2026-11-02T00:25:45.478799+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/logs/04_trial_rgb_bce_tanimoto.log",
+      "completed_at": "2026-11-02T00:30:51.093744+00:00"
+    },
+    {
+      "name": "trial_rgb_dice",
+      "status": "completed",
+      "started_at": "2026-11-02T00:30:51.097832+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/logs/05_trial_rgb_dice.log",
+      "completed_at": "2026-11-02T00:35:58.792813+00:00"
+    },
+    {
+      "name": "trial_rgb_bce_dice",
+      "status": "completed",
+      "started_at": "2026-11-02T00:35:58.795670+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/logs/06_trial_rgb_bce_dice.log",
+      "completed_at": "2026-11-02T00:41:06.963108+00:00"
+    },
+    {
+      "name": "trial_rgb_bce_boundary",
+      "status": "completed",
+      "started_at": "2026-11-02T00:41:06.965759+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/logs/07_trial_rgb_bce_boundary.log",
+      "completed_at": "2026-11-02T00:46:32.490988+00:00"
+    },
+    {
+      "name": "trial_rgb_bce_boundary_dice",
+      "status": "completed",
+      "started_at": "2026-11-02T00:46:32.492974+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/logs/08_trial_rgb_bce_boundary_dice.log",
+      "completed_at": "2026-11-02T00:52:52.123991+00:00"
+    },
+    {
+      "name": "trial_rgb_bce_edge",
+      "status": "completed",
+      "started_at": "2026-11-02T00:52:52.150772+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/logs/09_trial_rgb_bce_edge.log",
+      "completed_at": "2026-11-02T00:59:19.144115+00:00"
+    },
+    {
+      "name": "trial_10bands_native",
+      "status": "completed",
+      "started_at": "2026-11-02T00:59:19.145906+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/logs/10_trial_10bands_native.log",
+      "completed_at": "2026-11-02T01:05:46.914071+00:00"
+    },
+    {
+      "name": "trial_10bands_bce",
+      "status": "completed",
+      "started_at": "2026-11-02T01:05:46.917108+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/logs/11_trial_10bands_bce.log",
+      "completed_at": "2026-11-02T01:11:46.413843+00:00"
+    },
+    {
+      "name": "trial_10bands_bce_tanimoto",
+      "status": "completed",
+      "started_at": "2026-11-02T01:11:46.416622+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/logs/12_trial_10bands_bce_tanimoto.log",
+      "completed_at": "2026-11-02T01:15:41.859379+00:00"
+    },
+    {
+      "name": "trial_10bands_dice",
+      "status": "completed",
+      "started_at": "2026-11-02T01:15:41.865771+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/logs/13_trial_10bands_dice.log",
+      "completed_at": "2026-11-02T01:19:30.958399+00:00"
+    },
+    {
+      "name": "trial_10bands_bce_dice",
+      "status": "completed",
+      "started_at": "2026-11-02T01:19:30.969570+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/logs/14_trial_10bands_bce_dice.log",
+      "completed_at": "2026-11-02T01:23:56.832094+00:00"
+    },
+    {
+      "name": "trial_10bands_bce_boundary",
+      "status": "completed",
+      "started_at": "2026-11-02T01:23:56.851025+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/logs/15_trial_10bands_bce_boundary.log",
+      "completed_at": "2026-11-02T01:28:20.889382+00:00"
+    },
+    {
+      "name": "trial_10bands_bce_boundary_dice",
+      "status": "completed",
+      "started_at": "2026-11-02T01:28:20.911556+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/logs/16_trial_10bands_bce_boundary_dice.log",
+      "completed_at": "2026-11-02T01:32:00.733399+00:00"
+    },
+    {
+      "name": "trial_10bands_bce_edge",
+      "status": "completed",
+      "started_at": "2026-11-02T01:32:00.738477+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/logs/17_trial_10bands_bce_edge.log",
+      "completed_at": "2026-11-02T01:35:52.094570+00:00"
+    },
+    {
+      "name": "select_by_validation",
+      "status": "completed",
+      "started_at": "2026-11-02T01:35:52.095974+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/logs/18_select_by_validation.log",
+      "completed_at": "2026-11-02T01:36:09.517595+00:00"
+    },
+    {
+      "name": "full_rgb",
+      "status": "completed",
+      "started_at": "2026-11-02T01:36:09.519034+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/logs/19_full_rgb.log",
+      "completed_at": "2026-11-02T01:59:38.325613+00:00"
+    },
+    {
+      "name": "test_rgb",
+      "status": "completed",
+      "started_at": "2026-11-02T01:59:38.346306+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/logs/20_test_rgb.log",
+      "completed_at": "2026-11-02T02:00:17.040322+00:00"
+    },
+    {
+      "name": "full_10bands",
+      "status": "completed",
+      "started_at": "2026-11-02T02:00:17.042634+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/logs/21_full_10bands.log",
+      "completed_at": "2026-11-02T02:28:28.780706+00:00"
+    },
+    {
+      "name": "test_10bands",
+      "status": "completed",
+      "started_at": "2026-11-02T02:28:28.795147+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/logs/22_test_10bands.log",
+      "completed_at": "2026-11-02T02:29:03.620322+00:00"
+    }
+  ],
+  "created_at": "2026-11-02T00:14:40.938210+00:00",
+  "pid": 2957,
+  "updated_at": "2026-11-02T02:28:28.795434+00:00",
+  "current_stage": "test_10bands",
+  "completed_at": "2026-11-02T02:29:03.666016+00:00"
+}

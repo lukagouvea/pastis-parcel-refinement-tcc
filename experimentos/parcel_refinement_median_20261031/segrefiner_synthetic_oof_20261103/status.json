@@ -1,0 +1,9 @@
+{
+  "status": "prepared",
+  "production_training_started": false,
+  "stages": [
+    "synthetic",
+    "oof"
+  ],
+  "test_evaluated": false
+}

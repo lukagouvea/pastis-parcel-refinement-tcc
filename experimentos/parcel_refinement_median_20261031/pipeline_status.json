@@ -1,0 +1,46 @@
+{
+  "status": "completed",
+  "created_at": "2026-10-31T13:06:42.998867+00:00",
+  "stages_sha256": "2dfb8f20a128d50f38ec117114a23ed8fb85b4541b353ac350c1b367d679f373",
+  "jobs": [
+    {
+      "name": "prepare_hrnet_median",
+      "status": "completed",
+      "started_at": "2026-10-31T13:08:13.936494+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/logs/01_prepare_hrnet_median.log",
+      "completed_at": "2026-10-31T13:15:17.058264+00:00"
+    },
+    {
+      "name": "train_hrnet_oof",
+      "status": "completed",
+      "started_at": "2026-10-31T13:15:17.104114+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/logs/02_train_hrnet_oof.log",
+      "completed_at": "2026-11-01T07:36:39.765129+00:00"
+    },
+    {
+      "name": "hrnet_ap_ar_by_size",
+      "status": "completed",
+      "started_at": "2026-11-01T07:36:39.807749+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/logs/03_hrnet_ap_ar_by_size.log",
+      "completed_at": "2026-11-01T07:36:54.759965+00:00"
+    },
+    {
+      "name": "prepare_segrefiner_median",
+      "status": "completed",
+      "started_at": "2026-11-01T07:36:54.764385+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/logs/04_prepare_segrefiner_median.log",
+      "completed_at": "2026-11-01T07:37:06.733484+00:00"
+    },
+    {
+      "name": "train_test_segrefiner",
+      "status": "completed",
+      "started_at": "2026-11-01T07:37:06.736469+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/logs/05_train_test_segrefiner.log",
+      "completed_at": "2026-11-01T17:00:46.318288+00:00"
+    }
+  ],
+  "pid": 657,
+  "updated_at": "2026-11-01T07:37:06.736482+00:00",
+  "current_stage": "train_test_segrefiner",
+  "completed_at": "2026-11-01T17:00:46.347527+00:00"
+}

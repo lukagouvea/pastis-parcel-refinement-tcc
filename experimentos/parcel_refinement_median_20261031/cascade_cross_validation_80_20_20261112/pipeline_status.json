@@ -1,0 +1,158 @@
+{
+  "started_at": "2026-11-12T16:10:14.724755+00:00",
+  "stages_sha256": "51ff210a94ab41ccc9d32608449d2e1ccb693f6063e84caf783a3c87df19247e",
+  "jobs": [
+    {
+      "name": "split_2_synthetic_prepare",
+      "status": "completed",
+      "started_at": "2026-11-12T16:10:14.724805+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112/logs/01_split_2_synthetic_prepare.log",
+      "completed_at": "2026-11-12T16:10:44.244068+00:00"
+    },
+    {
+      "name": "split_2_synthetic_preflight",
+      "status": "completed",
+      "started_at": "2026-11-12T16:10:44.244917+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112/logs/02_split_2_synthetic_preflight.log",
+      "completed_at": "2026-11-12T16:10:55.850564+00:00"
+    },
+    {
+      "name": "split_2_synthetic_train",
+      "status": "completed",
+      "started_at": "2026-11-12T16:10:55.851379+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112/logs/03_split_2_synthetic_train.log",
+      "completed_at": "2026-11-12T21:03:23.170829+00:00"
+    },
+    {
+      "name": "split_2_mixed_prepare",
+      "status": "completed",
+      "started_at": "2026-11-12T21:03:23.209253+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112/logs/04_split_2_mixed_prepare.log",
+      "completed_at": "2026-11-12T21:04:29.220496+00:00"
+    },
+    {
+      "name": "split_2_mixed_run",
+      "status": "completed",
+      "started_at": "2026-11-12T21:04:29.224475+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112/logs/05_split_2_mixed_run.log",
+      "completed_at": "2026-11-12T21:59:13.825965+00:00"
+    },
+    {
+      "name": "split_3_synthetic_prepare",
+      "status": "completed",
+      "started_at": "2026-11-12T21:59:13.883374+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112/logs/06_split_3_synthetic_prepare.log",
+      "completed_at": "2026-11-12T21:59:47.959288+00:00"
+    },
+    {
+      "name": "split_3_synthetic_preflight",
+      "status": "completed",
+      "started_at": "2026-11-12T21:59:47.962224+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112/logs/07_split_3_synthetic_preflight.log",
+      "completed_at": "2026-11-12T21:59:59.935939+00:00"
+    },
+    {
+      "name": "split_3_synthetic_train",
+      "status": "completed",
+      "started_at": "2026-11-12T21:59:59.977401+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112/logs/08_split_3_synthetic_train.log",
+      "completed_at": "2026-11-13T02:55:46.737153+00:00"
+    },
+    {
+      "name": "split_3_mixed_prepare",
+      "status": "completed",
+      "started_at": "2026-11-13T02:55:46.786133+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112/logs/09_split_3_mixed_prepare.log",
+      "completed_at": "2026-11-13T02:56:40.415942+00:00"
+    },
+    {
+      "name": "split_3_mixed_run",
+      "status": "completed",
+      "started_at": "2026-11-13T02:56:40.419507+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112/logs/10_split_3_mixed_run.log",
+      "completed_at": "2026-11-13T03:48:53.647526+00:00"
+    },
+    {
+      "name": "split_4_synthetic_prepare",
+      "status": "completed",
+      "started_at": "2026-11-13T03:48:53.725997+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112/logs/11_split_4_synthetic_prepare.log",
+      "completed_at": "2026-11-13T03:49:25.359550+00:00"
+    },
+    {
+      "name": "split_4_synthetic_preflight",
+      "status": "completed",
+      "started_at": "2026-11-13T03:49:25.365992+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112/logs/12_split_4_synthetic_preflight.log",
+      "completed_at": "2026-11-13T03:49:37.041416+00:00"
+    },
+    {
+      "name": "split_4_synthetic_train",
+      "status": "completed",
+      "started_at": "2026-11-13T03:49:37.074107+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112/logs/13_split_4_synthetic_train.log",
+      "completed_at": "2026-11-13T08:38:36.687817+00:00"
+    },
+    {
+      "name": "split_4_mixed_prepare",
+      "status": "completed",
+      "started_at": "2026-11-13T08:38:36.723143+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112/logs/14_split_4_mixed_prepare.log",
+      "completed_at": "2026-11-13T08:39:31.499616+00:00"
+    },
+    {
+      "name": "split_4_mixed_run",
+      "status": "completed",
+      "started_at": "2026-11-13T08:39:31.502961+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112/logs/15_split_4_mixed_run.log",
+      "completed_at": "2026-11-13T09:37:08.568779+00:00"
+    },
+    {
+      "name": "split_5_synthetic_prepare",
+      "status": "completed",
+      "started_at": "2026-11-13T09:37:08.603888+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112/logs/16_split_5_synthetic_prepare.log",
+      "completed_at": "2026-11-13T09:37:37.858520+00:00"
+    },
+    {
+      "name": "split_5_synthetic_preflight",
+      "status": "completed",
+      "started_at": "2026-11-13T09:37:37.862565+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112/logs/17_split_5_synthetic_preflight.log",
+      "completed_at": "2026-11-13T09:37:49.555345+00:00"
+    },
+    {
+      "name": "split_5_synthetic_train",
+      "status": "completed",
+      "started_at": "2026-11-13T09:37:49.558129+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112/logs/18_split_5_synthetic_train.log",
+      "completed_at": "2026-11-13T14:31:05.678521+00:00"
+    },
+    {
+      "name": "split_5_mixed_prepare",
+      "status": "completed",
+      "started_at": "2026-11-13T14:31:05.968920+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112/logs/19_split_5_mixed_prepare.log",
+      "completed_at": "2026-11-13T14:32:08.578540+00:00"
+    },
+    {
+      "name": "split_5_mixed_run",
+      "status": "completed",
+      "started_at": "2026-11-13T14:32:08.581625+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112/logs/20_split_5_mixed_run.log",
+      "completed_at": "2026-11-13T15:25:57.185947+00:00"
+    },
+    {
+      "name": "summary",
+      "status": "completed",
+      "started_at": "2026-11-13T15:25:57.235670+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112/logs/21_summary.log",
+      "completed_at": "2026-11-13T15:29:44.809199+00:00"
+    }
+  ],
+  "status": "completed",
+  "pid": 4540,
+  "updated_at": "2026-11-13T15:25:57.235789+00:00",
+  "current_stage": "summary",
+  "completed_at": "2026-11-13T15:29:44.814826+00:00"
+}

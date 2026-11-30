@@ -1,0 +1,30 @@
+{
+  "config": {
+    "model": "SAMRefiner",
+    "producer": "neurofuser_cnn",
+    "coarse_root": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/neurofuser_cnn_cross_validation_20261115",
+    "sam_reference": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_hrnet_unet_cv_20261113",
+    "selection": "Transfer original HRNet/U-Net2D validation-selected parameters per split; no new search or training",
+    "rgb_bands": [
+      2,
+      1,
+      0
+    ],
+    "rgb_percentiles": [
+      2,
+      98
+    ],
+    "indirect_test_fold_dependency": true,
+    "independent_outer_test": false
+  },
+  "files": {
+    "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_neurofuser_cnn_cv_20261116/run_sam_neurocnn.py": "3d982e1484e732caacc21d09c3fde7e0c2202276f3ae052020febaf448920780",
+    "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_hrnet_unet_cv_20261113/config.json": "a2de09074e514cfb74f176c3ce206f5fb0b61a46fa0a0f1aec9d4ec8e06465e8",
+    "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_hrnet_unet_cv_20261113/selection.json": "e889b44471b4bba768cd95624d1ae680c3e7c81e0212984a7dfe72c08671ee83",
+    "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_hrnet_unet_cv_20261113/source_provenance.json": "95c1926c5c841e220e9a898b3d8ba5c8f8b1114fcfc6e9ba761e041d1cc10550",
+    "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_hrnet_unet_cv_20261113/completion.json": "bfed5766d7f4ef94bdc88b1fb5b444ad991b026e58433903c1d9f2b49dacd3d6",
+    "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/neurofuser_cnn_cross_validation_20261115/summary.json": "71a6e25deffa34175fedf9963cbca4fe7dab257775ad73f5a650be50ccb768e1",
+    "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/neurofuser_cnn_cross_validation_20261115/completion.json": "84f128f7e85bae9e9f8943c0bf54dc1e7cbb6727416522a4e9a0ff8c387a3550",
+    "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/neurofuser_cnn_cross_validation_20261115/inputs/manifest.json": "21bec7a41de01b5f440fa2e73ee0f6293db4ea7b8306557d9beba1fcb1bb6733"
+  }
+}

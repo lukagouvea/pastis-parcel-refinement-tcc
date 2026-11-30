@@ -1,0 +1,15 @@
+{
+  "source_run": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/unet_oof80_strong20_refiners_20261109",
+  "warm_sha256": "3de85e125ec346a5c275eff19b5b643958a35c59775357dbac18f97a14110dcf",
+  "cases": [
+    {"name": "control", "weight": 0.0},
+    {"name": "preserve_025", "weight": 0.25},
+    {"name": "preserve_05", "weight": 0.5},
+    {"name": "preserve_1", "weight": 1.0}
+  ],
+  "epochs": 10,
+  "patience": 3,
+  "retention": 0.9,
+  "margin": 0.25,
+  "learning_rate": 0.00001
+}

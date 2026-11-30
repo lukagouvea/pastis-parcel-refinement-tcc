@@ -1,0 +1,134 @@
+[
+  {
+    "name": "preflight_vit_b",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_hrnet_unet_cv_20261113/code/scripts/run_samrefiner_campaign.py",
+      "preflight_vit_b",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_hrnet_unet_cv_20261113"
+    ]
+  },
+  {
+    "name": "preflight_vit_h",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_hrnet_unet_cv_20261113/code/scripts/run_samrefiner_campaign.py",
+      "preflight_vit_h",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_hrnet_unet_cv_20261113"
+    ]
+  },
+  {
+    "name": "grid_vit_b",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_hrnet_unet_cv_20261113/code/scripts/run_samrefiner_campaign.py",
+      "grid_vit_b",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_hrnet_unet_cv_20261113"
+    ]
+  },
+  {
+    "name": "grid_vit_h",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_hrnet_unet_cv_20261113/code/scripts/run_samrefiner_campaign.py",
+      "grid_vit_h",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_hrnet_unet_cv_20261113"
+    ]
+  },
+  {
+    "name": "select",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_hrnet_unet_cv_20261113/code/scripts/run_samrefiner_campaign.py",
+      "select",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_hrnet_unet_cv_20261113"
+    ]
+  },
+  {
+    "name": "test_1",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_hrnet_unet_cv_20261113/code/scripts/run_samrefiner_campaign.py",
+      "test_1",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_hrnet_unet_cv_20261113"
+    ]
+  },
+  {
+    "name": "test_2",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_hrnet_unet_cv_20261113/code/scripts/run_samrefiner_campaign.py",
+      "test_2",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_hrnet_unet_cv_20261113"
+    ]
+  },
+  {
+    "name": "test_3",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_hrnet_unet_cv_20261113/code/scripts/run_samrefiner_campaign.py",
+      "test_3",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_hrnet_unet_cv_20261113"
+    ]
+  },
+  {
+    "name": "test_4",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_hrnet_unet_cv_20261113/code/scripts/run_samrefiner_campaign.py",
+      "test_4",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_hrnet_unet_cv_20261113"
+    ]
+  },
+  {
+    "name": "test_5",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_hrnet_unet_cv_20261113/code/scripts/run_samrefiner_campaign.py",
+      "test_5",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_hrnet_unet_cv_20261113"
+    ]
+  },
+  {
+    "name": "summary",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_hrnet_unet_cv_20261113/code/scripts/run_samrefiner_campaign.py",
+      "summary",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_hrnet_unet_cv_20261113"
+    ]
+  },
+  {
+    "name": "visuals",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_hrnet_unet_cv_20261113/code/scripts/run_samrefiner_campaign.py",
+      "visuals",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_hrnet_unet_cv_20261113"
+    ]
+  }
+]

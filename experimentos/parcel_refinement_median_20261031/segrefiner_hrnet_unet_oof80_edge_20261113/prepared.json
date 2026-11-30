@@ -1,0 +1,26 @@
+{
+  "model": "segrefiner",
+  "image_channels": 10,
+  "pretraining_reused": true,
+  "synthetic_epochs_completed": 60,
+  "synthetic_selected_epoch": 18,
+  "counts": {
+    "train": 1455,
+    "val": 482,
+    "test": 496
+  },
+  "samples_per_epoch": 7275,
+  "source_counts_per_epoch": {
+    "real": 5820,
+    "synthetic_strong": 1455
+  },
+  "conditional_real_producer_probability": {
+    "hrnet": 0.5,
+    "unet2d": 0.5
+  },
+  "loss": "bce_edge",
+  "epochs": 30,
+  "patience": 6,
+  "test_fold": 5,
+  "cross_validation": false
+}

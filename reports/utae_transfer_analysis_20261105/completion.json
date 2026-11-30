@@ -1,0 +1,20 @@
+{
+  "valid": true,
+  "files": {
+    "summary.json": "7c186f5851cc5cc64f8ffece2e8743e15e6dd07b617bd4cb3a96b59b259c8c50",
+    "analysis_script.py": "ed948fd725932c4d175b04b0443b77f4ed4bf3069eda07b9ed715fcd5280c661",
+    "README.md": "fc2a59180acc05c12453bbc11b3f205cb418856a3494115093576eb2acbcdd51",
+    "diagnosticos.pdf": "6398bbcb7cb1621dbc7e614a6a893bff8f9e29f9f1f5e879f85ca8bc432b42d1",
+    "sufficient_statistics.npz": "aecb1f9d0d31e832a2ff43aa84acd16af9e364712c46c453545e78a7ca783a1a",
+    "provenance.json": "58974500e6d72cc791b577526502d150d673511a2990be65e4f49cd2cb914c79",
+    "per_patch.json": "788deb72d9f9050d21a3214c8df3e81997b7a12194d44aea0e2b077f5215f4a4",
+    "class_region_statistics.npz": "0a37e92476cb5aec9bab1d737a83cdc002bdbca810ca76be863fe601b3339c3b",
+    "diagnosticos.png": "b1198ff21e6aa91ac00b7554d1eaecdbbf10f47bc8c7c80e987cea5f1e759c65",
+    "plot_diagnostics.py": "0299ceb9935447e668c8da2f59fba02cb37a6b775fcfa11058feae83da79ccc4"
+  },
+  "completed_at": "2026-11-06T01:45:34.938512+00:00",
+  "source_evaluation_completion_sha256": "1b15929d73f1d7cc58aad28b4030c6f99e79ce17ed6ecb6d5b1a831858e48a03",
+  "original_results_preserved": true,
+  "training_performed": false,
+  "new_inference_performed": false
+}

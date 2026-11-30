@@ -1,0 +1,11 @@
+{
+  "created_at": "2026-11-16T16:36:21.260706+00:00",
+  "files": {
+    "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_iou_lora_123_4_5_20261116/code/run_samrefiner_lora.py": "460247f5828597f443336f3b0aa1461d89dbbd8720b431e943bbdfac1b066330",
+    "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_iou_lora_123_4_5_20261116/code/iou_lora.py": "87d6f4ec379b972698769db596a3c1b430e5a21e090260cfa282be595edf33e4",
+    "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_iou_lora_123_4_5_20261116/config.json": "8d921f0d5f5cd234c5a29ea36d9e308ca722f979ae3ed49f4c1af8d10965fd72",
+    "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_hrnet_unet_cv_20261113/config.json": "a2de09074e514cfb74f176c3ce206f5fb0b61a46fa0a0f1aec9d4ec8e06465e8",
+    "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_hrnet_unet_cv_20261113/selection.json": "e889b44471b4bba768cd95624d1ae680c3e7c81e0212984a7dfe72c08671ee83",
+    "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_hrnet_unet_cv_20261113/source_provenance.json": "95c1926c5c841e220e9a898b3d8ba5c8f8b1114fcfc6e9ba761e041d1cc10550"
+  }
+}

@@ -1,0 +1,1474 @@
+{
+  "started_at": "2026-11-07T02:15:19.500411+00:00",
+  "root": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031",
+  "authorized_action": "Delete resume checkpoints of completed executions; preserve final weights and results",
+  "planned_count": 107,
+  "deleted": [
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_gdl_augmentation_20261102_v2/cases/10bands_baseline_geometry/.checkpoint_archive/trials/10bands_baseline_geometry/last_checkpoint.pt",
+      "size": 1084330769,
+      "allocated": 1084334080,
+      "inode": 2507410,
+      "mtime_ns": 1793667726823822400
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_gdl_augmentation_20261102_v2/cases/10bands_baseline_photo/.checkpoint_archive/trials/10bands_baseline_photo/last_checkpoint.pt",
+      "size": 1084330769,
+      "allocated": 1084334080,
+      "inode": 2508890,
+      "mtime_ns": 1793667986485842500
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_gdl_augmentation_20261102_v2/cases/10bands_gdl_geometry/.checkpoint_archive/trials/10bands_gdl_geometry/last_checkpoint.pt",
+      "size": 1084330769,
+      "allocated": 1084334080,
+      "inode": 2510368,
+      "mtime_ns": 1793668262668887100
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_gdl_augmentation_20261102_v2/cases/10bands_gdl_photo/.checkpoint_archive/trials/10bands_gdl_photo/last_checkpoint.pt",
+      "size": 1084330769,
+      "allocated": 1084334080,
+      "inode": 2511846,
+      "mtime_ns": 1793668534336114900
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_gdl_augmentation_20261102_v2/cases/rgb_baseline_geometry/.checkpoint_archive/trials/rgb_baseline_geometry/last_checkpoint.pt",
+      "size": 1083943697,
+      "allocated": 1083944960,
+      "inode": 2501496,
+      "mtime_ns": 1793666696210095500
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_gdl_augmentation_20261102_v2/cases/rgb_baseline_photo/.checkpoint_archive/trials/rgb_baseline_photo/last_checkpoint.pt",
+      "size": 1083943697,
+      "allocated": 1083944960,
+      "inode": 2502976,
+      "mtime_ns": 1793666961863745700
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_gdl_augmentation_20261102_v2/cases/rgb_gdl_geometry/.checkpoint_archive/trials/rgb_gdl_geometry/last_checkpoint.pt",
+      "size": 1083943697,
+      "allocated": 1083944960,
+      "inode": 2504454,
+      "mtime_ns": 1793667221191416400
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_gdl_augmentation_20261102_v2/cases/rgb_gdl_photo/.checkpoint_archive/trials/rgb_gdl_photo/last_checkpoint.pt",
+      "size": 1083943697,
+      "allocated": 1083944960,
+      "inode": 2505932,
+      "mtime_ns": 1793667468152178700
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/cases/10bands_bce/.checkpoint_archive/trials/10bands_bce/last_checkpoint.pt",
+      "size": 1084330641,
+      "allocated": 1084334080,
+      "inode": 77022,
+      "mtime_ns": 1793651298726139300
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/cases/10bands_bce_boundary/.checkpoint_archive/trials/10bands_bce_boundary/last_checkpoint.pt",
+      "size": 1084330769,
+      "allocated": 1084334080,
+      "inode": 167472,
+      "mtime_ns": 1793651570139060800
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/cases/10bands_bce_boundary_dice/.checkpoint_archive/trials/10bands_bce_boundary_dice/last_checkpoint.pt",
+      "size": 1084330769,
+      "allocated": 1084334080,
+      "inode": 168967,
+      "mtime_ns": 1793651815435106600
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/cases/10bands_bce_dice/.checkpoint_archive/trials/10bands_bce_dice/last_checkpoint.pt",
+      "size": 1084330769,
+      "allocated": 1084334080,
+      "inode": 170454,
+      "mtime_ns": 1793652055564090400
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/cases/10bands_bce_edge/.checkpoint_archive/trials/10bands_bce_edge/last_checkpoint.pt",
+      "size": 1084330769,
+      "allocated": 1084334080,
+      "inode": 171942,
+      "mtime_ns": 1793652295940008400
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/cases/10bands_bce_tanimoto/.checkpoint_archive/trials/10bands_bce_tanimoto/last_checkpoint.pt",
+      "size": 1084330769,
+      "allocated": 1084334080,
+      "inode": 173431,
+      "mtime_ns": 1793652536366886200
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/cases/10bands_dice/.checkpoint_archive/trials/10bands_dice/last_checkpoint.pt",
+      "size": 1084330769,
+      "allocated": 1084334080,
+      "inode": 174919,
+      "mtime_ns": 1793652779365715900
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/cases/10bands_native/.checkpoint_archive/trials/10bands_native/last_checkpoint.pt",
+      "size": 1084330641,
+      "allocated": 1084334080,
+      "inode": 176407,
+      "mtime_ns": 1793653040301368100
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/cases/rgb_bce/.checkpoint_archive/trials/rgb_bce/last_checkpoint.pt",
+      "size": 1083943569,
+      "allocated": 1083944960,
+      "inode": 177895,
+      "mtime_ns": 1793653304751977400
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/cases/rgb_bce_boundary/.checkpoint_archive/trials/rgb_bce_boundary/last_checkpoint.pt",
+      "size": 1083943697,
+      "allocated": 1083944960,
+      "inode": 179382,
+      "mtime_ns": 1793653580027704400
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/cases/rgb_bce_boundary_dice/.checkpoint_archive/trials/rgb_bce_boundary_dice/last_checkpoint.pt",
+      "size": 1083943697,
+      "allocated": 1083944960,
+      "inode": 180872,
+      "mtime_ns": 1793653828636654500
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/cases/rgb_bce_dice/.checkpoint_archive/trials/rgb_bce_dice/last_checkpoint.pt",
+      "size": 1083943697,
+      "allocated": 1083944960,
+      "inode": 182367,
+      "mtime_ns": 1793654096910368300
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/cases/rgb_bce_edge/.checkpoint_archive/trials/rgb_bce_edge/last_checkpoint.pt",
+      "size": 1083943697,
+      "allocated": 1083944960,
+      "inode": 183863,
+      "mtime_ns": 1793654362581058600
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/cases/rgb_bce_tanimoto/.checkpoint_archive/trials/rgb_bce_tanimoto/last_checkpoint.pt",
+      "size": 1083943697,
+      "allocated": 1083944960,
+      "inode": 185358,
+      "mtime_ns": 1793654624221757500
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/cases/rgb_dice/.checkpoint_archive/trials/rgb_dice/last_checkpoint.pt",
+      "size": 1083943697,
+      "allocated": 1083944960,
+      "inode": 187006,
+      "mtime_ns": 1793654881061483300
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/cases/rgb_native/.checkpoint_archive/trials/rgb_native/last_checkpoint.pt",
+      "size": 1083943569,
+      "allocated": 1083944960,
+      "inode": 2499753,
+      "mtime_ns": 1793655240712284400
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_counts_20261104/trials/10bands_oof_control/last_checkpoint.pt",
+      "size": 1084331857,
+      "allocated": 1084334080,
+      "inode": 2565338,
+      "mtime_ns": 1793878055853613900
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_counts_20261104/trials/10bands_synthetic_1/last_checkpoint.pt",
+      "size": 1084331857,
+      "allocated": 1084334080,
+      "inode": 2547221,
+      "mtime_ns": 1793857121456745400
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_counts_20261104/trials/10bands_synthetic_16/last_checkpoint.pt",
+      "size": 1084331857,
+      "allocated": 1084334080,
+      "inode": 2560809,
+      "mtime_ns": 1793872856116234200
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_counts_20261104/trials/10bands_synthetic_4/last_checkpoint.pt",
+      "size": 1084331857,
+      "allocated": 1084334080,
+      "inode": 2551749,
+      "mtime_ns": 1793862371975507300
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_counts_20261104/trials/10bands_synthetic_8/last_checkpoint.pt",
+      "size": 1084331857,
+      "allocated": 1084334080,
+      "inode": 2556280,
+      "mtime_ns": 1793867614279656000
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_counts_20261104/trials/rgb_oof_control/last_checkpoint.pt",
+      "size": 1083944785,
+      "allocated": 1083944960,
+      "inode": 2563073,
+      "mtime_ns": 1793875441791139700
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_counts_20261104/trials/rgb_synthetic_1/last_checkpoint.pt",
+      "size": 1083944785,
+      "allocated": 1083944960,
+      "inode": 2544953,
+      "mtime_ns": 1793854503819494900
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_counts_20261104/trials/rgb_synthetic_16/last_checkpoint.pt",
+      "size": 1083944785,
+      "allocated": 1083944960,
+      "inode": 2558547,
+      "mtime_ns": 1793870214400999900
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_counts_20261104/trials/rgb_synthetic_4/last_checkpoint.pt",
+      "size": 1083944785,
+      "allocated": 1083944960,
+      "inode": 2549484,
+      "mtime_ns": 1793859726606573200
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_counts_20261104/trials/rgb_synthetic_8/last_checkpoint.pt",
+      "size": 1083944785,
+      "allocated": 1083944960,
+      "inode": 2554014,
+      "mtime_ns": 1793864977247366600
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_rgb4_full_20261105/full/rgb_synthetic_4/last_checkpoint.pt",
+      "size": 1083951889,
+      "allocated": 1083953152,
+      "inode": 2581556,
+      "mtime_ns": 1793891543196598400
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_three_class_gdl_20261102/.checkpoint_archive/full/10bands/last_checkpoint.pt",
+      "size": 1084651601,
+      "allocated": 1084653568,
+      "inode": 2521897,
+      "mtime_ns": 1793676213682456800
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_three_class_gdl_20261102/.checkpoint_archive/full/rgb/last_checkpoint.pt",
+      "size": 1084278161,
+      "allocated": 1084280832,
+      "inode": 2516972,
+      "mtime_ns": 1793675110356559800
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/.checkpoint_archive/full/10bands_bce_edge/last_checkpoint.pt",
+      "size": 1084354257,
+      "allocated": 1084354560,
+      "inode": 2497093,
+      "mtime_ns": 1793586487831855300
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/.checkpoint_archive/trials/10bands_bce_boundary/last_checkpoint.pt",
+      "size": 1084330769,
+      "allocated": 1084334080,
+      "inode": 2488198,
+      "mtime_ns": 1793582873379876100
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/.checkpoint_archive/trials/10bands_bce_boundary_dice/last_checkpoint.pt",
+      "size": 1084330769,
+      "allocated": 1084334080,
+      "inode": 2489673,
+      "mtime_ns": 1793583098174109800
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/.checkpoint_archive/trials/10bands_bce_dice/last_checkpoint.pt",
+      "size": 1084330769,
+      "allocated": 1084334080,
+      "inode": 2486726,
+      "mtime_ns": 1793582613006776200
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/.checkpoint_archive/trials/10bands_bce_edge/last_checkpoint.pt",
+      "size": 1084330769,
+      "allocated": 1084334080,
+      "inode": 2491144,
+      "mtime_ns": 1793583329661214700
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/.checkpoint_archive/trials/10bands_bce_tanimoto/last_checkpoint.pt",
+      "size": 1084330769,
+      "allocated": 1084334080,
+      "inode": 2483784,
+      "mtime_ns": 1793582118573544500
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/.checkpoint_archive/trials/10bands_dice/last_checkpoint.pt",
+      "size": 1084330769,
+      "allocated": 1084334080,
+      "inode": 2485255,
+      "mtime_ns": 1793582348012447100
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/full/rgb_bce_edge/last_checkpoint.pt",
+      "size": 1083957841,
+      "allocated": 1083961344,
+      "inode": 2491173,
+      "mtime_ns": 1793584749357180300
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/trials/10bands_bce/last_checkpoint.pt",
+      "size": 1084330641,
+      "allocated": 1084334080,
+      "inode": 2480838,
+      "mtime_ns": 1793581841932954800
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/trials/10bands_native/last_checkpoint.pt",
+      "size": 1084330641,
+      "allocated": 1084334080,
+      "inode": 2479368,
+      "mtime_ns": 1793581516449760200
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/trials/rgb_bce/last_checkpoint.pt",
+      "size": 1083943569,
+      "allocated": 1083944960,
+      "inode": 2469075,
+      "mtime_ns": 1793579120661030900
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/trials/rgb_bce_boundary/last_checkpoint.pt",
+      "size": 1083943697,
+      "allocated": 1083944960,
+      "inode": 2474964,
+      "mtime_ns": 1793580356097219300
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/trials/rgb_bce_boundary_dice/last_checkpoint.pt",
+      "size": 1083943697,
+      "allocated": 1083944960,
+      "inode": 2476443,
+      "mtime_ns": 1793580744012667200
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/trials/rgb_bce_dice/last_checkpoint.pt",
+      "size": 1083943697,
+      "allocated": 1083944960,
+      "inode": 2473499,
+      "mtime_ns": 1793580039963689100
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/trials/rgb_bce_edge/last_checkpoint.pt",
+      "size": 1083943697,
+      "allocated": 1083944960,
+      "inode": 2477896,
+      "mtime_ns": 1793581111115742300
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/trials/rgb_bce_tanimoto/last_checkpoint.pt",
+      "size": 1083943697,
+      "allocated": 1083944960,
+      "inode": 2470548,
+      "mtime_ns": 1793579406546637800
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/trials/rgb_dice/last_checkpoint.pt",
+      "size": 1083943697,
+      "allocated": 1083944960,
+      "inode": 2472006,
+      "mtime_ns": 1793579729764765200
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/trials/rgb_native/last_checkpoint.pt",
+      "size": 1083943569,
+      "allocated": 1083944960,
+      "inode": 2467605,
+      "mtime_ns": 1793578870485158100
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/checkpoint_selection_ap_ar_20261102_verified/replay_segrefiner_rgb/rgb/last_checkpoint.pt",
+      "size": 1631360369,
+      "allocated": 1631363072,
+      "inode": 2499266,
+      "mtime_ns": 1793648863287580400
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/delineation_pilot_preflight_20261101/bce_boundary/last_checkpoint.pt",
+      "size": 1631359729,
+      "allocated": 1631363072,
+      "inode": 2462120,
+      "mtime_ns": 1793562855702078600
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/delineation_pilot_preflight_20261101/bce_boundary_dice/last_checkpoint.pt",
+      "size": 1631359729,
+      "allocated": 1631363072,
+      "inode": 2462144,
+      "mtime_ns": 1793562942366520000
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/delineation_pilot_preflight_20261101/bce_dice/last_checkpoint.pt",
+      "size": 1631359729,
+      "allocated": 1631363072,
+      "inode": 2462087,
+      "mtime_ns": 1793562799125356400
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/delineation_pilot_preflight_20261101/bce_edge/last_checkpoint.pt",
+      "size": 1631359729,
+      "allocated": 1631363072,
+      "inode": 2462171,
+      "mtime_ns": 1793563029360467700
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/delineation_pilot_preflight_20261101/dice/last_checkpoint.pt",
+      "size": 1631359729,
+      "allocated": 1631363072,
+      "inode": 2462069,
+      "mtime_ns": 1793562753787342800
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/hrnet_median_oof_20261031/training/fold_1/last_checkpoint.pt",
+      "size": 1128673079,
+      "allocated": 1128673280,
+      "inode": 2433757,
+      "mtime_ns": 1793465805395732300
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/hrnet_median_oof_20261031/training/fold_2/last_checkpoint.pt",
+      "size": 1128673079,
+      "allocated": 1128673280,
+      "inode": 2447051,
+      "mtime_ns": 1793478996149114100
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/hrnet_median_oof_20261031/training/fold_3/last_checkpoint.pt",
+      "size": 1128673079,
+      "allocated": 1128673280,
+      "inode": 2449027,
+      "mtime_ns": 1793492066475337300
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/hrnet_median_oof_20261031/training/fold_4/last_checkpoint.pt",
+      "size": 1128673143,
+      "allocated": 1128673280,
+      "inode": 2451035,
+      "mtime_ns": 1793505379292189600
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/hrnet_median_oof_20261031/training/fold_5/last_checkpoint.pt",
+      "size": 1128673143,
+      "allocated": 1128673280,
+      "inode": 2452941,
+      "mtime_ns": 1793518554749894200
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/preflight/hrnet_median_oof_20261031/training/fold_1/last_checkpoint.pt",
+      "size": 1128600119,
+      "allocated": 1128603648,
+      "inode": 2434139,
+      "mtime_ns": 1793451838787449500
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/preflight/hrnet_median_oof_20261031/training/fold_2/last_checkpoint.pt",
+      "size": 1128600119,
+      "allocated": 1128603648,
+      "inode": 2434181,
+      "mtime_ns": 1793451863661711700
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/preflight/hrnet_median_oof_20261031/training/fold_3/last_checkpoint.pt",
+      "size": 1128600119,
+      "allocated": 1128603648,
+      "inode": 2434213,
+      "mtime_ns": 1793451899529683000
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/preflight/hrnet_median_oof_20261031/training/fold_4/last_checkpoint.pt",
+      "size": 1128600119,
+      "allocated": 1128603648,
+      "inode": 2434245,
+      "mtime_ns": 1793451941656251500
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/preflight/hrnet_median_oof_20261031/training/fold_5/last_checkpoint.pt",
+      "size": 1128600119,
+      "allocated": 1128603648,
+      "inode": 2434277,
+      "mtime_ns": 1793451968105599400
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/preflight/segrefiner_median_split123_4_5_20261031/last_checkpoint.pt",
+      "size": 1631361713,
+      "allocated": 1631363072,
+      "inode": 2434488,
+      "mtime_ns": 1793452035444069200
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_agnostic_es_vs60_20261105/trials/early_stop/last_checkpoint.pt",
+      "size": 1631513187,
+      "allocated": 1631514624,
+      "inode": 2617752,
+      "mtime_ns": 1793947271815014500
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_agnostic_es_vs60_20261105/trials/long_60/last_checkpoint.pt",
+      "size": 1631582819,
+      "allocated": 1631584256,
+      "inode": 2677857,
+      "mtime_ns": 1794007397363531100
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_delineation_pilot_20261101/bce_boundary/last_checkpoint.pt",
+      "size": 1631361969,
+      "allocated": 1631363072,
+      "inode": 2464181,
+      "mtime_ns": 1793566301186493600
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_delineation_pilot_20261101/bce_boundary_dice/last_checkpoint.pt",
+      "size": 1631361969,
+      "allocated": 1631363072,
+      "inode": 2465179,
+      "mtime_ns": 1793567470567886900
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_delineation_pilot_20261101/bce_dice/last_checkpoint.pt",
+      "size": 1631361969,
+      "allocated": 1631363072,
+      "inode": 2463186,
+      "mtime_ns": 1793565063270357100
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_delineation_pilot_20261101/bce_edge/last_checkpoint.pt",
+      "size": 1631361969,
+      "allocated": 1631363072,
+      "inode": 2466146,
+      "mtime_ns": 1793568592357747500
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_delineation_pilot_20261101/dice/last_checkpoint.pt",
+      "size": 1631361969,
+      "allocated": 1631363072,
+      "inode": 2462197,
+      "mtime_ns": 1793563830804276900
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_median_split123_4_5_20261031/last_checkpoint.pt",
+      "size": 1839820197,
+      "allocated": 1839820800,
+      "inode": 2455013,
+      "mtime_ns": 1793552011753682900
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_spectral_pilot_20261102/rgb/last_checkpoint.pt",
+      "size": 1631362097,
+      "allocated": 1631363072,
+      "inode": 2497220,
+      "mtime_ns": 1793629468229536600
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_spectral_pilot_20261102/ten_bands/last_checkpoint.pt",
+      "size": 1631493475,
+      "allocated": 1631494144,
+      "inode": 2498218,
+      "mtime_ns": 1793630658330511200
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_4_full_20261105/full/ten_bands_adamw_3em06/last_checkpoint.pt",
+      "size": 1631502243,
+      "allocated": 1631502336,
+      "inode": 2594904,
+      "mtime_ns": 1793916321597034900
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_oof_20261103/oof/last_checkpoint.pt",
+      "size": 1839818085,
+      "allocated": 1839820800,
+      "inode": 2522511,
+      "mtime_ns": 1793781587684446700
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_oof_20261103/synthetic/last_checkpoint.pt",
+      "size": 1631370097,
+      "allocated": 1631371264,
+      "inode": 2522363,
+      "mtime_ns": 1793749540714196000
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_oof_smoke_20261103/oof/last_checkpoint.pt",
+      "size": 1631361649,
+      "allocated": 1631363072,
+      "inode": 2522285,
+      "mtime_ns": 1793733859461896300
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_oof_smoke_20261103/synthetic/last_checkpoint.pt",
+      "size": 1631361649,
+      "allocated": 1631363072,
+      "inode": 2521999,
+      "mtime_ns": 1793733761611282400
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_search_20261104/rgb_adamw_1em05/last_checkpoint.pt",
+      "size": 1631363057,
+      "allocated": 1631363072,
+      "inode": 2526250,
+      "mtime_ns": 1793805864085339800
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_search_20261104/rgb_adamw_3em05/last_checkpoint.pt",
+      "size": 1631363057,
+      "allocated": 1631363072,
+      "inode": 2532329,
+      "mtime_ns": 1793822377357293400
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_search_20261104/rgb_adamw_3em06/last_checkpoint.pt",
+      "size": 1631363057,
+      "allocated": 1631363072,
+      "inode": 2529291,
+      "mtime_ns": 1793814160281905700
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_search_20261104/rgb_sgd_0p001/last_checkpoint.pt",
+      "size": 1290250893,
+      "allocated": 1290252288,
+      "inode": 2535368,
+      "mtime_ns": 1793830776612245100
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_search_20261104/rgb_sgd_0p003/last_checkpoint.pt",
+      "size": 1290250893,
+      "allocated": 1290252288,
+      "inode": 2538409,
+      "mtime_ns": 1793838890043496500
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_search_20261104/rgb_sgd_0p01/last_checkpoint.pt",
+      "size": 1290250893,
+      "allocated": 1290252288,
+      "inode": 2541588,
+      "mtime_ns": 1793847299077074100
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_search_20261104/ten_bands_adamw_1em05/last_checkpoint.pt",
+      "size": 1631494499,
+      "allocated": 1631498240,
+      "inode": 2527771,
+      "mtime_ns": 1793810145616637800
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_search_20261104/ten_bands_adamw_3em05/last_checkpoint.pt",
+      "size": 1631494499,
+      "allocated": 1631498240,
+      "inode": 2533849,
+      "mtime_ns": 1793826797236011600
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_search_20261104/ten_bands_adamw_3em06/last_checkpoint.pt",
+      "size": 1631494499,
+      "allocated": 1631498240,
+      "inode": 2530810,
+      "mtime_ns": 1793818312545841700
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_search_20261104/ten_bands_sgd_0p001/last_checkpoint.pt",
+      "size": 1290349419,
+      "allocated": 1290350592,
+      "inode": 2536888,
+      "mtime_ns": 1793834902105629700
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_search_20261104/ten_bands_sgd_0p003/last_checkpoint.pt",
+      "size": 1290349419,
+      "allocated": 1290350592,
+      "inode": 2539928,
+      "mtime_ns": 1793843230944196900
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_search_20261104/ten_bands_sgd_0p01/last_checkpoint.pt",
+      "size": 1290349419,
+      "allocated": 1290350592,
+      "inode": 2543105,
+      "mtime_ns": 1793851447256065500
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_tanimoto_pilot_20261101/bce/last_checkpoint.pt",
+      "size": 1631361969,
+      "allocated": 1631363072,
+      "inode": 2459897,
+      "mtime_ns": 1793561012659069800
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_tanimoto_pilot_20261101/bce_tanimoto/last_checkpoint.pt",
+      "size": 1631361969,
+      "allocated": 1631363072,
+      "inode": 2461049,
+      "mtime_ns": 1793562253456678200
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_texture_pilot_20261101/texture_0/last_checkpoint.pt",
+      "size": 1631361841,
+      "allocated": 1631363072,
+      "inode": 2458680,
+      "mtime_ns": 1793556892459002400
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_texture_pilot_20261101/texture_1/last_checkpoint.pt",
+      "size": 1631361841,
+      "allocated": 1631363072,
+      "inode": 2457685,
+      "mtime_ns": 1793555781116825800
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_texture_pilot_20261101/texture_5/last_checkpoint.pt",
+      "size": 1631361841,
+      "allocated": 1631363072,
+      "inode": 2456708,
+      "mtime_ns": 1793554668415274300
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/tanimoto_pilot_preflight_20261101/bce/last_checkpoint.pt",
+      "size": 1631359729,
+      "allocated": 1631363072,
+      "inode": 2459754,
+      "mtime_ns": 1793560143749311000
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/tanimoto_pilot_preflight_20261101/bce_tanimoto/last_checkpoint.pt",
+      "size": 1631359729,
+      "allocated": 1631363072,
+      "inode": 2459829,
+      "mtime_ns": 1793560201056529500
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/texture_pilot_preflight_20261101/texture_5/last_checkpoint.pt",
+      "size": 1631359665,
+      "allocated": 1631363072,
+      "inode": 2456599,
+      "mtime_ns": 1793553857516553000
+    }
+  ],
+  "skipped": [
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/checkpoint_selection_ap_ar_20261102/replay_segrefiner_rgb/rgb/last_checkpoint.pt",
+      "reason": "failed execution without completion summary"
+    }
+  ],
+  "protected_weights": [
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/.checkpoint_archive/full/10bands_bce_edge/best_model.pth",
+      "size": 271210443,
+      "inode": 2495594,
+      "mtime_ns": 1793586064995808000
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/.checkpoint_archive/trials/10bands_bce_boundary/best_model.pth",
+      "size": 271210443,
+      "inode": 2488197,
+      "mtime_ns": 1793582873971871600
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/.checkpoint_archive/trials/10bands_bce_boundary_dice/best_model.pth",
+      "size": 271210443,
+      "inode": 2489669,
+      "mtime_ns": 1793583098757105100
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/.checkpoint_archive/trials/10bands_bce_dice/best_model.pth",
+      "size": 271210443,
+      "inode": 2486725,
+      "mtime_ns": 1793582491142586200
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/.checkpoint_archive/trials/10bands_bce_edge/best_model.pth",
+      "size": 271210443,
+      "inode": 2491142,
+      "mtime_ns": 1793583330152210600
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/.checkpoint_archive/trials/10bands_bce_tanimoto/best_model.pth",
+      "size": 271210443,
+      "inode": 2483783,
+      "mtime_ns": 1793582119131542300
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/.checkpoint_archive/trials/10bands_dice/best_model.pth",
+      "size": 271210443,
+      "inode": 2485254,
+      "mtime_ns": 1793582348537444200
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/full/rgb_bce_edge/best_model.pth",
+      "size": 271113675,
+      "inode": 2491165,
+      "mtime_ns": 1793584256991464300
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/trials/10bands_bce/best_model.pth",
+      "size": 271210443,
+      "inode": 2480860,
+      "mtime_ns": 1793581880274709600
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/trials/10bands_native/best_model.pth",
+      "size": 271210443,
+      "inode": 2479374,
+      "mtime_ns": 1793581518692717100
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/trials/rgb_bce/best_model.pth",
+      "size": 271113675,
+      "inode": 2469081,
+      "mtime_ns": 1793579122938160200
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/trials/rgb_bce_boundary/best_model.pth",
+      "size": 271113675,
+      "inode": 2474969,
+      "mtime_ns": 1793580362440375500
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/trials/rgb_bce_boundary_dice/best_model.pth",
+      "size": 271113675,
+      "inode": 2476424,
+      "mtime_ns": 1793580746337353700
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/trials/rgb_bce_dice/best_model.pth",
+      "size": 271113675,
+      "inode": 2472020,
+      "mtime_ns": 1793580042405304100
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/trials/rgb_bce_edge/best_model.pth",
+      "size": 271113675,
+      "inode": 2477899,
+      "mtime_ns": 1793581114620578800
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/trials/rgb_bce_tanimoto/best_model.pth",
+      "size": 271113675,
+      "inode": 2470550,
+      "mtime_ns": 1793579408906167300
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/trials/rgb_dice/best_model.pth",
+      "size": 271113675,
+      "inode": 2472019,
+      "mtime_ns": 1793579734295759500
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/trials/rgb_native/best_model.pth",
+      "size": 271113675,
+      "inode": 2467601,
+      "mtime_ns": 1793578803201233000
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_pipeline_smoke_20261101/full/10bands_native/best_model.pth",
+      "size": 271210443,
+      "inode": 2467384,
+      "mtime_ns": 1793578213556073000
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_pipeline_smoke_20261101/full/rgb_native/best_model.pth",
+      "size": 271113675,
+      "inode": 2467334,
+      "mtime_ns": 1793578191248069700
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_pipeline_smoke_20261101/trials/10bands_native/best_model.pth",
+      "size": 271210443,
+      "inode": 2467299,
+      "mtime_ns": 1793578170777998200
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_pipeline_smoke_20261101/trials/rgb_native/best_model.pth",
+      "size": 271113675,
+      "inode": 2467288,
+      "mtime_ns": 1793578155636259000
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_gdl_augmentation_20261102_v2/cases/10bands_baseline_geometry/.checkpoint_archive/trials/10bands_baseline_geometry/best_model.pth",
+      "size": 271210443,
+      "inode": 2507409,
+      "mtime_ns": 1793667669276347500
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_gdl_augmentation_20261102_v2/cases/10bands_baseline_photo/.checkpoint_archive/trials/10bands_baseline_photo/best_model.pth",
+      "size": 271210443,
+      "inode": 2508889,
+      "mtime_ns": 1793667920436579500
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_gdl_augmentation_20261102_v2/cases/10bands_gdl_geometry/.checkpoint_archive/trials/10bands_gdl_geometry/best_model.pth",
+      "size": 271210443,
+      "inode": 2510367,
+      "mtime_ns": 1793668263259880900
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_gdl_augmentation_20261102_v2/cases/10bands_gdl_photo/.checkpoint_archive/trials/10bands_gdl_photo/best_model.pth",
+      "size": 271210443,
+      "inode": 2511845,
+      "mtime_ns": 1793668534954108700
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_gdl_augmentation_20261102_v2/cases/rgb_baseline_geometry/.checkpoint_archive/trials/rgb_baseline_geometry/best_model.pth",
+      "size": 271113675,
+      "inode": 2501495,
+      "mtime_ns": 1793666634883630500
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_gdl_augmentation_20261102_v2/cases/rgb_baseline_photo/.checkpoint_archive/trials/rgb_baseline_photo/best_model.pth",
+      "size": 271113675,
+      "inode": 2502975,
+      "mtime_ns": 1793666898687308500
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_gdl_augmentation_20261102_v2/cases/rgb_gdl_geometry/.checkpoint_archive/trials/rgb_gdl_geometry/best_model.pth",
+      "size": 271113675,
+      "inode": 2504453,
+      "mtime_ns": 1793667221832410700
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_gdl_augmentation_20261102_v2/cases/rgb_gdl_photo/.checkpoint_archive/trials/rgb_gdl_photo/best_model.pth",
+      "size": 271113675,
+      "inode": 2505931,
+      "mtime_ns": 1793667468704173700
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/cases/10bands_bce/.checkpoint_archive/trials/10bands_bce/best_model.pth",
+      "size": 271210443,
+      "inode": 77021,
+      "mtime_ns": 1793651236728720600
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/cases/10bands_bce_boundary/.checkpoint_archive/trials/10bands_bce_boundary/best_model.pth",
+      "size": 271210443,
+      "inode": 167471,
+      "mtime_ns": 1793651436318060100
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/cases/10bands_bce_boundary_dice/.checkpoint_archive/trials/10bands_bce_boundary_dice/best_model.pth",
+      "size": 271210443,
+      "inode": 168966,
+      "mtime_ns": 1793651816060101500
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/cases/10bands_bce_dice/.checkpoint_archive/trials/10bands_bce_dice/best_model.pth",
+      "size": 271210443,
+      "inode": 170453,
+      "mtime_ns": 1793651941036061900
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/cases/10bands_bce_edge/.checkpoint_archive/trials/10bands_bce_edge/best_model.pth",
+      "size": 271210443,
+      "inode": 171941,
+      "mtime_ns": 1793652237752516800
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/cases/10bands_bce_tanimoto/.checkpoint_archive/trials/10bands_bce_tanimoto/best_model.pth",
+      "size": 271210443,
+      "inode": 173430,
+      "mtime_ns": 1793652478642398400
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/cases/10bands_dice/.checkpoint_archive/trials/10bands_dice/best_model.pth",
+      "size": 271210443,
+      "inode": 174918,
+      "mtime_ns": 1793652780070709600
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/cases/10bands_native/.checkpoint_archive/trials/10bands_native/best_model.pth",
+      "size": 271210443,
+      "inode": 176406,
+      "mtime_ns": 1793652978233927700
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/cases/rgb_bce/.checkpoint_archive/trials/rgb_bce/best_model.pth",
+      "size": 271113675,
+      "inode": 177894,
+      "mtime_ns": 1793653247815492800
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/cases/rgb_bce_boundary/.checkpoint_archive/trials/rgb_bce_boundary/best_model.pth",
+      "size": 271113675,
+      "inode": 179381,
+      "mtime_ns": 1793653449301742200
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/cases/rgb_bce_boundary_dice/.checkpoint_archive/trials/rgb_bce_boundary_dice/best_model.pth",
+      "size": 271113675,
+      "inode": 180871,
+      "mtime_ns": 1793653769748147300
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/cases/rgb_bce_dice/.checkpoint_archive/trials/rgb_bce_dice/best_model.pth",
+      "size": 271113675,
+      "inode": 182366,
+      "mtime_ns": 1793653979024380100
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/cases/rgb_bce_edge/.checkpoint_archive/trials/rgb_bce_edge/best_model.pth",
+      "size": 271113675,
+      "inode": 183862,
+      "mtime_ns": 1793654303495575100
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/cases/rgb_bce_tanimoto/.checkpoint_archive/trials/rgb_bce_tanimoto/best_model.pth",
+      "size": 271113675,
+      "inode": 185357,
+      "mtime_ns": 1793654507994782100
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/cases/rgb_dice/.checkpoint_archive/trials/rgb_dice/best_model.pth",
+      "size": 271113675,
+      "inode": 187004,
+      "mtime_ns": 1793654881722477500
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/cases/rgb_native/.checkpoint_archive/trials/rgb_native/best_model.pth",
+      "size": 271113675,
+      "inode": 2499752,
+      "mtime_ns": 1793655182866799700
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_counts_20261104/trials/10bands_oof_control/best_model.pth",
+      "size": 271210443,
+      "inode": 2564943,
+      "mtime_ns": 1793876363270911400
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_counts_20261104/trials/10bands_synthetic_1/best_model.pth",
+      "size": 271210443,
+      "inode": 2547223,
+      "mtime_ns": 1793857123655696400
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_counts_20261104/trials/10bands_synthetic_16/best_model.pth",
+      "size": 271210443,
+      "inode": 2560212,
+      "mtime_ns": 1793871143829480400
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_counts_20261104/trials/10bands_synthetic_4/best_model.pth",
+      "size": 271210443,
+      "inode": 2551354,
+      "mtime_ns": 1793860659330599900
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_counts_20261104/trials/10bands_synthetic_8/best_model.pth",
+      "size": 271210443,
+      "inode": 2556284,
+      "mtime_ns": 1793867616525211400
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_counts_20261104/trials/rgb_oof_control/best_model.pth",
+      "size": 271113675,
+      "inode": 2562678,
+      "mtime_ns": 1793873780502305000
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_counts_20261104/trials/rgb_synthetic_1/best_model.pth",
+      "size": 271113675,
+      "inode": 2544757,
+      "mtime_ns": 1793853656587237300
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_counts_20261104/trials/rgb_synthetic_16/best_model.pth",
+      "size": 271113675,
+      "inode": 2558351,
+      "mtime_ns": 1793869370371470700
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_counts_20261104/trials/rgb_synthetic_4/best_model.pth",
+      "size": 271113675,
+      "inode": 2549289,
+      "mtime_ns": 1793858881960656400
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_counts_20261104/trials/rgb_synthetic_8/best_model.pth",
+      "size": 271113675,
+      "inode": 2554018,
+      "mtime_ns": 1793864979496593800
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_rgb4_full_20261105/full/rgb_synthetic_4/best_model.pth",
+      "size": 271113675,
+      "inode": 2572850,
+      "mtime_ns": 1793886479583048700
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_three_class_gdl_20261102/.checkpoint_archive/full/10bands/best_model.pth",
+      "size": 271286475,
+      "inode": 2519407,
+      "mtime_ns": 1793675772079308500
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_three_class_gdl_20261102/.checkpoint_archive/full/rgb/best_model.pth",
+      "size": 271189707,
+      "inode": 2514482,
+      "mtime_ns": 1793674678031655800
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/checkpoint_selection_ap_ar_20261102/replay_segrefiner_rgb/rgb/best_model.pth",
+      "size": 474569783,
+      "inode": 2499223,
+      "mtime_ns": 1793648429982813100
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/checkpoint_selection_ap_ar_20261102_verified/replay_segrefiner_rgb/rgb/best_model.pth",
+      "size": 474569783,
+      "inode": 2499269,
+      "mtime_ns": 1793648867356706400
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/delineation_pilot_preflight_20261101/bce_boundary/best_model.pth",
+      "size": 474569783,
+      "inode": 2462124,
+      "mtime_ns": 1793562865264945900
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/delineation_pilot_preflight_20261101/bce_boundary_dice/best_model.pth",
+      "size": 474569783,
+      "inode": 2462149,
+      "mtime_ns": 1793562946444859600
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/delineation_pilot_preflight_20261101/bce_dice/best_model.pth",
+      "size": 474569783,
+      "inode": 2462098,
+      "mtime_ns": 1793562803525893400
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/delineation_pilot_preflight_20261101/bce_edge/best_model.pth",
+      "size": 474569783,
+      "inode": 2462169,
+      "mtime_ns": 1793563051058257700
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/delineation_pilot_preflight_20261101/dice/best_model.pth",
+      "size": 474569783,
+      "inode": 2462073,
+      "mtime_ns": 1793562757850232400
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/hrnet_median_oof_20261031/training/fold_1/best_checkpoint.pt",
+      "size": 282400621,
+      "inode": 2444176,
+      "mtime_ns": 1793455387675863500
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/hrnet_median_oof_20261031/training/fold_2/best_checkpoint.pt",
+      "size": 282400621,
+      "inode": 2447050,
+      "mtime_ns": 1793467954992135600
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/hrnet_median_oof_20261031/training/fold_3/best_checkpoint.pt",
+      "size": 282400621,
+      "inode": 2449025,
+      "mtime_ns": 1793481394140101100
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/hrnet_median_oof_20261031/training/fold_4/best_checkpoint.pt",
+      "size": 282400621,
+      "inode": 2451026,
+      "mtime_ns": 1793494348305660400
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/hrnet_median_oof_20261031/training/fold_5/best_checkpoint.pt",
+      "size": 282400621,
+      "inode": 2452940,
+      "mtime_ns": 1793507931904478200
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/preflight/hrnet_median_oof_20261031/training/fold_1/best_checkpoint.pt",
+      "size": 282400685,
+      "inode": 2434140,
+      "mtime_ns": 1793451841114280600
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/preflight/hrnet_median_oof_20261031/training/fold_2/best_checkpoint.pt",
+      "size": 282400685,
+      "inode": 2434182,
+      "mtime_ns": 1793451874282087300
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/preflight/hrnet_median_oof_20261031/training/fold_3/best_checkpoint.pt",
+      "size": 282400685,
+      "inode": 2434214,
+      "mtime_ns": 1793451917123996200
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/preflight/hrnet_median_oof_20261031/training/fold_4/best_checkpoint.pt",
+      "size": 282400685,
+      "inode": 2434247,
+      "mtime_ns": 1793451943982851300
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/preflight/hrnet_median_oof_20261031/training/fold_5/best_checkpoint.pt",
+      "size": 282400685,
+      "inode": 2434279,
+      "mtime_ns": 1793451970426969800
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/preflight/segrefiner_median_split123_4_5_20261031/best_model.pth",
+      "size": 474569783,
+      "inode": 2434491,
+      "mtime_ns": 1793452039304980100
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_agnostic_es_vs60_20261105/trials/early_stop/best_model.pth",
+      "size": 474602363,
+      "inode": 2611941,
+      "mtime_ns": 1793941347055218200
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_agnostic_es_vs60_20261105/trials/early_stop/last_model.pth",
+      "size": 474602363,
+      "inode": 2617757,
+      "mtime_ns": 1793947276010127400
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_agnostic_es_vs60_20261105/trials/long_60/best_model.pth",
+      "size": 474602363,
+      "inode": 2647820,
+      "mtime_ns": 1793976811849997900
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_agnostic_es_vs60_20261105/trials/long_60/last_model.pth",
+      "size": 474602363,
+      "inode": 2677862,
+      "mtime_ns": 1794007401490428100
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_delineation_pilot_20261101/bce_boundary/best_model.pth",
+      "size": 474569783,
+      "inode": 2464164,
+      "mtime_ns": 1793565840906874500
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_delineation_pilot_20261101/bce_boundary_dice/best_model.pth",
+      "size": 474569783,
+      "inode": 2465177,
+      "mtime_ns": 1793567264416745800
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_delineation_pilot_20261101/bce_dice/best_model.pth",
+      "size": 474569783,
+      "inode": 2463184,
+      "mtime_ns": 1793564822747919500
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_delineation_pilot_20261101/bce_edge/best_model.pth",
+      "size": 474569783,
+      "inode": 2466144,
+      "mtime_ns": 1793568387884566600
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_delineation_pilot_20261101/dice/best_model.pth",
+      "size": 474569783,
+      "inode": 2462195,
+      "mtime_ns": 1793563603469117800
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_median_split123_4_5_20261031/best_model.pth",
+      "size": 474569783,
+      "inode": 2455002,
+      "mtime_ns": 1793522028443801500
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_spectral_pilot_20261102/rgb/best_model.pth",
+      "size": 474569783,
+      "inode": 2497223,
+      "mtime_ns": 1793629225894879300
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_spectral_pilot_20261102/ten_bands/best_model.pth",
+      "size": 474602363,
+      "inode": 2498219,
+      "mtime_ns": 1793630219145568300
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_4_full_20261105/full/ten_bands_adamw_3em06/best_model.pth",
+      "size": 474602363,
+      "inode": 2589100,
+      "mtime_ns": 1793910295777721800
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_oof_20261103/oof/best_model.pth",
+      "size": 474569783,
+      "inode": 2522488,
+      "mtime_ns": 1793751301196114300
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_oof_20261103/synthetic/best_model.pth",
+      "size": 474569783,
+      "inode": 2522361,
+      "mtime_ns": 1793738592315041700
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_oof_smoke_20261103/oof/best_model.pth",
+      "size": 474569783,
+      "inode": 2522280,
+      "mtime_ns": 1793733811968977400
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_oof_smoke_20261103/synthetic/best_model.pth",
+      "size": 474569783,
+      "inode": 2522043,
+      "mtime_ns": 1793733735736653900
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_search_20261104/rgb_adamw_3em06/best_model.pth",
+      "size": 474569783,
+      "inode": 2529295,
+      "mtime_ns": 1793814164116078600
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_search_20261104/rgb_adamw_1em05/best_model.pth",
+      "size": 474569783,
+      "inode": 2526253,
+      "mtime_ns": 1793805867948899300
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_search_20261104/rgb_adamw_3em05/best_model.pth",
+      "size": 474569783,
+      "inode": 2532201,
+      "mtime_ns": 1793821165942636900
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_search_20261104/rgb_sgd_0p001/best_model.pth",
+      "size": 474569783,
+      "inode": 2534968,
+      "mtime_ns": 1793828472915698800
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_search_20261104/rgb_sgd_0p003/best_model.pth",
+      "size": 474569783,
+      "inode": 2538146,
+      "mtime_ns": 1793836572515137000
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_search_20261104/rgb_sgd_0p01/best_model.pth",
+      "size": 474569783,
+      "inode": 2541458,
+      "mtime_ns": 1793846149458074600
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_search_20261104/ten_bands_adamw_1em05/best_model.pth",
+      "size": 474602363,
+      "inode": 2527775,
+      "mtime_ns": 1793810149464814300
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_search_20261104/ten_bands_adamw_3em05/best_model.pth",
+      "size": 474602363,
+      "inode": 2533721,
+      "mtime_ns": 1793825519434258100
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_search_20261104/ten_bands_adamw_3em06/best_model.pth",
+      "size": 474602363,
+      "inode": 2530546,
+      "mtime_ns": 1793815888460678600
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_search_20261104/ten_bands_sgd_0p001/best_model.pth",
+      "size": 474602363,
+      "inode": 2536892,
+      "mtime_ns": 1793834905966510900
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_search_20261104/ten_bands_sgd_0p003/best_model.pth",
+      "size": 474602363,
+      "inode": 2539527,
+      "mtime_ns": 1793840633053920200
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_search_20261104/ten_bands_sgd_0p01/best_model.pth",
+      "size": 474602363,
+      "inode": 2542841,
+      "mtime_ns": 1793850242981301600
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_tanimoto_pilot_20261101/bce/best_model.pth",
+      "size": 474569783,
+      "inode": 2459893,
+      "mtime_ns": 1793560789955549600
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_tanimoto_pilot_20261101/bce_tanimoto/best_model.pth",
+      "size": 474569783,
+      "inode": 2460884,
+      "mtime_ns": 1793562028722170200
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_texture_pilot_20261101/texture_0/best_model.pth",
+      "size": 474569783,
+      "inode": 2458681,
+      "mtime_ns": 1793556687606707300
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_texture_pilot_20261101/texture_1/best_model.pth",
+      "size": 474569783,
+      "inode": 2457704,
+      "mtime_ns": 1793555371039146900
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_texture_pilot_20261101/texture_5/best_model.pth",
+      "size": 474569783,
+      "inode": 2456714,
+      "mtime_ns": 1793554242367453600
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/tanimoto_pilot_preflight_20261101/bce/best_model.pth",
+      "size": 474569783,
+      "inode": 2459753,
+      "mtime_ns": 1793560153685449800
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/tanimoto_pilot_preflight_20261101/bce_tanimoto/best_model.pth",
+      "size": 474569783,
+      "inode": 2459828,
+      "mtime_ns": 1793560207348438300
+    },
+    {
+      "path": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/texture_pilot_preflight_20261101/texture_5/best_model.pth",
+      "size": 474569783,
+      "inode": 2456604,
+      "mtime_ns": 1793553862992937400
+    }
+  ],
+  "selected_checkpoint_sha256": {
+    "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/cases/10bands_bce/trials/10bands_bce/best_model.pth": "03b47dc835a7e5293f163cb29c6d693cfa5a33437dc97e9f83a2dca3552e7e01",
+    "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/cases/10bands_bce_boundary/trials/10bands_bce_boundary/best_model.pth": "e1bdcb3e1d80bde7eabaa4f86b4151926e3664c89f9672c56e763dcb770ea443",
+    "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/cases/10bands_bce_boundary_dice/trials/10bands_bce_boundary_dice/best_model.pth": "29d3821e5fa2a9ac7a8c1b72f70df7b9c92eaacdd78617a861ff2d6aabcae819",
+    "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/cases/10bands_bce_dice/trials/10bands_bce_dice/best_model.pth": "fa3dcd5848b05ba8839f39c5ca15c73ea1cc38f2791d25ae1c92c01686814dda",
+    "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/cases/10bands_bce_edge/trials/10bands_bce_edge/best_model.pth": "73d703ba0a1cd3b1d988bfc91889f812fd3f37446d462926ca81e11abce3c9c7",
+    "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/cases/10bands_bce_tanimoto/trials/10bands_bce_tanimoto/best_model.pth": "f0df5e7666561501becb9a9c4b5dbbcfe4e8a3fe72e9d63884fa03faeaa0cf89",
+    "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/cases/10bands_dice/trials/10bands_dice/best_model.pth": "53eb0751e5f831a5e394ed70137ff5779e37796d507902f5e44669341c89acd5",
+    "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/cases/10bands_native/trials/10bands_native/best_model.pth": "3146eeaa342be3e3b72c5bd7d56d6623d97dfb82d0573ff87fbccec9f559c0de",
+    "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/cases/rgb_bce/trials/rgb_bce/best_model.pth": "a99a7c6b265654403ab4be81ef8194e0dccaa7e4492931134c43a10fcac5bd65",
+    "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/cases/rgb_bce_boundary/trials/rgb_bce_boundary/best_model.pth": "8462a731dbd9c13798a2f3f1ecbdb3443be44ca26abc6d16b6265c1051b2fac5",
+    "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/cases/rgb_bce_boundary_dice/trials/rgb_bce_boundary_dice/best_model.pth": "5d257f79646a4822cb6d7d5b92f4e0af66b1442d93f248e417507f773ee1a94d",
+    "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/cases/rgb_bce_dice/trials/rgb_bce_dice/best_model.pth": "896cc515342d720a4848d039a872c227ace22ae162a2aeae5db7d7e4572112db",
+    "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/cases/rgb_bce_edge/trials/rgb_bce_edge/best_model.pth": "74609061a486bd9c24f0c9deeac0a1538889f4e7e0a6f519d06a8aa621363656",
+    "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/cases/rgb_bce_tanimoto/trials/rgb_bce_tanimoto/best_model.pth": "c45f7f30ce108845d06b80429f6c3fa13f4dd3a29835ea41361c5eb95d801b1e",
+    "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/cases/rgb_dice/trials/rgb_dice/best_model.pth": "0d3ae0f695a9be60aa5e89b7b76a866cb8d400fc1d148bbb83845c77cd33ad55",
+    "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/cases/rgb_native/trials/rgb_native/best_model.pth": "e41a1d7a8127036e4472b9f9067eca64f8458d5175a129fdc796ba92a52be731",
+    "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/trials/10bands_bce_dice/best_model.pth": "f88945604ee4b895e48fc2caa5aa6a918c85d86d2b76850e5420f385528db83f",
+    "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/trials/10bands_dice/best_model.pth": "b82571207f9bbd0b836ff956ec2e2be6bd3ed03511af7f05383d2f7d5f3d2f42",
+    "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/trials/rgb_dice/best_model.pth": "ccc7d72cce443d1661a90465a3214e4f58a820bd4a03313f320dc2bdea196a0a",
+    "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/trials/rgb_native/best_model.pth": "8f5dc4f9fe3b4600ba89d6cc8e770114c7c81cd2686adc914b08d5337cf2d8b7"
+  },
+  "completed_at": "2026-11-07T02:15:19.943902+00:00",
+  "deleted_allocated_bytes": 137803415552,
+  "verification": "All 107 deleted paths absent; all 114 protected weights retain inode, size and mtime; skipped checkpoint present"
+}

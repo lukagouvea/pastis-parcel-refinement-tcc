@@ -1,0 +1,12 @@
+{
+  "evaluation_root": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_v2_unet2d_fold5_20261108",
+  "patches": 496,
+  "geographic_fold": 5,
+  "segrefiner_selected_epoch": 18,
+  "unet_selected_epoch": 21,
+  "training_performed": false,
+  "test_time_parameter_selection": false,
+  "full_unit_tests": 213,
+  "unit_test_log": "/tmp/segrefiner_unet_full_tests.log",
+  "review": "No material issues found by independent read-only reviewer"
+}

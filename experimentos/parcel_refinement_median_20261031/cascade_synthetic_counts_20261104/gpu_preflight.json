@@ -1,0 +1,120 @@
+{
+  "valid": true,
+  "source_provenance_sha256": "fbe3d73221aee240fa4996f2f7cbc1dffb8fc395bda9a29b3178e4746ee38c2f",
+  "initial_checkpoint_sha256": "fdfe793c9472c1e8209b834e8a63159498ee86a5a8d9bc4b09331a5e6e53276e",
+  "candidates": [
+    {
+      "name": "rgb_synthetic_1",
+      "input": "rgb",
+      "loss": "bce",
+      "coarses_per_patch": 1,
+      "coarse_source": "synthetic"
+    },
+    {
+      "name": "10bands_synthetic_1",
+      "input": "10bands",
+      "loss": "bce",
+      "coarses_per_patch": 1,
+      "coarse_source": "synthetic"
+    },
+    {
+      "name": "rgb_synthetic_4",
+      "input": "rgb",
+      "loss": "bce",
+      "coarses_per_patch": 4,
+      "coarse_source": "synthetic"
+    },
+    {
+      "name": "10bands_synthetic_4",
+      "input": "10bands",
+      "loss": "bce",
+      "coarses_per_patch": 4,
+      "coarse_source": "synthetic"
+    },
+    {
+      "name": "rgb_synthetic_8",
+      "input": "rgb",
+      "loss": "bce",
+      "coarses_per_patch": 8,
+      "coarse_source": "synthetic"
+    },
+    {
+      "name": "10bands_synthetic_8",
+      "input": "10bands",
+      "loss": "bce",
+      "coarses_per_patch": 8,
+      "coarse_source": "synthetic"
+    },
+    {
+      "name": "rgb_synthetic_16",
+      "input": "rgb",
+      "loss": "bce",
+      "coarses_per_patch": 16,
+      "coarse_source": "synthetic"
+    },
+    {
+      "name": "10bands_synthetic_16",
+      "input": "10bands",
+      "loss": "bce",
+      "coarses_per_patch": 16,
+      "coarse_source": "synthetic"
+    },
+    {
+      "name": "rgb_oof_control",
+      "input": "rgb",
+      "loss": "bce",
+      "coarses_per_patch": 0,
+      "coarse_source": "oof"
+    },
+    {
+      "name": "10bands_oof_control",
+      "input": "10bands",
+      "loss": "bce",
+      "coarses_per_patch": 0,
+      "coarse_source": "oof"
+    }
+  ],
+  "results": {
+    "rgb": {
+      "finite": true,
+      "loss": 1.7387011051177979,
+      "gradient_norm": 15.413900375366211,
+      "parameter_update_l1": 0.0071999430656433105,
+      "extra_band_updates": [],
+      "peak_memory_gib": 1.4443097114562988,
+      "step_seconds": 1.0053164750570431
+    },
+    "10bands": {
+      "finite": true,
+      "loss": 1.7389824390411377,
+      "gradient_norm": 15.828943252563477,
+      "parameter_update_l1": 0.007199935615062714,
+      "extra_band_updates": [
+        0.7055183053016663,
+        0.7052328586578369,
+        0.7052790522575378,
+        0.705524742603302,
+        0.7054877281188965,
+        0.7054690718650818,
+        0.7054836750030518
+      ],
+      "peak_memory_gib": 1.4552135467529297,
+      "step_seconds": 0.1522255219751969
+    }
+  },
+  "rgb_ten_band_equivalent": true,
+  "test_evaluated": false,
+  "train_patch_ids": [
+    10000,
+    10001,
+    10005,
+    10006
+  ],
+  "actual_batch_patch_ids": [
+    10000,
+    10001,
+    10005,
+    10006
+  ],
+  "completed_at": "2026-11-05T04:12:19.801957+00:00"
+}

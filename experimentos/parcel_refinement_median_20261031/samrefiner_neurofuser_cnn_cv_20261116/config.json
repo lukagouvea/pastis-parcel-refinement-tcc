@@ -1,0 +1,18 @@
+{
+  "model": "SAMRefiner",
+  "producer": "neurofuser_cnn",
+  "coarse_root": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/neurofuser_cnn_cross_validation_20261115",
+  "sam_reference": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_hrnet_unet_cv_20261113",
+  "selection": "Transfer original HRNet/U-Net2D validation-selected parameters per split; no new search or training",
+  "rgb_bands": [
+    2,
+    1,
+    0
+  ],
+  "rgb_percentiles": [
+    2,
+    98
+  ],
+  "indirect_test_fold_dependency": true,
+  "independent_outer_test": false
+}

@@ -1,0 +1,7 @@
+{
+  "candidate_logits_bitwise_unchanged": true,
+  "only_adapter_trainable": true,
+  "trainable_parameters": 1040,
+  "small_cache_only": true,
+  "source_sha256": "108aaa17d2fea700c21636385a01cf34cafc9dc6a0889d4ed077e6c41e607e20"
+}

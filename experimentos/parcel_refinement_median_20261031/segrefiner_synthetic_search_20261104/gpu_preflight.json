@@ -1,0 +1,271 @@
+{
+  "status": "passed",
+  "source_provenance_sha256": "e143b55f8e001f231d76448b5318e34bc3868f6df73a3b95063e90465f9b510a",
+  "initial_checkpoint_sha256": "d5806a41a4bff6f1e313d1a9dcf18d11dab28e3a8e1497871a156214cd8fe07a",
+  "candidates": [
+    {
+      "name": "rgb_adamw_1em05",
+      "image_channels": 3,
+      "optimizer": "adamw",
+      "learning_rate": 1e-05
+    },
+    {
+      "name": "ten_bands_adamw_1em05",
+      "image_channels": 10,
+      "optimizer": "adamw",
+      "learning_rate": 1e-05
+    },
+    {
+      "name": "rgb_adamw_3em06",
+      "image_channels": 3,
+      "optimizer": "adamw",
+      "learning_rate": 3e-06
+    },
+    {
+      "name": "ten_bands_adamw_3em06",
+      "image_channels": 10,
+      "optimizer": "adamw",
+      "learning_rate": 3e-06
+    },
+    {
+      "name": "rgb_adamw_3em05",
+      "image_channels": 3,
+      "optimizer": "adamw",
+      "learning_rate": 3e-05
+    },
+    {
+      "name": "ten_bands_adamw_3em05",
+      "image_channels": 10,
+      "optimizer": "adamw",
+      "learning_rate": 3e-05
+    },
+    {
+      "name": "rgb_sgd_0p001",
+      "image_channels": 3,
+      "optimizer": "sgd",
+      "learning_rate": 0.001
+    },
+    {
+      "name": "ten_bands_sgd_0p001",
+      "image_channels": 10,
+      "optimizer": "sgd",
+      "learning_rate": 0.001
+    },
+    {
+      "name": "rgb_sgd_0p003",
+      "image_channels": 3,
+      "optimizer": "sgd",
+      "learning_rate": 0.003
+    },
+    {
+      "name": "ten_bands_sgd_0p003",
+      "image_channels": 10,
+      "optimizer": "sgd",
+      "learning_rate": 0.003
+    },
+    {
+      "name": "rgb_sgd_0p01",
+      "image_channels": 3,
+      "optimizer": "sgd",
+      "learning_rate": 0.01
+    },
+    {
+      "name": "ten_bands_sgd_0p01",
+      "image_channels": 10,
+      "optimizer": "sgd",
+      "learning_rate": 0.01
+    }
+  ],
+  "variants": {
+    "rgb_adamw_1em05": {
+      "finite": true,
+      "loss": 0.2278614491224289,
+      "parameter_update_l1": 0.011519182473421097,
+      "seconds": 1.0950043689226732,
+      "peak_memory_gib": 4.950029373168945,
+      "optimizer": "adamw",
+      "image_channels": 3,
+      "extra_band_updates": [],
+      "original_buffers_unchanged": true
+    },
+    "ten_bands_adamw_1em05": {
+      "finite": true,
+      "loss": 0.22785738110542297,
+      "parameter_update_l1": 0.01151917316019535,
+      "seconds": 0.3191674790577963,
+      "peak_memory_gib": 5.185544967651367,
+      "optimizer": "adamw",
+      "image_channels": 10,
+      "extra_band_updates": [
+        0.011518694460391998,
+        0.011518938466906548,
+        0.011518166400492191,
+        0.011516168713569641,
+        0.011518151499330997,
+        0.011517232283949852,
+        0.011518310755491257
+      ],
+      "original_buffers_unchanged": true
+    },
+    "rgb_adamw_3em06": {
+      "finite": true,
+      "loss": 0.2278614491224289,
+      "parameter_update_l1": 0.0034559310879558325,
+      "seconds": 0.3010634940583259,
+      "peak_memory_gib": 4.983232498168945,
+      "optimizer": "adamw",
+      "image_channels": 3,
+      "extra_band_updates": [],
+      "original_buffers_unchanged": true
+    },
+    "ten_bands_adamw_3em06": {
+      "finite": true,
+      "loss": 0.22785738110542297,
+      "parameter_update_l1": 0.0034559292253106833,
+      "seconds": 0.31520697101950645,
+      "peak_memory_gib": 5.185544967651367,
+      "optimizer": "adamw",
+      "image_channels": 10,
+      "extra_band_updates": [
+        0.003455608617514372,
+        0.0034556814935058355,
+        0.0034554500598460436,
+        0.003454850520938635,
+        0.0034554454032331705,
+        0.0034551694989204407,
+        0.0034554931335151196
+      ],
+      "original_buffers_unchanged": true
+    },
+    "rgb_adamw_3em05": {
+      "finite": true,
+      "loss": 0.2278614491224289,
+      "parameter_update_l1": 0.034559134393930435,
+      "seconds": 0.3014032719656825,
+      "peak_memory_gib": 4.983232498168945,
+      "optimizer": "adamw",
+      "image_channels": 3,
+      "extra_band_updates": [],
+      "original_buffers_unchanged": true
+    },
+    "ten_bands_adamw_3em05": {
+      "finite": true,
+      "loss": 0.22785738110542297,
+      "parameter_update_l1": 0.034559108316898346,
+      "seconds": 0.3116311520570889,
+      "peak_memory_gib": 5.185544967651367,
+      "optimizer": "adamw",
+      "image_channels": 10,
+      "extra_band_updates": [
+        0.03455609083175659,
+        0.03455681726336479,
+        0.03455450385808945,
+        0.03454850614070892,
+        0.034554459154605865,
+        0.034551702439785004,
+        0.03455493226647377
+      ],
+      "original_buffers_unchanged": true
+    },
+    "rgb_sgd_0p001": {
+      "finite": true,
+      "loss": 0.2278614491224289,
+      "parameter_update_l1": 0.01023133471608162,
+      "seconds": 0.29650318599306047,
+      "peak_memory_gib": 4.983232498168945,
+      "optimizer": "sgd",
+      "image_channels": 3,
+      "extra_band_updates": [],
+      "original_buffers_unchanged": true
+    },
+    "ten_bands_sgd_0p001": {
+      "finite": true,
+      "loss": 0.22785738110542297,
+      "parameter_update_l1": 0.010211220011115074,
+      "seconds": 0.29767875908873975,
+      "peak_memory_gib": 5.185544967651367,
+      "optimizer": "sgd",
+      "image_channels": 10,
+      "extra_band_updates": [
+        0.0011335560120642185,
+        0.0010480089113116264,
+        0.0010107529815286398,
+        0.000966080348007381,
+        0.0010282059665769339,
+        0.0008545797318220139,
+        0.0011473994236439466
+      ],
+      "original_buffers_unchanged": true
+    },
+    "rgb_sgd_0p003": {
+      "finite": true,
+      "loss": 0.2278614491224289,
+      "parameter_update_l1": 0.030693911015987396,
+      "seconds": 0.2883498800219968,
+      "peak_memory_gib": 4.983232498168945,
+      "optimizer": "sgd",
+      "image_channels": 3,
+      "extra_band_updates": [],
+      "original_buffers_unchanged": true
+    },
+    "ten_bands_sgd_0p003": {
+      "finite": true,
+      "loss": 0.22785738110542297,
+      "parameter_update_l1": 0.03063364513218403,
+      "seconds": 0.3012820939766243,
+      "peak_memory_gib": 5.185544967651367,
+      "optimizer": "sgd",
+      "image_channels": 10,
+      "extra_band_updates": [
+        0.003400667803362012,
+        0.0031440267339348793,
+        0.0030322587117552757,
+        0.002898240927606821,
+        0.0030846178997308016,
+        0.0025637391954660416,
+        0.0034421980381011963
+      ],
+      "original_buffers_unchanged": true
+    },
+    "rgb_sgd_0p01": {
+      "finite": true,
+      "loss": 0.2278614491224289,
+      "parameter_update_l1": 0.10231311619281769,
+      "seconds": 0.2883569330442697,
+      "peak_memory_gib": 4.983232498168945,
+      "optimizer": "sgd",
+      "image_channels": 3,
+      "extra_band_updates": [],
+      "original_buffers_unchanged": true
+    },
+    "ten_bands_sgd_0p01": {
+      "finite": true,
+      "loss": 0.22785738110542297,
+      "parameter_update_l1": 0.10211226344108582,
+      "seconds": 0.3002161019248888,
+      "peak_memory_gib": 5.185544967651367,
+      "optimizer": "sgd",
+      "image_channels": 10,
+      "extra_band_updates": [
+        0.01133555918931961,
+        0.01048008818179369,
+        0.01010752934962511,
+        0.009660802781581879,
+        0.010282059200108051,
+        0.008545797318220139,
+        0.01147399377077818
+      ],
+      "original_buffers_unchanged": true
+    }
+  },
+  "rgb_ten_band_equivalent": true,
+  "test_evaluated": false,
+  "train_patch_ids": [
+    10000,
+    10001,
+    10005
+  ],
+  "validation_patch_id": 10002,
+  "started_at": "2026-11-04T14:23:24.994458+00:00",
+  "completed_at": "2026-11-04T14:23:53.037597+00:00"
+}

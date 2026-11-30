@@ -1,0 +1,7 @@
+{
+  "identical_manifest_to_previous_pilot": true,
+  "train_patches": 1455,
+  "val_subset_patches": 64,
+  "val_full_patches": 482,
+  "test_arrays_accessed": false
+}

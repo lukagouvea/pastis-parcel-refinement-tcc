@@ -1,0 +1,49 @@
+[
+  {
+    "split": 1,
+    "phases": [
+      "reuse",
+      "parity_test"
+    ]
+  },
+  {
+    "split": 2,
+    "phases": [
+      "preflight_synthetic",
+      "train_synthetic",
+      "preflight_mixed",
+      "train_mixed",
+      "test"
+    ]
+  },
+  {
+    "split": 3,
+    "phases": [
+      "preflight_synthetic",
+      "train_synthetic",
+      "preflight_mixed",
+      "train_mixed",
+      "test"
+    ]
+  },
+  {
+    "split": 4,
+    "phases": [
+      "preflight_synthetic",
+      "train_synthetic",
+      "preflight_mixed",
+      "train_mixed",
+      "test"
+    ]
+  },
+  {
+    "split": 5,
+    "phases": [
+      "preflight_synthetic",
+      "train_synthetic",
+      "preflight_mixed",
+      "train_mixed",
+      "test"
+    ]
+  }
+]

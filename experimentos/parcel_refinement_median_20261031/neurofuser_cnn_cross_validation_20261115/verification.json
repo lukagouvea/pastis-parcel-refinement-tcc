@@ -1,0 +1,17 @@
+{
+  "tests": 294,
+  "failures": 0,
+  "errors": 0,
+  "seconds": 61.61,
+  "command": "python -m unittest discover -s tests -q",
+  "execution_workspace": "/tmp/neurofuser-cv-work-20261115",
+  "visual_smoke": {
+    "tiny_producers": 5,
+    "global_oof": 5,
+    "pdf_pages": 6,
+    "rendered_and_reviewed": true,
+    "not_production_results": true
+  },
+  "gpu_preflight": "Native CNNsplit2 optimizer updated; all four matching Cascade checkpoints finite native inference on validation patches",
+  "verified_at": "2026-11-15T21:28:27.801563+00:00"
+}

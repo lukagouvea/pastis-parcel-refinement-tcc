@@ -1,0 +1,29 @@
+{
+  "source_training_run": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_oof_20261103/synthetic",
+  "after_campaign": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_search_20261104",
+  "initial_checkpoint": "/workspace/CascadePSP/weights/cascadepsp_pretrained.pth",
+  "synthetic_ablation": true,
+  "inputs": ["rgb", "10bands"],
+  "coarse_counts": [1, 4, 8, 16],
+  "exposures_per_patch": 16,
+  "include_oof_control": true,
+  "identity_probability": 0.1,
+  "selection_metric": "ap50_hrnet",
+  "pilot_epochs": 3,
+  "validation_subset_size": 64,
+  "training": {
+    "seed": 42,
+    "device": "cuda",
+    "amp": true,
+    "cpu_threads": 4,
+    "batch_size": 4,
+    "learning_rate": 0.000225,
+    "weight_decay": 0.0001,
+    "milestones": [15, 24],
+    "grad_clip": 1.0,
+    "patience": 6,
+    "min_delta": 0.0001,
+    "boundary_tolerance_pixels": 2,
+    "tensorboard_images": 4
+  }
+}

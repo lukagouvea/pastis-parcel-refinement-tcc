@@ -1,0 +1,34 @@
+{
+  "winners": [
+    {
+      "name": "10bands_bce_edge",
+      "input": "10bands",
+      "loss": "bce_edge"
+    },
+    {
+      "name": "rgb_bce_edge",
+      "input": "rgb",
+      "loss": "bce_edge"
+    }
+  ],
+  "criterion": "0.5*(validation IoU + validation Boundary IoU); ties IoU, AP, name",
+  "trial_summaries_sha256": {
+    "trials/rgb_native/summary.json": "3832cabf94fd6c99af923c4f08cb874c4cd5d5a86920b743d7a9424cb1d75ec3",
+    "trials/rgb_bce/summary.json": "8bc3a8cbc968316bf7dd2e771cf603ea8bd661625ed51279586deea0513e7a18",
+    "trials/rgb_bce_tanimoto/summary.json": "3bc89a34dbd32ca6179a0d5fc25fd4deebacabe84ccfed4b81d0b59a2fef6215",
+    "trials/rgb_dice/summary.json": "ffc72d938a4c8383a9765fb1cc2ca04059a161d233abf325309e42f6eeb973fd",
+    "trials/rgb_bce_dice/summary.json": "3f596d698cfb0154d310a7df4caf0ab21267532abb1706d9c7631777d484242f",
+    "trials/rgb_bce_boundary/summary.json": "c755823efd874b7025d454a9f8836dcdc3eec82cd17e0b864df40006caa4d1f3",
+    "trials/rgb_bce_boundary_dice/summary.json": "85992303bff74cd8512eafa85d5d958f14718315f83261c03c59de315c07fc22",
+    "trials/rgb_bce_edge/summary.json": "d07fcb5851518a3ca979b07dcd7a991fe30e1afecedc01bf095197805e14471c",
+    "trials/10bands_native/summary.json": "573c6a8602bdbae01e46a2b431590c18d6676049c318923aa3e371c12053f9ce",
+    "trials/10bands_bce/summary.json": "c5a74d1b73b02c0b87830b7f6d54d9d3fd4fac9a6b2c450bf9993d9e625cee51",
+    "trials/10bands_bce_tanimoto/summary.json": "06d358aadb823fef7a93cce4369cb2a82b2d7af699129092181989b38276a807",
+    "trials/10bands_dice/summary.json": "c0aaead15066b57ea59e434abe0c02a09a270e03548d0feb71722bb77cb81a65",
+    "trials/10bands_bce_dice/summary.json": "004d29498a637cfe013b2e45b0099beb81e8552f78fe64aec3663891313d1e16",
+    "trials/10bands_bce_boundary/summary.json": "881fe295bb91733ec71b6008e25138ab008f52536f863f234496120631482e2f",
+    "trials/10bands_bce_boundary_dice/summary.json": "a10d0356a89afe41ef7c82ad15092c21e8646837782c8398165deed6467beacc",
+    "trials/10bands_bce_edge/summary.json": "3fc7c460c4de11e8cb3bb1c5e3ebf97e5d9ed7b2b6110f688e0c1004be17ddab"
+  },
+  "test_evaluated": false
+}

@@ -1,0 +1,57 @@
+[
+  {
+    "name": "preflight",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_hrnet_unet_oof80_strong20_20261110/code/scripts/run_cascade_mixed_producers.py",
+      "preflight",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_hrnet_unet_oof80_strong20_20261110"
+    ]
+  },
+  {
+    "name": "train",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_hrnet_unet_oof80_strong20_20261110/code/scripts/run_cascade_mixed_producers.py",
+      "train",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_hrnet_unet_oof80_strong20_20261110"
+    ]
+  },
+  {
+    "name": "test_hrnet",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_hrnet_unet_oof80_strong20_20261110/code/scripts/run_cascade_mixed_producers.py",
+      "test_hrnet",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_hrnet_unet_oof80_strong20_20261110"
+    ]
+  },
+  {
+    "name": "test_unet2d",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_hrnet_unet_oof80_strong20_20261110/code/scripts/run_cascade_mixed_producers.py",
+      "test_unet2d",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_hrnet_unet_oof80_strong20_20261110"
+    ]
+  },
+  {
+    "name": "report",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_hrnet_unet_oof80_strong20_20261110/code/scripts/run_cascade_mixed_producers.py",
+      "report",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_hrnet_unet_oof80_strong20_20261110"
+    ]
+  }
+]

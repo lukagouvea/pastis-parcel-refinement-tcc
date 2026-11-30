@@ -1,0 +1,74 @@
+{
+  "started_at": "2026-11-11T13:35:51.563077+00:00",
+  "stages_sha256": "aa00c6dcfc9d6b264987bbe788cf1e4ce6aaab7f73dbd259215a7f47075f0f52",
+  "jobs": [
+    {
+      "name": "preflight_gdl",
+      "status": "completed",
+      "started_at": "2026-11-11T13:35:51.563118+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_mixed_losses_20261111/logs/01_preflight_gdl.log",
+      "completed_at": "2026-11-11T13:36:14.800139+00:00"
+    },
+    {
+      "name": "train_gdl",
+      "status": "completed",
+      "started_at": "2026-11-11T13:36:14.801388+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_mixed_losses_20261111/logs/02_train_gdl.log",
+      "completed_at": "2026-11-11T14:27:36.765482+00:00"
+    },
+    {
+      "name": "preflight_bce_edge",
+      "status": "completed",
+      "started_at": "2026-11-11T14:27:36.832546+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_mixed_losses_20261111/logs/03_preflight_bce_edge.log",
+      "completed_at": "2026-11-11T14:28:05.800781+00:00"
+    },
+    {
+      "name": "train_bce_edge",
+      "status": "completed",
+      "started_at": "2026-11-11T14:28:05.803346+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_mixed_losses_20261111/logs/04_train_bce_edge.log",
+      "completed_at": "2026-11-11T15:13:29.988515+00:00"
+    },
+    {
+      "name": "test_gdl_hrnet",
+      "status": "completed",
+      "started_at": "2026-11-11T15:13:29.994447+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_mixed_losses_20261111/logs/05_test_gdl_hrnet.log",
+      "completed_at": "2026-11-11T15:14:44.208245+00:00"
+    },
+    {
+      "name": "test_gdl_unet2d",
+      "status": "completed",
+      "started_at": "2026-11-11T15:14:44.210183+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_mixed_losses_20261111/logs/06_test_gdl_unet2d.log",
+      "completed_at": "2026-11-11T15:15:58.119632+00:00"
+    },
+    {
+      "name": "test_bce_edge_hrnet",
+      "status": "completed",
+      "started_at": "2026-11-11T15:15:58.121564+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_mixed_losses_20261111/logs/07_test_bce_edge_hrnet.log",
+      "completed_at": "2026-11-11T15:17:02.349129+00:00"
+    },
+    {
+      "name": "test_bce_edge_unet2d",
+      "status": "completed",
+      "started_at": "2026-11-11T15:17:02.352355+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_mixed_losses_20261111/logs/08_test_bce_edge_unet2d.log",
+      "completed_at": "2026-11-11T15:18:18.169691+00:00"
+    },
+    {
+      "name": "report",
+      "status": "completed",
+      "started_at": "2026-11-11T15:18:18.195976+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_mixed_losses_20261111/logs/09_report.log",
+      "completed_at": "2026-11-11T15:23:03.869298+00:00"
+    }
+  ],
+  "status": "completed",
+  "pid": 1079,
+  "updated_at": "2026-11-11T15:18:18.195993+00:00",
+  "current_stage": "report",
+  "completed_at": "2026-11-11T15:23:03.894731+00:00"
+}

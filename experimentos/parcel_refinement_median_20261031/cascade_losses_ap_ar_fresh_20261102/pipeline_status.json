@@ -1,0 +1,123 @@
+{
+  "started_at": "2026-11-02T20:24:49.328209+00:00",
+  "stages_sha256": "28fb223cff784900f295c25a77b0930edb40530d09779472882d2312626ecabc",
+  "jobs": [
+    {
+      "name": "candidate_10bands_bce",
+      "status": "completed",
+      "started_at": "2026-11-02T20:24:49.328303+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/logs/01_candidate_10bands_bce.log",
+      "completed_at": "2026-11-02T20:29:07.908866+00:00"
+    },
+    {
+      "name": "candidate_10bands_bce_boundary",
+      "status": "completed",
+      "started_at": "2026-11-02T20:29:07.910360+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/logs/02_candidate_10bands_bce_boundary.log",
+      "completed_at": "2026-11-02T20:33:39.179679+00:00"
+    },
+    {
+      "name": "candidate_10bands_bce_boundary_dice",
+      "status": "completed",
+      "started_at": "2026-11-02T20:33:39.211392+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/logs/03_candidate_10bands_bce_boundary_dice.log",
+      "completed_at": "2026-11-02T20:37:40.704828+00:00"
+    },
+    {
+      "name": "candidate_10bands_bce_dice",
+      "status": "completed",
+      "started_at": "2026-11-02T20:37:40.752900+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/logs/04_candidate_10bands_bce_dice.log",
+      "completed_at": "2026-11-02T20:41:39.788246+00:00"
+    },
+    {
+      "name": "candidate_10bands_bce_edge",
+      "status": "completed",
+      "started_at": "2026-11-02T20:41:39.790579+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/logs/05_candidate_10bands_bce_edge.log",
+      "completed_at": "2026-11-02T20:45:41.980577+00:00"
+    },
+    {
+      "name": "candidate_10bands_bce_tanimoto",
+      "status": "completed",
+      "started_at": "2026-11-02T20:45:42.027460+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/logs/06_candidate_10bands_bce_tanimoto.log",
+      "completed_at": "2026-11-02T20:49:43.107450+00:00"
+    },
+    {
+      "name": "candidate_10bands_dice",
+      "status": "completed",
+      "started_at": "2026-11-02T20:49:43.109232+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/logs/07_candidate_10bands_dice.log",
+      "completed_at": "2026-11-02T20:53:53.459095+00:00"
+    },
+    {
+      "name": "candidate_10bands_native",
+      "status": "completed",
+      "started_at": "2026-11-02T20:53:53.466705+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/logs/08_candidate_10bands_native.log",
+      "completed_at": "2026-11-02T20:58:29.065325+00:00"
+    },
+    {
+      "name": "candidate_rgb_bce",
+      "status": "completed",
+      "started_at": "2026-11-02T20:58:29.068328+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/logs/09_candidate_rgb_bce.log",
+      "completed_at": "2026-11-02T21:02:40.532882+00:00"
+    },
+    {
+      "name": "candidate_rgb_bce_boundary",
+      "status": "completed",
+      "started_at": "2026-11-02T21:02:40.549304+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/logs/10_candidate_rgb_bce_boundary.log",
+      "completed_at": "2026-11-02T21:07:11.440682+00:00"
+    },
+    {
+      "name": "candidate_rgb_bce_boundary_dice",
+      "status": "completed",
+      "started_at": "2026-11-02T21:07:11.469899+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/logs/11_candidate_rgb_bce_boundary_dice.log",
+      "completed_at": "2026-11-02T21:11:30.674316+00:00"
+    },
+    {
+      "name": "candidate_rgb_bce_dice",
+      "status": "completed",
+      "started_at": "2026-11-02T21:11:30.678459+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/logs/12_candidate_rgb_bce_dice.log",
+      "completed_at": "2026-11-02T21:16:01.954101+00:00"
+    },
+    {
+      "name": "candidate_rgb_bce_edge",
+      "status": "completed",
+      "started_at": "2026-11-02T21:16:01.956795+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/logs/13_candidate_rgb_bce_edge.log",
+      "completed_at": "2026-11-02T21:20:28.142735+00:00"
+    },
+    {
+      "name": "candidate_rgb_bce_tanimoto",
+      "status": "completed",
+      "started_at": "2026-11-02T21:20:28.144537+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/logs/14_candidate_rgb_bce_tanimoto.log",
+      "completed_at": "2026-11-02T21:24:45.760804+00:00"
+    },
+    {
+      "name": "candidate_rgb_dice",
+      "status": "completed",
+      "started_at": "2026-11-02T21:24:45.764378+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/logs/15_candidate_rgb_dice.log",
+      "completed_at": "2026-11-02T21:30:45.610070+00:00"
+    },
+    {
+      "name": "candidate_rgb_native",
+      "status": "completed",
+      "started_at": "2026-11-02T21:30:45.630660+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/logs/16_candidate_rgb_native.log",
+      "completed_at": "2026-11-02T21:35:11.698912+00:00"
+    }
+  ],
+  "status": "completed",
+  "pid": 4580,
+  "updated_at": "2026-11-02T21:30:45.630946+00:00",
+  "current_stage": "candidate_rgb_native",
+  "completed_at": "2026-11-02T21:35:11.777528+00:00"
+}

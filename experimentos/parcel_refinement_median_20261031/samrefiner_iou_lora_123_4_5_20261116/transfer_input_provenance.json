@@ -1,0 +1,10 @@
+{
+  "selection_frozen_before_access": true,
+  "files": {
+    "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/neurofuser_cnn_cross_validation_20261115/summary.json": "71a6e25deffa34175fedf9963cbca4fe7dab257775ad73f5a650be50ccb768e1",
+    "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_neurofuser_cnn_cv_20261116/summary.json": "d6bf91303c8576eefbc9458c63b1c83d75d8887a571c7c6c6ec4a38a33357d7b",
+    "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/neurofuser_cnn_123_4_5_20261115/results.json": "53ab99a591d5872ee360ebdb116a981427c3a77456ddeca5ed75a1ba56db8c00",
+    "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/neurofuser_cnn_123_4_5_20261115/config.json": "f91698e7f2fd3b0103251d1b260ebd7b740d738ddc357d0e79790de5eba8f47f",
+    "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_iou_lora_123_4_5_20261116/selection/selected.json": "12960d5a3d6602697c65e2e43c9226038c10f795e61de452f75235d8d8965d70"
+  }
+}

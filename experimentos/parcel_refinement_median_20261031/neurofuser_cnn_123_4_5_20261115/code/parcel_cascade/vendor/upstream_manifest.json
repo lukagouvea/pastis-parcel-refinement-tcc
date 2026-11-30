@@ -1,0 +1,17 @@
+{
+  "source": "local CascadePSP, exact model sources without edits",
+  "files": {
+    "LICENSE": "2a522e552374cf3e5df6db95502257e538daa276a237409c9a4ff4008a88c840",
+    "models/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "models/psp/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "models/psp/extractors.py": "a5bd7cd76bc2db397f785590bb4bdbb7a20ec23ce7592fe5c0453d65b572c652",
+    "models/psp/pspnet.py": "e95749d98e01880287269c74cbacd475a260443228547cdb201a2e9085f75874",
+    "models/sobel_op.py": "45431305cd900784737dc6866abd80532f2cd3de92a29ff457705b1a015de4a4",
+    "models/sync_batchnorm/LICENSE": "63259a1c213e2e053d81adcf704524eeba0ab13337089fcf037d441f3cb51088",
+    "models/sync_batchnorm/__init__.py": "302e1c1df4ad71871e109cb1e053c601bf78299054ab38d53f757afade6744ce",
+    "models/sync_batchnorm/batchnorm.py": "938743d77c735bee3b4820a5e28883dad3252dadcf71e8b4e89610827e5e7243",
+    "models/sync_batchnorm/comm.py": "fad714b9c85de1431453b3d26f52f4f517bf84018cfe80743d24bac17504387d",
+    "models/sync_batchnorm/replicate.py": "b0ef534c558612943a5891b2ef0987267036a1b19dc72ab0018691dc409a90d2",
+    "models/sync_batchnorm/unittest.py": "c152f08abfbe56b0809870568ab4b213d3a533d5ca88b990fe422c634e79eea7"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "patch_id": 30052,
+  "figuras": [
+    {
+      "arquivo": "01_amostra_pastis.svg",
+      "bytes": 311914,
+      "sha256": "bd1578f71225ca3be58b701dd2e8c750a53ec0f685bbe081af1ead77d7cb20ae",
+      "svg_valido": true,
+      "referencias_externas": false,
+      "imagens_rgb_embutidas": 1
+    },
+    {
+      "arquivo": "02_serie_temporal_mediana.svg",
+      "bytes": 244310,
+      "sha256": "03bee6a14e78551113d3f0f0920f0e3179a9faaa5071637537f4d8c8f5bc4bc2",
+      "svg_valido": true,
+      "referencias_externas": false,
+      "imagens_rgb_embutidas": 5
+    },
+    {
+      "arquivo": "03_mascaras_iniciais.svg",
+      "bytes": 161004,
+      "sha256": "d85ead0bfecd5f88c9d944206c4466131adf9f70685c4b0d200f761a4b2b45f0",
+      "svg_valido": true,
+      "referencias_externas": false,
+      "imagens_rgb_embutidas": 1
+    },
+    {
+      "arquivo": "04_cascadepsp_adaptacao_espectral.svg",
+      "bytes": 10526,
+      "sha256": "8fb818536a0163bfa98b11dc908bbb23ff8724241d719a057089ccdd5194502a",
+      "svg_valido": true,
+      "referencias_externas": false,
+      "imagens_rgb_embutidas": 0
+    },
+    {
+      "arquivo": "05_ganhos_perdas_iou.svg",
+      "bytes": 29504,
+      "sha256": "3c0c130eeed23d2725c2e1cf95e0793e052dfc9e3ac72b46527914cb6b5e8cc8",
+      "svg_valido": true,
+      "referencias_externas": false,
+      "imagens_rgb_embutidas": 0
+    }
+  ],
+  "fontes": [
+    {
+      "caminho": "/workspace/pastis/PASTIS/DATA_S2/S2_30052.npy",
+      "sha256": "32b8ad1ceb8061ae0fdb5142c70402ac3a83ca48c477c20d9f787b7e65398d32"
+    },
+    {
+      "caminho": "/workspace/pastis/PASTIS/ANNOTATIONS/TARGET_30052.npy",
+      "sha256": "fa1d4ee5da5c742c8196f212877e305c1784a601d3eeaae9ef2a1a07d017d21a"
+    },
+    {
+      "caminho": "/workspace/pastis/PASTIS/INSTANCE_ANNOTATIONS/INSTANCES_30052.npy",
+      "sha256": "a8bbcd9cdf848a0bf2ec381f8eadee68d53547ac823709db5dba1a7e9023c5c0"
+    },
+    {
+      "caminho": "/workspace/pastis/PASTIS/metadata.geojson",
+      "sha256": "0a71d6bafbf63358341ac7daf6040ffb131483afcceec8e322877bbef873a2cd"
+    },
+    {
+      "caminho": "/workspace/pastis-refinement/reports/refinement_comparison_20261008/tables/metrics_per_fold.json",
+      "sha256": "3bdafaf0b49fbd274f197fe9fe8c8cc675b4300bab7b2fb0b1c45dfd281c85e9"
+    },
+    {
+      "caminho": "/workspace/pastis-refinement/reports/promptmoe_comparison_20261008/data/samples/utae/30052.npz",
+      "sha256": "f1fdb5bab6e389918795605f1e8ad89cb0d80586f82225cf49d552823d5b2989"
+    },
+    {
+      "caminho": "/workspace/pastis-refinement/reports/promptmoe_comparison_20261008/data/samples/unet3d/30052.npz",
+      "sha256": "316a568b6dad9ef74b4ee1246851c9de13db9ef9542fa12f970fc197128d4f46"
+    },
+    {
+      "caminho": "/workspace/pastis-refinement/reports/promptmoe_comparison_20261008/data/samples/unet2d/30052.npz",
+      "sha256": "01d31b7a3f7df9d106e808e9dec139cee574a5783e1b90c55db453d290a21391"
+    }
+  ],
+  "verificacoes": {
+    "rgb_identico_nas_tres_origens": true,
+    "referencia_identica_nas_tres_origens": true,
+    "milho_1896_pixels": true,
+    "mediana_46_datas": true,
+    "delta_iou_pareado_por_fold": true,
+    "segrefiner_utae_3_folds_demais_5": true,
+    "coordenadas_nativas_128x128_sem_interpolacao": true
+  },
+  "fonte_oficial": "https://github.com/VSainteuf/pastis-benchmark",
+  "nomenclatura_oficial": "https://github.com/VSainteuf/pastis-benchmark/blob/main/documentation/label_names.json"
+}

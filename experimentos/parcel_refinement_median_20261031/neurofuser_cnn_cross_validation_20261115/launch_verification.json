@@ -1,0 +1,14 @@
+{
+  "verified_at": "2026-11-15T21:29:12.272223+00:00",
+  "controller_pid": 5032,
+  "child_pid": 5047,
+  "split": 2,
+  "test_fold": 1,
+  "epoch": 1,
+  "optimization_batch_at_least": 100,
+  "gpu_memory_mib": 1852,
+  "gpu_utilization_percent": 75,
+  "container_running": true,
+  "actual_process_and_recent_log_verified": true,
+  "no_active_agent_monitoring": true
+}

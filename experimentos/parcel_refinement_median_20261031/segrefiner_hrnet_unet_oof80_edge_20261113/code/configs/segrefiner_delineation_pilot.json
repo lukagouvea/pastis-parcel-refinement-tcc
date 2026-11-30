@@ -1,0 +1,14 @@
+{
+  "source_training_run": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_median_split123_4_5_20261031",
+  "after_pilot": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_tanimoto_pilot_20261101",
+  "gpu_preflight_run": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/delineation_pilot_preflight_20261101",
+  "loss_candidates": [
+    {"name": "dice", "texture_weight": 0.0, "tanimoto_weight": 0.0, "bce_weight": 0.0, "dice_weight": 1.0},
+    {"name": "bce_dice", "texture_weight": 0.0, "tanimoto_weight": 0.0, "dice_weight": 1.0},
+    {"name": "bce_boundary", "texture_weight": 0.0, "tanimoto_weight": 0.0, "boundary_weight": 1.0},
+    {"name": "bce_boundary_dice", "texture_weight": 0.0, "tanimoto_weight": 0.0, "boundary_dice_weight": 1.0},
+    {"name": "bce_edge", "texture_weight": 0.0, "tanimoto_weight": 0.0, "edge_weight": 1.0}
+  ],
+  "epochs_per_candidate": 3,
+  "validation_subset_size": 64
+}

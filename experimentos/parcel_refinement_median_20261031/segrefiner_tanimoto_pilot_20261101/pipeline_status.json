@@ -1,0 +1,25 @@
+{
+  "started_at": "2026-11-01T19:10:54.951158+00:00",
+  "stages_sha256": "b2e94614260f86a20debf492554f99812701b2c93d6192ce45e1c42421d6ddb8",
+  "jobs": [
+    {
+      "name": "bce",
+      "status": "completed",
+      "started_at": "2026-11-01T19:10:54.951229+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_tanimoto_pilot_20261101/logs/01_bce.log",
+      "completed_at": "2026-11-01T19:30:59.702474+00:00"
+    },
+    {
+      "name": "bce_tanimoto",
+      "status": "completed",
+      "started_at": "2026-11-01T19:30:59.732370+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_tanimoto_pilot_20261101/logs/02_bce_tanimoto.log",
+      "completed_at": "2026-11-01T19:51:42.234361+00:00"
+    }
+  ],
+  "status": "completed",
+  "pid": 1784,
+  "updated_at": "2026-11-01T19:30:59.732710+00:00",
+  "current_stage": "bce_tanimoto",
+  "completed_at": "2026-11-01T19:51:42.272317+00:00"
+}

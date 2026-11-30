@@ -1,0 +1,8 @@
+{
+  "source_sha256": "84b94be16a2dfc8b0bf40c92b7f7d1fb8c9b70868b245235441ed739a6952cb8",
+  "files": {
+    "summary.json": "f7e2f535587a1952fd528c5db289d5c7214dc490ad9c3b8e9fb6b6a8397ea4bf",
+    "config.json": "f0b3093a1d4fed65236fdfaff4de0e2c270ea3d386ad79cf2411731d92e94c50",
+    "metrics_per_fold.csv": "68a9e621ed6fc92d5715c6f1b5035136b1aa2d6f2bc8b586a83cf273c46dd4f0"
+  }
+}

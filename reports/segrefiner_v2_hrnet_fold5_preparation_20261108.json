@@ -1,0 +1,18 @@
+{
+  "created_at": "2026-11-08T13:32:17.687350+00:00",
+  "evaluation_root": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_v2_hrnet_fold5_20261108",
+  "status": "completed",
+  "evaluation_fold": 5,
+  "patches": 496,
+  "checkpoint_epoch": 18,
+  "checkpoint_sha256": "34850e66a055502525f43ec2956922ad88cd4c3283b0e05752aff36e5af67a60",
+  "training_performed": false,
+  "test_time_parameter_selection": false,
+  "score_sources": "Refiner confidence primary;original HRNet confidence fixed auxiliary",
+  "full_cpu_tests": 202,
+  "review": "No Important/Critical findings; manifest/initialization provenance hardening applied",
+  "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_v2_hrnet_fold5_20261108/evaluation.log",
+  "source_provenance_sha256": "f7cc1d873766981e7688007dc07c082265c67e1cb561fef43380036def159395",
+  "completed_at": "2026-11-08T13:39:28.733453+00:00",
+  "results_report": "pastis-parcel-refinement/reports/segrefiner_v2_hrnet_fold5_results_20261108.md"
+}

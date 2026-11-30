@@ -1,0 +1,81 @@
+{
+  "model": "neurofuser_basic_cnn",
+  "reused_split": 1,
+  "new_splits": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "epochs_per_new_producer": 100,
+  "reference_training_seconds": 2757.7079789069394,
+  "estimated_remaining_seconds": 11030.831915627758,
+  "folds": {
+    "1": {
+      "train": [
+        1,
+        2,
+        3
+      ],
+      "val": [
+        4
+      ],
+      "test": [
+        5
+      ]
+    },
+    "2": {
+      "train": [
+        2,
+        3,
+        4
+      ],
+      "val": [
+        5
+      ],
+      "test": [
+        1
+      ]
+    },
+    "3": {
+      "train": [
+        3,
+        4,
+        5
+      ],
+      "val": [
+        1
+      ],
+      "test": [
+        2
+      ]
+    },
+    "4": {
+      "train": [
+        4,
+        5,
+        1
+      ],
+      "val": [
+        2
+      ],
+      "test": [
+        3
+      ]
+    },
+    "5": {
+      "train": [
+        5,
+        1,
+        2
+      ],
+      "val": [
+        3
+      ],
+      "test": [
+        4
+      ]
+    }
+  },
+  "created_at": "2026-11-15T21:23:17.248218+00:00"
+}

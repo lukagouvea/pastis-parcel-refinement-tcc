@@ -1,0 +1,67 @@
+[
+  {
+    "name": "dice",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/delineation_pilot_preflight_20261101/code/scripts/run_segrefiner_texture_pilot.py",
+      "trial",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/delineation_pilot_preflight_20261101",
+      "--candidate",
+      "dice"
+    ]
+  },
+  {
+    "name": "bce_dice",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/delineation_pilot_preflight_20261101/code/scripts/run_segrefiner_texture_pilot.py",
+      "trial",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/delineation_pilot_preflight_20261101",
+      "--candidate",
+      "bce_dice"
+    ]
+  },
+  {
+    "name": "bce_boundary",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/delineation_pilot_preflight_20261101/code/scripts/run_segrefiner_texture_pilot.py",
+      "trial",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/delineation_pilot_preflight_20261101",
+      "--candidate",
+      "bce_boundary"
+    ]
+  },
+  {
+    "name": "bce_boundary_dice",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/delineation_pilot_preflight_20261101/code/scripts/run_segrefiner_texture_pilot.py",
+      "trial",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/delineation_pilot_preflight_20261101",
+      "--candidate",
+      "bce_boundary_dice"
+    ]
+  },
+  {
+    "name": "bce_edge",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/delineation_pilot_preflight_20261101/code/scripts/run_segrefiner_texture_pilot.py",
+      "trial",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/delineation_pilot_preflight_20261101",
+      "--candidate",
+      "bce_edge"
+    ]
+  }
+]

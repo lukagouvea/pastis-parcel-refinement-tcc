@@ -1,0 +1,5 @@
+{
+  "winner_campaign": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_counts_20261104",
+  "coarses_per_patch": 4,
+  "full_epochs": 30
+}

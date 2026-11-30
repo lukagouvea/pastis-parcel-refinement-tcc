@@ -1,0 +1,53 @@
+{
+  "started_at": "2026-11-10T02:19:48.182350+00:00",
+  "stages_sha256": "cd078343c4397285df9e60a25f624a217ee5adce76d681e048e66e25ee9f66ce",
+  "jobs": [
+    {
+      "name": "preflight",
+      "status": "completed",
+      "started_at": "2026-11-10T02:19:48.182391+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/unet_oof80_strong20_refiners_20261109/logs/01_preflight.log",
+      "completed_at": "2026-11-10T02:19:56.715131+00:00"
+    },
+    {
+      "name": "cascade",
+      "status": "completed",
+      "started_at": "2026-11-10T02:19:56.716319+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/unet_oof80_strong20_refiners_20261109/logs/02_cascade.log",
+      "completed_at": "2026-11-10T03:01:06.294388+00:00"
+    },
+    {
+      "name": "segrefiner",
+      "status": "completed",
+      "started_at": "2026-11-10T03:01:06.325469+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/unet_oof80_strong20_refiners_20261109/logs/03_segrefiner.log",
+      "completed_at": "2026-11-10T05:07:22.628263+00:00"
+    },
+    {
+      "name": "test_cascade",
+      "status": "completed",
+      "started_at": "2026-11-10T05:07:22.630744+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/unet_oof80_strong20_refiners_20261109/logs/04_test_cascade.log",
+      "completed_at": "2026-11-10T05:08:36.524187+00:00"
+    },
+    {
+      "name": "test_segrefiner",
+      "status": "completed",
+      "started_at": "2026-11-10T05:08:36.526902+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/unet_oof80_strong20_refiners_20261109/logs/05_test_segrefiner.log",
+      "completed_at": "2026-11-10T05:16:43.205957+00:00"
+    },
+    {
+      "name": "report",
+      "status": "completed",
+      "started_at": "2026-11-10T05:16:43.208398+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/unet_oof80_strong20_refiners_20261109/logs/06_report.log",
+      "completed_at": "2026-11-10T05:18:25.857733+00:00"
+    }
+  ],
+  "status": "completed",
+  "pid": 1976,
+  "updated_at": "2026-11-10T05:16:43.208408+00:00",
+  "current_stage": "report",
+  "completed_at": "2026-11-10T05:18:25.859870+00:00"
+}

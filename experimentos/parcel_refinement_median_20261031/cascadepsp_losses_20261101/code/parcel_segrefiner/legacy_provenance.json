@@ -1,0 +1,39 @@
+{
+  "files": [
+    {
+      "source": "pastis-refinement/src/pastis_refinement/segrefiner_vendor/__init__.py",
+      "copy": "vendor/__init__.py",
+      "sha256": "ac22739586a8e195b71af15d005bac81e23211024eb3cefb3105b9a1360edf05"
+    },
+    {
+      "source": "pastis-refinement/src/pastis_refinement/segrefiner_vendor/unet.py",
+      "copy": "vendor/unet.py",
+      "sha256": "bbf308213d2f91b0f584bdfc6232a6a37ea304933f202ccba6a9b69bab8c9d2a"
+    },
+    {
+      "source": "pastis-refinement/src/pastis_refinement/segrefiner_vendor/inference.py",
+      "copy": "vendor/inference.py",
+      "sha256": "f433ad0d554b892e2066b50658251e60a3b585430a904b2e987c23e6f0045f53"
+    },
+    {
+      "source": "pastis-refinement/src/pastis_refinement/segrefiner_vendor/LICENSE",
+      "copy": "vendor/LICENSE",
+      "sha256": "874b8b2e6f12306a1ff7812c068a0dbf880418b8ac1f7190382bd6c6da9f23a1"
+    },
+    {
+      "source": "pastis-refinement/src/pastis_refinement/segrefiner_vendor/NOTICE.md",
+      "copy": "vendor/NOTICE.md",
+      "sha256": "42958e747246dc02a82cb2d463b1d664530e65c5d36815e323785b67bceff19e"
+    },
+    {
+      "source": "pastis-refinement/src/pastis_refinement/segrefiner_ft/optimization.py",
+      "copy": "legacy_optimization.py",
+      "sha256": "28f5ba818a1bcf3fe0362a73aabcfacc5802447669b0f26f36c220dd1edd1339"
+    },
+    {
+      "source": "pastis-refinement/src/pastis_refinement/segrefiner_ft/state.py",
+      "copy": "legacy_state.py",
+      "sha256": "7778b33f3638bc195316815332d9a4b43d14094e87f38fd7c33b3dd95e9a57e3"
+    }
+  ]
+}

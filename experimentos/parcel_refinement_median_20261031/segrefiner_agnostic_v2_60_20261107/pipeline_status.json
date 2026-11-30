@@ -1,0 +1,25 @@
+{
+  "started_at": "2026-11-07T13:15:40.227673+00:00",
+  "stages_sha256": "7022476b5be5a4135b1fe5f059fe0a7bb188426aed4ecec663f9cd0b112d94ee",
+  "jobs": [
+    {
+      "name": "preflight",
+      "status": "completed",
+      "started_at": "2026-11-07T13:15:40.227723+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_agnostic_v2_60_20261107/logs/01_preflight.log",
+      "completed_at": "2026-11-07T13:15:58.085166+00:00"
+    },
+    {
+      "name": "long_60",
+      "status": "completed",
+      "started_at": "2026-11-07T13:15:58.087040+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_agnostic_v2_60_20261107/logs/02_long_60.log",
+      "completed_at": "2026-11-08T08:32:40.175285+00:00"
+    }
+  ],
+  "status": "completed",
+  "pid": 16323,
+  "updated_at": "2026-11-07T13:15:58.087053+00:00",
+  "current_stage": "long_60",
+  "completed_at": "2026-11-08T08:32:40.218186+00:00"
+}

@@ -1,0 +1,42 @@
+{
+  "reused_split": 1,
+  "reused_test_fold": 5,
+  "new_splits": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "per_split": {
+    "1": {
+      "train": 1455,
+      "val": 482,
+      "test": 496
+    },
+    "2": {
+      "train": 1450,
+      "val": 496,
+      "test": 487
+    },
+    "3": {
+      "train": 1452,
+      "val": 487,
+      "test": 494
+    },
+    "4": {
+      "train": 1465,
+      "val": 494,
+      "test": 474
+    },
+    "5": {
+      "train": 1477,
+      "val": 474,
+      "test": 482
+    }
+  },
+  "synthetic_epochs_per_new_split": 60,
+  "mixed_max_epochs": 30,
+  "mixed_patience": 6,
+  "existing_oof_reused": true,
+  "producers_retrained": false
+}

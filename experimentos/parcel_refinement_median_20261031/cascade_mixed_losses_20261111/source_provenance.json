@@ -1,0 +1,9 @@
+{
+  "files": {
+    "config.json": "3485c789cccc3672b10ce66f4b45f78fcb1b5949b854437e7887e57b7f671730",
+    "queue.json": "3debcabebb04d8eac57061faac0e6f47c2f88904d285890d1c14b3364da5e774",
+    "cases/gdl/source_provenance.json": "b6931144cf4cd59a953080ff42b3d1e19cdd2f2266dd4fd56b35648983f83dad",
+    "cases/bce_edge/source_provenance.json": "672611e52a4a60b924a7a708d5adf19a6a4f07655df1a235a18caa1d761bfea9"
+  },
+  "baseline_source_sha256": "1032814a83a50cbf7bbada34b5f2393751dc71d20bd4900ef764f9ead1660472"
+}

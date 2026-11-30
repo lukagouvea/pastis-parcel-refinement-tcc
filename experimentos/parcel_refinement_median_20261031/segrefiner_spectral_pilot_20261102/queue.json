@@ -1,0 +1,28 @@
+[
+  {
+    "name": "rgb",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_spectral_pilot_20261102/code/scripts/run_segrefiner_texture_pilot.py",
+      "trial",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_spectral_pilot_20261102",
+      "--candidate",
+      "rgb"
+    ]
+  },
+  {
+    "name": "ten_bands",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_spectral_pilot_20261102/code/scripts/run_segrefiner_texture_pilot.py",
+      "trial",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_spectral_pilot_20261102",
+      "--candidate",
+      "ten_bands"
+    ]
+  }
+]

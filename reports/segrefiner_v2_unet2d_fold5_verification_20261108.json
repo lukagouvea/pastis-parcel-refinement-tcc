@@ -1,0 +1,29 @@
+{
+  "verified_at": "2026-11-08T19:04:42.213879+00:00",
+  "fold": 5,
+  "patches": 496,
+  "training_performed": false,
+  "source_provenance_sha256": "4f50df11c8d20b403d6ab49225226d9b635d0cfc0fd705f3d20ac568a6a931b9",
+  "completion_sha256": "217cb63078c65c4a05fa5a3786db560213eeb259227bf432c1d4adf0083d1ee1",
+  "checkpoint_sha256": "34850e66a055502525f43ec2956922ad88cd4c3283b0e05752aff36e5af67a60",
+  "independent_pixel_counts": {
+    "coarse": {
+      "tp": 2498814,
+      "fp": 590353,
+      "fn": 414646,
+      "valid_pixels": 7300541
+    },
+    "refined": {
+      "tp": 2501894,
+      "fp": 591654,
+      "fn": 411566,
+      "valid_pixels": 7300541
+    },
+    "exact_count_match": true
+  },
+  "changed_valid_pixels": 13865,
+  "changed_valid_fraction": 0.0018991743214646696,
+  "full_cpu_tests": 213,
+  "qualitative_patch_selected_before_results": 10003,
+  "source_root": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_v2_unet2d_fold5_20261108"
+}

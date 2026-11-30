@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+
+# Pesos, checkpoints e arrays (ver README > Pesos)
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.npz
+*.npy
+*.zip
+events.out.tfevents*
+
+# Saídas de execução (geradas pelos scripts)
+/runs/
+/performance_staging/
+/logs/
+/masks/

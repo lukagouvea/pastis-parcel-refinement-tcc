@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "devices": "original CUDA inference protocol",
+  "selected_epoch": 0,
+  "same_tensor_state": true,
+  "tested_producers": [
+    "hrnet",
+    "unet2d",
+    "neurofuser_cnn"
+  ],
+  "checkpoints": [
+    "pretrain",
+    "selected"
+  ]
+}

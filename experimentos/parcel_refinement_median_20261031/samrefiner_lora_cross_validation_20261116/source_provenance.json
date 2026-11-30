@@ -1,0 +1,12 @@
+{
+  "files": {
+    "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_lora_cross_validation_20261116/code/iou_lora.py": "87d6f4ec379b972698769db596a3c1b430e5a21e090260cfa282be595edf33e4",
+    "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_lora_cross_validation_20261116/code/run_samrefiner_lora_split.py": "bb1e3f950aefd549cab83ad08d70ba05453a6e5a27ad8b502058c03b33b081b0",
+    "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_lora_cross_validation_20261116/code/run_sam_lora_cv.py": "18d26f752ce7a5a1ee85acaab5c5088d912ac86dccc31b5c52ada52518b98594",
+    "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_lora_cross_validation_20261116/code/test_sam_lora_cv.py": "62eb3a1df730655c3fa773ba223cccd2efe7b1efb666f6b4a958d2fc57378b1d",
+    "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_iou_lora_123_4_5_20261116/completion.json": "76e24d5094741e122f79d252c5c5bf60538d61ae972dcddc772ab293e34d4a62",
+    "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_iou_lora_123_4_5_20261116/source_provenance.json": "108aaa17d2fea700c21636385a01cf34cafc9dc6a0889d4ed077e6c41e607e20",
+    "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_iou_lora_123_4_5_20261116/summary.json": "1ed4c09d4ecb543a7d68ae13110b2eaf528bd2accd3c647d9aa49c6750f2f89f"
+  },
+  "reused_split": 1
+}

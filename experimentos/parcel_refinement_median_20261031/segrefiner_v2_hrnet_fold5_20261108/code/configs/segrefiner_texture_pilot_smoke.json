@@ -1,0 +1,8 @@
+{
+  "source_training_run": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/preflight/segrefiner_median_split123_4_5_20261031",
+  "texture_weights": [
+    5.0
+  ],
+  "epochs_per_candidate": 1,
+  "validation_subset_size": 1
+}

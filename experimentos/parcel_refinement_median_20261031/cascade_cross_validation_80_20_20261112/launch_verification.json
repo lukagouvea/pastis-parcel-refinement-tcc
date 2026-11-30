@@ -1,0 +1,14 @@
+{
+  "campaign": "cascade_cross_validation_80_20_20261112",
+  "date": "2026-11-12",
+  "tests_passed": {"ordinary": 264, "checkpoint_staging": 7},
+  "review": "Independent read-only review: no blocking findings; fold-report wording corrected",
+  "legacy_reference": "Training and both test completions verified and pinned; legacy case-level report seal is optional because report was created in parent campaign",
+  "reused_split": 1,
+  "reused_test_fold": 5,
+  "remaining_splits": [2,3,4,5],
+  "initial_gpu_preflight": {"split_id": 2, "valid": true, "finite": true, "producer_predictions_accessed": false, "decoder_and_seven_extra_bands_updated": true},
+  "first_training_batch_confirmed": "epoch1 batch50/1450",
+  "estimated_remaining_hours": [23,25],
+  "waiting_policy": "Detached sequential queue; no assistant polling during long training"
+}

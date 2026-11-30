@@ -1,0 +1,41 @@
+{
+  "status": "passed",
+  "training_performed": false,
+  "optimizer_steps": 0,
+  "patch_id": 10000,
+  "synthetic": {
+    "generator": "aggressive_compositions_v1",
+    "domain": "train",
+    "seed": 42,
+    "epoch": 1,
+    "patch_id": 10000,
+    "requested_band": [
+      0.2,
+      0.55
+    ],
+    "metric": "iou",
+    "in_band": true,
+    "iou": 0.37958778794224624,
+    "fp_pixels": 1302,
+    "fn_pixels": 4327,
+    "changed_fraction": 0.35592791653493516,
+    "fp_fraction": 0.08232690483717989,
+    "attempts": 3,
+    "recipe": [
+      "resample",
+      "component_drop",
+      "blobs"
+    ],
+    "strength": 0.670887917701858,
+    "fallback": null
+  },
+  "input_channels": 10,
+  "swir_difference": 0.11546629667282104,
+  "native_decoder_exact": true,
+  "candidate_logits_bitwise_unchanged": true,
+  "trainable_parameters": 1040,
+  "backward_loss": 0.0,
+  "gpu": "NVIDIA GeForce RTX 5060",
+  "peak_cuda_mib": 2340,
+  "source_sha256": "4cadb160e635ca6ecdce4632297fee4fed8a3f2bd04610a0910b60e0667250b7"
+}

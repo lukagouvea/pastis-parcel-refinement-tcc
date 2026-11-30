@@ -1,0 +1,32 @@
+{
+  "verified_at": "2026-11-08T13:42:24.322796+00:00",
+  "fold": 5,
+  "patches": 496,
+  "training_performed": false,
+  "source_provenance_sha256": "f7cc1d873766981e7688007dc07c082265c67e1cb561fef43380036def159395",
+  "completion_sha256": "32ccf9bad433f78f37a3eea053b32d6f8aac1abac09ef33aa2a3775a79964fab",
+  "checkpoint_sha256": "34850e66a055502525f43ec2956922ad88cd4c3283b0e05752aff36e5af67a60",
+  "independent_pixel_counts": {
+    "coarse": {
+      "patches": 496,
+      "evaluation_fold": 5,
+      "tp": 2498296,
+      "fp": 555710,
+      "fn": 415164,
+      "valid_pixels": 7300541,
+      "iou": 0.7201422818714562,
+      "precision": 0.8180389953392364,
+      "recall": 0.8575013900997439
+    },
+    "refined": {
+      "tp": 2502960,
+      "fp": 558073,
+      "fn": 410500,
+      "valid_pixels": 7300541
+    },
+    "exact_count_match": true
+  },
+  "full_cpu_tests": 202,
+  "qualitative_patch_selected_before_results": 10003,
+  "source_root": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_v2_hrnet_fold5_20261108"
+}

@@ -1,0 +1,1171 @@
+{
+  "status": "completed",
+  "tests": {
+    "bce": {
+      "hrnet": {
+        "status": "completed",
+        "model": "cascade",
+        "producer": "hrnet",
+        "patches": 496,
+        "checkpoint_epoch": 2,
+        "checkpoint_sha256": "92f1272699aaabc1ba8213d593256542e4a89636717c24978d8beca58fa254f8",
+        "metrics": {
+          "coarse": {
+            "iou": 0.7201422818714562,
+            "precision": 0.8180389953392364,
+            "recall": 0.8575013900997439,
+            "gtc": 0.29080178149121744,
+            "ap": 0.37035878949937756,
+            "ar": 0.4547666369530572,
+            "patches": 496,
+            "valid_pixels": 7300541,
+            "tp": 2498296,
+            "fp": 555710,
+            "fn": 415164,
+            "gtc_weighted": 888110.385484867,
+            "prediction_area": 3054006.0,
+            "target_objects4": 21797,
+            "ap_sum": 183.69795959169127,
+            "ar_sum": 225.56425192871637,
+            "predicted_objects8": 18679,
+            "target_objects8": 19056,
+            "boundary_iou": 0.7351262429485771,
+            "by_size": {
+              "all": {
+                "ap50": 0.37035878949937756,
+                "ar50": 0.4547666369530572
+              },
+              "small": {
+                "ap50": 0.36146993552833273,
+                "ar50": 0.44594762415845207
+              },
+              "medium": {
+                "ap50": 0.17529401881720427,
+                "ar50": 0.18581989247311828
+              }
+            }
+          },
+          "refined": {
+            "iou": 0.7223147104432981,
+            "precision": 0.830065403412916,
+            "recall": 0.8476632594921503,
+            "gtc": 0.2798711103700736,
+            "ap": 0.3693502053283751,
+            "ar": 0.44924932612496477,
+            "patches": 496,
+            "valid_pixels": 7300541,
+            "tp": 2469633,
+            "fp": 505594,
+            "fn": 443827,
+            "gtc_weighted": 832680.084093023,
+            "prediction_area": 2975227.0,
+            "target_objects4": 21797,
+            "ap_sum": 183.19770184287404,
+            "ar_sum": 222.82766575798252,
+            "predicted_objects8": 18115,
+            "target_objects8": 19056,
+            "boundary_iou": 0.7297576808786435,
+            "by_size": {
+              "all": {
+                "ap50": 0.3693502053283751,
+                "ar50": 0.44924932612496477
+              },
+              "small": {
+                "ap50": 0.3596460130105516,
+                "ar50": 0.44048853937779653
+              },
+              "medium": {
+                "ap50": 0.17128416218637996,
+                "ar50": 0.17893145161290325
+              }
+            }
+          },
+          "gains": {
+            "iou": 0.0021724285718418557,
+            "recall": -0.009838130607593643,
+            "precision": 0.012026408073679606,
+            "ap": -0.001008584171002469,
+            "ar": -0.0055173108280924255,
+            "boundary_iou": -0.005368562069933636,
+            "gtc_reduction": 0.01093067112114382
+          },
+          "preservation": {
+            "valid_pixels": 7300541,
+            "changed_valid_pixels": 284831,
+            "fixed_errors": 153142,
+            "introduced_errors": 131689,
+            "net_errors_removed": 21453,
+            "original_errors": 970874,
+            "remaining_errors": 949421,
+            "harmful_edit_fraction": 0.4623408266656368
+          },
+          "loss_components": {
+            "loss": 0.3715555753874322,
+            "base_bce": 0.3715555753874322,
+            "preservation_penalty": 0.0
+          },
+          "patches": 496,
+          "seconds": 25.254903233988443
+        },
+        "score_comparison": {
+          "patches": 496,
+          "total_patches": 496,
+          "coarse": {
+            "all": {
+              "ap50": 0.3703587894993777,
+              "ar50": 0.4547666369530574
+            },
+            "small": {
+              "ap50": 0.36146993552833295,
+              "ar50": 0.4459476241584522
+            },
+            "medium": {
+              "ap50": 0.17529401881720427,
+              "ar50": 0.18581989247311825
+            }
+          },
+          "variants": {
+            "0": {
+              "all": {
+                "ap50": 0.3693502053283752,
+                "ar50": 0.44924932612496477
+              },
+              "small": {
+                "ap50": 0.35964601301055127,
+                "ar50": 0.4404885393777963
+              },
+              "medium": {
+                "ap50": 0.17128416218637993,
+                "ar50": 0.17893145161290322
+              },
+              "delta_vs_coarse": {
+                "mean": -0.0010085841710025124,
+                "ci95": [
+                  -0.006428073063664247,
+                  0.0045329129579959
+                ]
+              },
+              "delta_vs_refined_own_scores": {
+                "mean": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "1": {
+              "all": {
+                "ap50": 0.36247655693237535,
+                "ar50": 0.44924932612496477
+              },
+              "small": {
+                "ap50": 0.3524518090080056,
+                "ar50": 0.4404885393777963
+              },
+              "medium": {
+                "ap50": 0.16922043010752688,
+                "ar50": 0.17893145161290322
+              },
+              "delta_vs_coarse": {
+                "mean": -0.007882232567002321,
+                "ci95": [
+                  -0.013200302317082914,
+                  -0.002395371453225545
+                ]
+              },
+              "delta_vs_refined_own_scores": {
+                "mean": -0.006873648395999807,
+                "ci95": [
+                  -0.009206552649631064,
+                  -0.004506506267781088
+                ]
+              }
+            }
+          },
+          "selection": "Own confidence primary; producer confidence fixed auxiliary; no test selection",
+          "bootstrap": {
+            "repetitions": 2000,
+            "seed": 42,
+            "unit": "paired patch",
+            "limitation": "Exploratory; does not account for all spatial dependence or selection among alphas"
+          }
+        },
+        "primary_ap50_own": 0.3693502053283751,
+        "auxiliary_ap50_producer": 0.36247655693237535,
+        "indirect_test_fold_dependency": true,
+        "independent_outer_test": false
+      },
+      "unet2d": {
+        "status": "completed",
+        "model": "cascade",
+        "producer": "unet2d",
+        "patches": 496,
+        "checkpoint_epoch": 2,
+        "checkpoint_sha256": "92f1272699aaabc1ba8213d593256542e4a89636717c24978d8beca58fa254f8",
+        "metrics": {
+          "coarse": {
+            "iou": 0.7131699094672005,
+            "precision": 0.808895731438281,
+            "recall": 0.8576791855731672,
+            "gtc": 0.31244219936695433,
+            "ap": 0.333355929075485,
+            "ar": 0.4142025555616821,
+            "patches": 496,
+            "valid_pixels": 7300541,
+            "tp": 2498814,
+            "fp": 590353,
+            "fn": 414646,
+            "gtc_weighted": 965186.1316918163,
+            "prediction_area": 3089167.0,
+            "target_objects4": 21797,
+            "ap_sum": 165.34454082144057,
+            "ar_sum": 205.44446755859434,
+            "predicted_objects8": 19028,
+            "target_objects8": 19056,
+            "boundary_iou": 0.7302027778249329,
+            "by_size": {
+              "all": {
+                "ap50": 0.333355929075485,
+                "ar50": 0.4142025555616821
+              },
+              "small": {
+                "ap50": 0.3274240236600192,
+                "ar50": 0.4061051346111131
+              },
+              "medium": {
+                "ap50": 0.15589997759856628,
+                "ar50": 0.17641129032258068
+              }
+            }
+          },
+          "refined": {
+            "iou": 0.7176870768141246,
+            "precision": 0.8269238912499773,
+            "recall": 0.8445490928312042,
+            "gtc": 0.28937167296355015,
+            "ap": 0.35369384223368333,
+            "ar": 0.4316145037894983,
+            "patches": 496,
+            "valid_pixels": 7300541,
+            "tp": 2460560,
+            "fp": 514998,
+            "fn": 452900,
+            "gtc_weighted": 861042.1964600754,
+            "prediction_area": 2975558.0,
+            "target_objects4": 21797,
+            "ap_sum": 175.43214574790693,
+            "ar_sum": 214.08079387959114,
+            "predicted_objects8": 17704,
+            "target_objects8": 19056,
+            "boundary_iou": 0.7272515449593268,
+            "by_size": {
+              "all": {
+                "ap50": 0.35369384223368333,
+                "ar50": 0.4316145037894983
+              },
+              "small": {
+                "ap50": 0.34467899845665223,
+                "ar50": 0.4230766358779205
+              },
+              "medium": {
+                "ap50": 0.1707269265232975,
+                "ar50": 0.18497983870967744
+              }
+            }
+          },
+          "gains": {
+            "iou": 0.004517167346924089,
+            "recall": -0.013130092741963084,
+            "precision": 0.018028159811696365,
+            "ap": 0.02033791315819833,
+            "ar": 0.017411948227816165,
+            "boundary_iou": -0.002951232865606168,
+            "gtc_reduction": 0.02307052640340418
+          },
+          "preservation": {
+            "valid_pixels": 7300541,
+            "changed_valid_pixels": 305701,
+            "fixed_errors": 171401,
+            "introduced_errors": 134300,
+            "net_errors_removed": 37101,
+            "original_errors": 1004999,
+            "remaining_errors": 967898,
+            "harmful_edit_fraction": 0.4393181572844054
+          },
+          "loss_components": {
+            "loss": 0.372880254676866,
+            "base_bce": 0.372880254676866,
+            "preservation_penalty": 0.0
+          },
+          "patches": 496,
+          "seconds": 24.687773162004305
+        },
+        "score_comparison": {
+          "patches": 496,
+          "total_patches": 496,
+          "coarse": {
+            "all": {
+              "ap50": 0.3333559290754851,
+              "ar50": 0.4142025555616819
+            },
+            "small": {
+              "ap50": 0.3274240236600192,
+              "ar50": 0.4061051346111128
+            },
+            "medium": {
+              "ap50": 0.1558999775985663,
+              "ar50": 0.17641129032258066
+            }
+          },
+          "variants": {
+            "0": {
+              "all": {
+                "ap50": 0.353693842233683,
+                "ar50": 0.4316145037894982
+              },
+              "small": {
+                "ap50": 0.344678998456652,
+                "ar50": 0.4230766358779205
+              },
+              "medium": {
+                "ap50": 0.1707269265232975,
+                "ar50": 0.1849798387096774
+              },
+              "delta_vs_coarse": {
+                "mean": 0.02033791315819792,
+                "ci95": [
+                  0.014265844255630442,
+                  0.02669085137273244
+                ]
+              },
+              "delta_vs_refined_own_scores": {
+                "mean": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "1": {
+              "all": {
+                "ap50": 0.3458744402594835,
+                "ar50": 0.4316145037894982
+              },
+              "small": {
+                "ap50": 0.33697238802303586,
+                "ar50": 0.4230766358779205
+              },
+              "medium": {
+                "ap50": 0.16984487007168456,
+                "ar50": 0.1849798387096774
+              },
+              "delta_vs_coarse": {
+                "mean": 0.012518511183998368,
+                "ci95": [
+                  0.006457154346181002,
+                  0.019155239360801
+                ]
+              },
+              "delta_vs_refined_own_scores": {
+                "mean": -0.007819401974199551,
+                "ci95": [
+                  -0.01046921729048901,
+                  -0.005231971597648908
+                ]
+              }
+            }
+          },
+          "selection": "Own confidence primary; producer confidence fixed auxiliary; no test selection",
+          "bootstrap": {
+            "repetitions": 2000,
+            "seed": 42,
+            "unit": "paired patch",
+            "limitation": "Exploratory; does not account for all spatial dependence or selection among alphas"
+          }
+        },
+        "primary_ap50_own": 0.35369384223368333,
+        "auxiliary_ap50_producer": 0.3458744402594835,
+        "indirect_test_fold_dependency": true,
+        "independent_outer_test": false
+      }
+    },
+    "gdl": {
+      "hrnet": {
+        "status": "completed",
+        "model": "cascade",
+        "producer": "hrnet",
+        "patches": 496,
+        "checkpoint_epoch": 3,
+        "checkpoint_sha256": "203655382a9618dbdc468c1576692a23b9c154fe33ebf7a85608cd94dbfdf7af",
+        "metrics": {
+          "coarse": {
+            "iou": 0.7201422818714562,
+            "precision": 0.8180389953392364,
+            "recall": 0.8575013900997439,
+            "gtc": 0.29080178149121744,
+            "ap": 0.37035878949937756,
+            "ar": 0.4547666369530572,
+            "patches": 496,
+            "valid_pixels": 7300541,
+            "tp": 2498296,
+            "fp": 555710,
+            "fn": 415164,
+            "gtc_weighted": 888110.385484867,
+            "prediction_area": 3054006.0,
+            "target_objects4": 21797,
+            "ap_sum": 183.69795959169127,
+            "ar_sum": 225.56425192871637,
+            "predicted_objects8": 18679,
+            "target_objects8": 19056,
+            "boundary_iou": 0.7351262429485771,
+            "by_size": {
+              "all": {
+                "ap50": 0.37035878949937756,
+                "ar50": 0.4547666369530572
+              },
+              "small": {
+                "ap50": 0.36146993552833273,
+                "ar50": 0.44594762415845207
+              },
+              "medium": {
+                "ap50": 0.17529401881720427,
+                "ar50": 0.18581989247311828
+              }
+            }
+          },
+          "refined": {
+            "iou": 0.721508930864981,
+            "precision": 0.8246770802541509,
+            "recall": 0.8522327404529323,
+            "gtc": 0.2846865794900315,
+            "ap": 0.3455925185824077,
+            "ar": 0.46397382995453956,
+            "patches": 496,
+            "valid_pixels": 7300541,
+            "tp": 2482946,
+            "fp": 527864,
+            "fn": 430514,
+            "gtc_weighted": 857137.2003943818,
+            "prediction_area": 3010810.0,
+            "target_objects4": 21797,
+            "ap_sum": 171.41388921687422,
+            "ar_sum": 230.13101965745162,
+            "predicted_objects8": 19020,
+            "target_objects8": 19056,
+            "boundary_iou": 0.7364893983411375,
+            "by_size": {
+              "all": {
+                "ap50": 0.3455925185824077,
+                "ar50": 0.46397382995453956
+              },
+              "small": {
+                "ap50": 0.33703063998104443,
+                "ar50": 0.45605080879103693
+              },
+              "medium": {
+                "ap50": 0.17134016577060934,
+                "ar50": 0.18380376344086022
+              }
+            }
+          },
+          "gains": {
+            "iou": 0.0013666489935247883,
+            "recall": -0.005268649646811618,
+            "precision": 0.006638084914914466,
+            "ap": -0.024766270916969868,
+            "ar": 0.009207193001482372,
+            "boundary_iou": 0.0013631553925603779,
+            "gtc_reduction": 0.0061152020011859265
+          },
+          "preservation": {
+            "valid_pixels": 7300541,
+            "changed_valid_pixels": 221722,
+            "fixed_errors": 117109,
+            "introduced_errors": 104613,
+            "net_errors_removed": 12496,
+            "original_errors": 970874,
+            "remaining_errors": 958378,
+            "harmful_edit_fraction": 0.47182056809879036
+          },
+          "loss_components": {
+            "loss": 0.2447093887134425,
+            "base_bce": 1.764865347019006,
+            "preservation_penalty": 0.0
+          },
+          "patches": 496,
+          "seconds": 21.900614751997637
+        },
+        "score_comparison": {
+          "patches": 496,
+          "total_patches": 496,
+          "coarse": {
+            "all": {
+              "ap50": 0.3703587894993777,
+              "ar50": 0.4547666369530574
+            },
+            "small": {
+              "ap50": 0.36146993552833295,
+              "ar50": 0.4459476241584522
+            },
+            "medium": {
+              "ap50": 0.17529401881720427,
+              "ar50": 0.18581989247311825
+            }
+          },
+          "variants": {
+            "0": {
+              "all": {
+                "ap50": 0.34559251858240736,
+                "ar50": 0.4639738299545399
+              },
+              "small": {
+                "ap50": 0.3370306399810441,
+                "ar50": 0.45605080879103704
+              },
+              "medium": {
+                "ap50": 0.17134016577060932,
+                "ar50": 0.1838037634408602
+              },
+              "delta_vs_coarse": {
+                "mean": -0.024766270916970347,
+                "ci95": [
+                  -0.03112184711545577,
+                  -0.018089182145905148
+                ]
+              },
+              "delta_vs_refined_own_scores": {
+                "mean": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "1": {
+              "all": {
+                "ap50": 0.37207960641008675,
+                "ar50": 0.4639738299545399
+              },
+              "small": {
+                "ap50": 0.36242522601946836,
+                "ar50": 0.45605080879103704
+              },
+              "medium": {
+                "ap50": 0.17379312275985662,
+                "ar50": 0.1838037634408602
+              },
+              "delta_vs_coarse": {
+                "mean": 0.0017208169107090152,
+                "ci95": [
+                  -0.0034729455488005344,
+                  0.007104703409245159
+                ]
+              },
+              "delta_vs_refined_own_scores": {
+                "mean": 0.02648708782767936,
+                "ci95": [
+                  0.02240690884776108,
+                  0.030609249014042106
+                ]
+              }
+            }
+          },
+          "selection": "Own confidence primary; producer confidence fixed auxiliary; no test selection",
+          "bootstrap": {
+            "repetitions": 2000,
+            "seed": 42,
+            "unit": "paired patch",
+            "limitation": "Exploratory; does not account for all spatial dependence or selection among alphas"
+          }
+        },
+        "primary_ap50_own": 0.3455925185824077,
+        "auxiliary_ap50_producer": 0.37207960641008675,
+        "indirect_test_fold_dependency": true,
+        "independent_outer_test": false
+      },
+      "unet2d": {
+        "status": "completed",
+        "model": "cascade",
+        "producer": "unet2d",
+        "patches": 496,
+        "checkpoint_epoch": 3,
+        "checkpoint_sha256": "203655382a9618dbdc468c1576692a23b9c154fe33ebf7a85608cd94dbfdf7af",
+        "metrics": {
+          "coarse": {
+            "iou": 0.7131699094672005,
+            "precision": 0.808895731438281,
+            "recall": 0.8576791855731672,
+            "gtc": 0.31244219936695433,
+            "ap": 0.333355929075485,
+            "ar": 0.4142025555616821,
+            "patches": 496,
+            "valid_pixels": 7300541,
+            "tp": 2498814,
+            "fp": 590353,
+            "fn": 414646,
+            "gtc_weighted": 965186.1316918163,
+            "prediction_area": 3089167.0,
+            "target_objects4": 21797,
+            "ap_sum": 165.34454082144057,
+            "ar_sum": 205.44446755859434,
+            "predicted_objects8": 19028,
+            "target_objects8": 19056,
+            "boundary_iou": 0.7302027778249329,
+            "by_size": {
+              "all": {
+                "ap50": 0.333355929075485,
+                "ar50": 0.4142025555616821
+              },
+              "small": {
+                "ap50": 0.3274240236600192,
+                "ar50": 0.4061051346111131
+              },
+              "medium": {
+                "ap50": 0.15589997759856628,
+                "ar50": 0.17641129032258068
+              }
+            }
+          },
+          "refined": {
+            "iou": 0.7160717815368725,
+            "precision": 0.8214863535800282,
+            "recall": 0.8480308636466607,
+            "gtc": 0.29493695162163164,
+            "ap": 0.32443992645055114,
+            "ar": 0.44054089520215445,
+            "patches": 496,
+            "valid_pixels": 7300541,
+            "tp": 2470704,
+            "fp": 536898,
+            "fn": 442756,
+            "gtc_weighted": 887052.9655711226,
+            "prediction_area": 3007602.0,
+            "target_objects4": 21797,
+            "ap_sum": 160.92220351947336,
+            "ar_sum": 218.5082840202686,
+            "predicted_objects8": 18921,
+            "target_objects8": 19056,
+            "boundary_iou": 0.7326057563198478,
+            "by_size": {
+              "all": {
+                "ap50": 0.32443992645055114,
+                "ar50": 0.44054089520215445
+              },
+              "small": {
+                "ap50": 0.3158741909005118,
+                "ar50": 0.4332086587901261
+              },
+              "medium": {
+                "ap50": 0.16045026881720428,
+                "ar50": 0.17389112903225806
+              }
+            }
+          },
+          "gains": {
+            "iou": 0.0029018720696719624,
+            "recall": -0.009648321926506553,
+            "precision": 0.01259062214174722,
+            "ap": -0.00891600262493386,
+            "ar": 0.02633833964047233,
+            "boundary_iou": 0.002402978494914887,
+            "gtc_reduction": 0.017505247745322694
+          },
+          "preservation": {
+            "valid_pixels": 7300541,
+            "changed_valid_pixels": 237021,
+            "fixed_errors": 131183,
+            "introduced_errors": 105838,
+            "net_errors_removed": 25345,
+            "original_errors": 1004999,
+            "remaining_errors": 979654,
+            "harmful_edit_fraction": 0.4465342733344303
+          },
+          "loss_components": {
+            "loss": 0.24718824967802053,
+            "base_bce": 1.7776881225497252,
+            "preservation_penalty": 0.0
+          },
+          "patches": 496,
+          "seconds": 21.016616926994175
+        },
+        "score_comparison": {
+          "patches": 496,
+          "total_patches": 496,
+          "coarse": {
+            "all": {
+              "ap50": 0.3333559290754851,
+              "ar50": 0.4142025555616819
+            },
+            "small": {
+              "ap50": 0.3274240236600192,
+              "ar50": 0.4061051346111128
+            },
+            "medium": {
+              "ap50": 0.1558999775985663,
+              "ar50": 0.17641129032258066
+            }
+          },
+          "variants": {
+            "0": {
+              "all": {
+                "ap50": 0.3244399264505514,
+                "ar50": 0.44054089520215456
+              },
+              "small": {
+                "ap50": 0.31587419090051205,
+                "ar50": 0.4332086587901259
+              },
+              "medium": {
+                "ap50": 0.16045026881720428,
+                "ar50": 0.17389112903225806
+              },
+              "delta_vs_coarse": {
+                "mean": -0.008916002624933694,
+                "ci95": [
+                  -0.015333765647263417,
+                  -0.0025213195921811103
+                ]
+              },
+              "delta_vs_refined_own_scores": {
+                "mean": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "1": {
+              "all": {
+                "ap50": 0.35035373910253464,
+                "ar50": 0.44054089520215456
+              },
+              "small": {
+                "ap50": 0.3426774855561862,
+                "ar50": 0.4332086587901259
+              },
+              "medium": {
+                "ap50": 0.1619343637992832,
+                "ar50": 0.17389112903225806
+              },
+              "delta_vs_coarse": {
+                "mean": 0.016997810027049535,
+                "ci95": [
+                  0.01153656145584067,
+                  0.022782086688343212
+                ]
+              },
+              "delta_vs_refined_own_scores": {
+                "mean": 0.02591381265198323,
+                "ci95": [
+                  0.02217383911832103,
+                  0.029643284938788577
+                ]
+              }
+            }
+          },
+          "selection": "Own confidence primary; producer confidence fixed auxiliary; no test selection",
+          "bootstrap": {
+            "repetitions": 2000,
+            "seed": 42,
+            "unit": "paired patch",
+            "limitation": "Exploratory; does not account for all spatial dependence or selection among alphas"
+          }
+        },
+        "primary_ap50_own": 0.32443992645055114,
+        "auxiliary_ap50_producer": 0.35035373910253464,
+        "indirect_test_fold_dependency": true,
+        "independent_outer_test": false
+      }
+    },
+    "bce_edge": {
+      "hrnet": {
+        "status": "completed",
+        "model": "cascade",
+        "producer": "hrnet",
+        "patches": 496,
+        "checkpoint_epoch": 2,
+        "checkpoint_sha256": "27f31032b169bc92c1dfef82b7eccc903dde79146e1ff76d75e8eb4a1d2e100d",
+        "metrics": {
+          "coarse": {
+            "iou": 0.7201422818714562,
+            "precision": 0.8180389953392364,
+            "recall": 0.8575013900997439,
+            "gtc": 0.29080178149121744,
+            "ap": 0.37035878949937756,
+            "ar": 0.4547666369530572,
+            "patches": 496,
+            "valid_pixels": 7300541,
+            "tp": 2498296,
+            "fp": 555710,
+            "fn": 415164,
+            "gtc_weighted": 888110.385484867,
+            "prediction_area": 3054006.0,
+            "target_objects4": 21797,
+            "ap_sum": 183.69795959169127,
+            "ar_sum": 225.56425192871637,
+            "predicted_objects8": 18679,
+            "target_objects8": 19056,
+            "boundary_iou": 0.7351262429485771,
+            "by_size": {
+              "all": {
+                "ap50": 0.37035878949937756,
+                "ar50": 0.4547666369530572
+              },
+              "small": {
+                "ap50": 0.36146993552833273,
+                "ar50": 0.44594762415845207
+              },
+              "medium": {
+                "ap50": 0.17529401881720427,
+                "ar50": 0.18581989247311828
+              }
+            }
+          },
+          "refined": {
+            "iou": 0.721619493162466,
+            "precision": 0.8229828216967721,
+            "recall": 0.854204622682309,
+            "gtc": 0.2879676200457905,
+            "ap": 0.37692785269778073,
+            "ar": 0.46582135156558657,
+            "patches": 496,
+            "valid_pixels": 7300541,
+            "tp": 2488691,
+            "fp": 535298,
+            "fn": 424769,
+            "gtc_weighted": 870810.91537465,
+            "prediction_area": 3023989.0,
+            "target_objects4": 21797,
+            "ap_sum": 186.95621493809924,
+            "ar_sum": 231.04739037653093,
+            "predicted_objects8": 20848,
+            "target_objects8": 19056,
+            "boundary_iou": 0.7401093573071323,
+            "by_size": {
+              "all": {
+                "ap50": 0.37692785269778073,
+                "ar50": 0.46582135156558657
+              },
+              "small": {
+                "ap50": 0.3682531179371728,
+                "ar50": 0.45836461662686273
+              },
+              "medium": {
+                "ap50": 0.16687387992831543,
+                "ar50": 0.17725134408602153
+              }
+            }
+          },
+          "gains": {
+            "iou": 0.0014772112910097501,
+            "recall": -0.003296767417434898,
+            "precision": 0.004943826357535652,
+            "ap": 0.006569063198403169,
+            "ar": 0.011054714612529382,
+            "boundary_iou": 0.004983114358555252,
+            "gtc_reduction": 0.0028341614454269193
+          },
+          "preservation": {
+            "valid_pixels": 7300541,
+            "changed_valid_pixels": 248767,
+            "fixed_errors": 129787,
+            "introduced_errors": 118980,
+            "net_errors_removed": 10807,
+            "original_errors": 970874,
+            "remaining_errors": 960067,
+            "harmful_edit_fraction": 0.4782788713937138
+          },
+          "loss_components": {
+            "loss": 0.8042340376564572,
+            "base_bce": 0.38182081537501467,
+            "preservation_penalty": 0.0
+          },
+          "patches": 496,
+          "seconds": 22.065897200984182
+        },
+        "score_comparison": {
+          "patches": 496,
+          "total_patches": 496,
+          "coarse": {
+            "all": {
+              "ap50": 0.3703587894993777,
+              "ar50": 0.4547666369530574
+            },
+            "small": {
+              "ap50": 0.36146993552833295,
+              "ar50": 0.4459476241584522
+            },
+            "medium": {
+              "ap50": 0.17529401881720427,
+              "ar50": 0.18581989247311825
+            }
+          },
+          "variants": {
+            "0": {
+              "all": {
+                "ap50": 0.3769278526977807,
+                "ar50": 0.46582135156558724
+              },
+              "small": {
+                "ap50": 0.36825311793717275,
+                "ar50": 0.4583646166268627
+              },
+              "medium": {
+                "ap50": 0.16687387992831543,
+                "ar50": 0.17725134408602147
+              },
+              "delta_vs_coarse": {
+                "mean": 0.006569063198402929,
+                "ci95": [
+                  0.0010553916191562123,
+                  0.012199574477030009
+                ]
+              },
+              "delta_vs_refined_own_scores": {
+                "mean": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "1": {
+              "all": {
+                "ap50": 0.3732647742243138,
+                "ar50": 0.46582135156558724
+              },
+              "small": {
+                "ap50": 0.364292008839332,
+                "ar50": 0.4583646166268627
+              },
+              "medium": {
+                "ap50": 0.16517977150537633,
+                "ar50": 0.17725134408602147
+              },
+              "delta_vs_coarse": {
+                "mean": 0.0029059847249361124,
+                "ci95": [
+                  -0.0019213247301587454,
+                  0.007994172154407718
+                ]
+              },
+              "delta_vs_refined_own_scores": {
+                "mean": -0.003663078473466818,
+                "ci95": [
+                  -0.00633780320077423,
+                  -0.0011174653823928635
+                ]
+              }
+            }
+          },
+          "selection": "Own confidence primary; producer confidence fixed auxiliary; no test selection",
+          "bootstrap": {
+            "repetitions": 2000,
+            "seed": 42,
+            "unit": "paired patch",
+            "limitation": "Exploratory; does not account for all spatial dependence or selection among alphas"
+          }
+        },
+        "primary_ap50_own": 0.37692785269778073,
+        "auxiliary_ap50_producer": 0.3732647742243138,
+        "indirect_test_fold_dependency": true,
+        "independent_outer_test": false
+      },
+      "unet2d": {
+        "status": "completed",
+        "model": "cascade",
+        "producer": "unet2d",
+        "patches": 496,
+        "checkpoint_epoch": 2,
+        "checkpoint_sha256": "27f31032b169bc92c1dfef82b7eccc903dde79146e1ff76d75e8eb4a1d2e100d",
+        "metrics": {
+          "coarse": {
+            "iou": 0.7131699094672005,
+            "precision": 0.808895731438281,
+            "recall": 0.8576791855731672,
+            "gtc": 0.31244219936695433,
+            "ap": 0.333355929075485,
+            "ar": 0.4142025555616821,
+            "patches": 496,
+            "valid_pixels": 7300541,
+            "tp": 2498814,
+            "fp": 590353,
+            "fn": 414646,
+            "gtc_weighted": 965186.1316918163,
+            "prediction_area": 3089167.0,
+            "target_objects4": 21797,
+            "ap_sum": 165.34454082144057,
+            "ar_sum": 205.44446755859434,
+            "predicted_objects8": 19028,
+            "target_objects8": 19056,
+            "boundary_iou": 0.7302027778249329,
+            "by_size": {
+              "all": {
+                "ap50": 0.333355929075485,
+                "ar50": 0.4142025555616821
+              },
+              "small": {
+                "ap50": 0.3274240236600192,
+                "ar50": 0.4061051346111131
+              },
+              "medium": {
+                "ap50": 0.15589997759856628,
+                "ar50": 0.17641129032258068
+              }
+            }
+          },
+          "refined": {
+            "iou": 0.7165354809123643,
+            "precision": 0.8202171761012892,
+            "recall": 0.8500401584370474,
+            "gtc": 0.29709218628918893,
+            "ap": 0.35744951470773934,
+            "ar": 0.4441863540087605,
+            "patches": 496,
+            "valid_pixels": 7300541,
+            "tp": 2476558,
+            "fp": 542835,
+            "fn": 436902,
+            "gtc_weighted": 897038.067636273,
+            "prediction_area": 3019393.0,
+            "target_objects4": 21797,
+            "ap_sum": 177.29495929503872,
+            "ar_sum": 220.3164315883452,
+            "predicted_objects8": 20777,
+            "target_objects8": 19056,
+            "boundary_iou": 0.7369186741268628,
+            "by_size": {
+              "all": {
+                "ap50": 0.35744951470773934,
+                "ar50": 0.4441863540087605
+              },
+              "small": {
+                "ap50": 0.34947017685666426,
+                "ar50": 0.436530883790571
+              },
+              "medium": {
+                "ap50": 0.1610663082437276,
+                "ar50": 0.17540322580645162
+              }
+            }
+          },
+          "gains": {
+            "iou": 0.0033655714451638064,
+            "recall": -0.007639027136119858,
+            "precision": 0.011321444663008218,
+            "ap": 0.024093585632254333,
+            "ar": 0.02998379844707838,
+            "boundary_iou": 0.0067158963019299245,
+            "gtc_reduction": 0.015350013077765401
+          },
+          "preservation": {
+            "valid_pixels": 7300541,
+            "changed_valid_pixels": 275724,
+            "fixed_errors": 150493,
+            "introduced_errors": 125231,
+            "net_errors_removed": 25262,
+            "original_errors": 1004999,
+            "remaining_errors": 979737,
+            "harmful_edit_fraction": 0.4541896969433201
+          },
+          "loss_components": {
+            "loss": 0.8076083478668044,
+            "base_bce": 0.3826578230627121,
+            "preservation_penalty": 0.0
+          },
+          "patches": 496,
+          "seconds": 21.282398896990344
+        },
+        "score_comparison": {
+          "patches": 496,
+          "total_patches": 496,
+          "coarse": {
+            "all": {
+              "ap50": 0.3333559290754851,
+              "ar50": 0.4142025555616819
+            },
+            "small": {
+              "ap50": 0.3274240236600192,
+              "ar50": 0.4061051346111128
+            },
+            "medium": {
+              "ap50": 0.1558999775985663,
+              "ar50": 0.17641129032258066
+            }
+          },
+          "variants": {
+            "0": {
+              "all": {
+                "ap50": 0.357449514707739,
+                "ar50": 0.4441863540087606
+              },
+              "small": {
+                "ap50": 0.34947017685666415,
+                "ar50": 0.4365308837905711
+              },
+              "medium": {
+                "ap50": 0.16106630824372759,
+                "ar50": 0.17540322580645162
+              },
+              "delta_vs_coarse": {
+                "mean": 0.02409358563225395,
+                "ci95": [
+                  0.018079357826931135,
+                  0.03042052106246325
+                ]
+              },
+              "delta_vs_refined_own_scores": {
+                "mean": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "1": {
+              "all": {
+                "ap50": 0.3527109488886784,
+                "ar50": 0.4441863540087606
+              },
+              "small": {
+                "ap50": 0.34499376623806266,
+                "ar50": 0.4365308837905711
+              },
+              "medium": {
+                "ap50": 0.15968021953405018,
+                "ar50": 0.17540322580645162
+              },
+              "delta_vs_coarse": {
+                "mean": 0.01935501981319328,
+                "ci95": [
+                  0.01380758340464777,
+                  0.02536691657909664
+                ]
+              },
+              "delta_vs_refined_own_scores": {
+                "mean": -0.0047385658190606745,
+                "ci95": [
+                  -0.0076554148399573035,
+                  -0.0017826838062899493
+                ]
+              }
+            }
+          },
+          "selection": "Own confidence primary; producer confidence fixed auxiliary; no test selection",
+          "bootstrap": {
+            "repetitions": 2000,
+            "seed": 42,
+            "unit": "paired patch",
+            "limitation": "Exploratory; does not account for all spatial dependence or selection among alphas"
+          }
+        },
+        "primary_ap50_own": 0.35744951470773934,
+        "auxiliary_ap50_producer": 0.3527109488886784,
+        "indirect_test_fold_dependency": true,
+        "independent_outer_test": false
+      }
+    }
+  },
+  "indirect_test_fold_dependency": true,
+  "independent_outer_test": false
+}

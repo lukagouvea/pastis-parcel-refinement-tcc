@@ -1,0 +1,34 @@
+{
+  "verified_at": "2026-11-07T03:11:13.031812+00:00",
+  "tests": 193,
+  "status": "passed",
+  "command": "TMPDIR=<SSD scratch> python with multiprocessing.util.get_temp_dir=/tmp; unittest discover -s tests",
+  "environment_note": "Fixtures on SSD for staging free-space checks; short IPC socket directory /tmp; test assertions unchanged",
+  "tests_log_sha256": "0c7014ad5cb983614e0d1d54493ebd9c1a69e15d9ba4621f9aa0a9facf9e701d",
+  "independent_review": {
+    "status": "approved",
+    "important": 0,
+    "critical": 0
+  },
+  "legacy_generator_sha256": "550c22a9040d4afcec3d63b9d1b6d923f84aade755d0becfd9e9788da1845e78",
+  "source_sha256": {
+    "parcel_segrefiner/synthetic_v2.py": "c1c76b74a88cd5d21ac5113cf77f6addb3a87156cc232b5245c26e8d004abc5d",
+    "parcel_segrefiner/synthetic_v2_data.py": "2217d4d9d2b097dfa16551951e080217bbc35f7e7630e1dbc0fb2cbd8ec9cf0e",
+    "parcel_segrefiner/agnostic.py": "d34ad09fa33978c7aab6d30d407cf453e62d4966430ed41fd505eccf9e4d96d7",
+    "scripts/run_segrefiner_agnostic.py": "7b38f8e7fd30c85a02a10c6e43b001d150f2bd11b56746691506b48bb013e404",
+    "scripts/audit_synthetic_v2.py": "842a12da3e93441bf73c85e7c26c36e4136a4bd4fb46160fcb11051bef87fc74",
+    "configs/segrefiner_agnostic_v2.json": "1ed50cd5796a324915b080bbe435102b5ebdc841f46a538784fd6337dcb078dd",
+    "tests/test_segrefiner_synthetic_v2.py": "ea1a3118ff0a28657b64322d46bbde8dd2a75025cd63fb130ffd1194c3ada69a",
+    "tests/test_segrefiner_synthetic_v2_data.py": "be5b1330c198e70db8605cc578d939590409003380f2f91b0922a57edd33f9be",
+    "tests/test_synthetic_v2_audit.py": "12b9a7fbafaa4f39a6598838c8d8e52f29bfed53c1ef972765d45926160bf3c6"
+  },
+  "audit_artifact_sha256": {
+    "examples.png": "ed39a365983ec9e6ec9af48647109ee5d6f2dd71b8fc8255090297544a039078",
+    "difficulty.png": "554545193008c3655aca23f126d26d86a01462e6eba2844021a90bafa2dedb5f",
+    "summary.json": "0f8ba30eab9540a9f4d16fc3820a88bbdac2acc79d2fe66b37f2e9356366308b",
+    "samples.csv": "f24b6922cbd374e830d0feb1d483369bfb521e4e3e93a930ae67bc32d4ecfe40"
+  },
+  "production_training_started": false,
+  "full_model_gpu_preflight_run": false,
+  "producer_predictions_used_for_generator_or_audit": false
+}

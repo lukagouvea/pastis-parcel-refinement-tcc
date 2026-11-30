@@ -1,0 +1,169 @@
+[
+  {
+    "name": "gpu_preflight",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_search_20261104/code/scripts/run_segrefiner_synthetic_search.py",
+      "preflight",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_search_20261104"
+    ]
+  },
+  {
+    "name": "rgb_adamw_1em05",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_search_20261104/code/scripts/run_segrefiner_synthetic_search.py",
+      "trial",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_search_20261104",
+      "--candidate",
+      "rgb_adamw_1em05"
+    ]
+  },
+  {
+    "name": "ten_bands_adamw_1em05",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_search_20261104/code/scripts/run_segrefiner_synthetic_search.py",
+      "trial",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_search_20261104",
+      "--candidate",
+      "ten_bands_adamw_1em05"
+    ]
+  },
+  {
+    "name": "rgb_adamw_3em06",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_search_20261104/code/scripts/run_segrefiner_synthetic_search.py",
+      "trial",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_search_20261104",
+      "--candidate",
+      "rgb_adamw_3em06"
+    ]
+  },
+  {
+    "name": "ten_bands_adamw_3em06",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_search_20261104/code/scripts/run_segrefiner_synthetic_search.py",
+      "trial",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_search_20261104",
+      "--candidate",
+      "ten_bands_adamw_3em06"
+    ]
+  },
+  {
+    "name": "rgb_adamw_3em05",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_search_20261104/code/scripts/run_segrefiner_synthetic_search.py",
+      "trial",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_search_20261104",
+      "--candidate",
+      "rgb_adamw_3em05"
+    ]
+  },
+  {
+    "name": "ten_bands_adamw_3em05",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_search_20261104/code/scripts/run_segrefiner_synthetic_search.py",
+      "trial",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_search_20261104",
+      "--candidate",
+      "ten_bands_adamw_3em05"
+    ]
+  },
+  {
+    "name": "rgb_sgd_0p001",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_search_20261104/code/scripts/run_segrefiner_synthetic_search.py",
+      "trial",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_search_20261104",
+      "--candidate",
+      "rgb_sgd_0p001"
+    ]
+  },
+  {
+    "name": "ten_bands_sgd_0p001",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_search_20261104/code/scripts/run_segrefiner_synthetic_search.py",
+      "trial",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_search_20261104",
+      "--candidate",
+      "ten_bands_sgd_0p001"
+    ]
+  },
+  {
+    "name": "rgb_sgd_0p003",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_search_20261104/code/scripts/run_segrefiner_synthetic_search.py",
+      "trial",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_search_20261104",
+      "--candidate",
+      "rgb_sgd_0p003"
+    ]
+  },
+  {
+    "name": "ten_bands_sgd_0p003",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_search_20261104/code/scripts/run_segrefiner_synthetic_search.py",
+      "trial",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_search_20261104",
+      "--candidate",
+      "ten_bands_sgd_0p003"
+    ]
+  },
+  {
+    "name": "rgb_sgd_0p01",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_search_20261104/code/scripts/run_segrefiner_synthetic_search.py",
+      "trial",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_search_20261104",
+      "--candidate",
+      "rgb_sgd_0p01"
+    ]
+  },
+  {
+    "name": "ten_bands_sgd_0p01",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_search_20261104/code/scripts/run_segrefiner_synthetic_search.py",
+      "trial",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_search_20261104",
+      "--candidate",
+      "ten_bands_sgd_0p01"
+    ]
+  }
+]

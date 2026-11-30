@@ -1,0 +1,162 @@
+{
+  "status": "passed",
+  "tested_config": {
+    "base_config": {
+      "coarse_run": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/hrnet_median_oof_20261031",
+      "initial_checkpoint": "/workspace/pastis-parcel-refinement/checkpoints/refiners/segrefiner_lr_initial.pth",
+      "splits": {
+        "train": [
+          1,
+          2,
+          3
+        ],
+        "val": [
+          4
+        ],
+        "test": [
+          5
+        ]
+      },
+      "timestamp_index": null,
+      "positive_class": 1,
+      "margin_to_background": true,
+      "ignore_void": true,
+      "area_thr": 0,
+      "empty_coarse": "keep_empty_and_evaluate",
+      "model_size": 256,
+      "pad_width": 20,
+      "epochs": 30,
+      "batch_size": 3,
+      "accumulation_steps": 1,
+      "learning_rate": 1e-05,
+      "encoder_learning_rate": 1e-06,
+      "weight_decay": 0.0,
+      "texture_weight": 5.0,
+      "grad_clip": 1.0,
+      "initial_stage": "decoder",
+      "unfreeze_on_plateau": true,
+      "unfreeze_patience": 5,
+      "min_stage_epochs": 5,
+      "patience": 12,
+      "min_delta": 0.0001,
+      "seed": 42,
+      "num_workers": 0,
+      "cpu_threads": 4,
+      "amp": true,
+      "device": "cuda",
+      "boundary_tolerance_pixels": 2,
+      "tensorboard_images": 4,
+      "max_samples": null,
+      "temporal_mode": "median"
+    },
+    "loss_candidates": [
+      {
+        "name": "rgb",
+        "image_channels": 3,
+        "texture_weight": 0.0,
+        "tanimoto_weight": 0.0
+      },
+      {
+        "name": "ten_bands",
+        "image_channels": 10,
+        "texture_weight": 0.0,
+        "tanimoto_weight": 0.0
+      }
+    ],
+    "epochs_per_candidate": 3,
+    "validation_subset_size": 64
+  },
+  "source_files": {
+    "parcel_segrefiner/__init__.py": "627b07ec3e21c31cb4471475ae3c3290a6c0c444dfe1acb2c76b1b4017edabf8",
+    "parcel_segrefiner/channel_preflight.py": "4aeb6cb1fe0cdef36b364141a337dbff28423ac07c115867c4389a60bca44c96",
+    "parcel_segrefiner/data.py": "b36c65074fa0bf87626e7e72143f2cbc13d89c7fd6fa7fc1b1cce7b65672c731",
+    "parcel_segrefiner/delineation_losses.py": "a8ada6603cc581b1659b890aa957483cc1af1a656ccfa1128e3a98c2df566d46",
+    "parcel_segrefiner/legacy_optimization.py": "9df526656f6f2ca9807b2ddb553fd28c18aee2c8ac904129b8b9984d8ea3d00f",
+    "parcel_segrefiner/legacy_state.py": "7778b33f3638bc195316815332d9a4b43d14094e87f38fd7c33b3dd95e9a57e3",
+    "parcel_segrefiner/losses.py": "4079600d5bfaa78007ee9fa4cc202263e54642b0de345d6c4978a7c65d3e286e",
+    "parcel_segrefiner/metrics.py": "ea22fffcebefb8e2f0196901613712e6cf77b9428d66882e0b26b7acb17fdf9c",
+    "parcel_segrefiner/model.py": "a5e51d9531ff58dbd5806bce9d433048ad2dfee8294ecb904b20c815f04c13b5",
+    "parcel_segrefiner/pilot.py": "7d947a2aa78f72b03784633a808a992a0d0e545b6a8260fdcbd096a155509cd7",
+    "parcel_segrefiner/spectral.py": "760fe7c2a8f5dbe31dc4bcf6bd6f47a246420c33bbc3e471699a2cd383c25a88",
+    "parcel_segrefiner/training.py": "a23849c974499ad32ea7afed6e0c4ae5a37341d5d4e880e0a9cadd6318c6fb73",
+    "parcel_segrefiner/vendor/__init__.py": "ac22739586a8e195b71af15d005bac81e23211024eb3cefb3105b9a1360edf05",
+    "parcel_segrefiner/vendor/inference.py": "f433ad0d554b892e2066b50658251e60a3b585430a904b2e987c23e6f0045f53",
+    "parcel_segrefiner/vendor/unet.py": "bbf308213d2f91b0f584bdfc6232a6a37ea304933f202ccba6a9b69bab8c9d2a",
+    "parcel_hrnet/__init__.py": "8ea7727dc4f14fb5d785b55946b50a6b9d2d41042eefc0e942488373cb74ca24",
+    "parcel_hrnet/data.py": "372152b9d542b40bb1c87cd645c9e9b6ee065873320b8471dbe0c3ee674ef01f",
+    "parcel_hrnet/engine.py": "78ae70525694596e339d20b0a35c29cf3a010e846d2437ed20a11b3937691097",
+    "parcel_hrnet/metrics.py": "77643a86ef16359cd8dd56658c9f7f24f56cd00aa034b46fe5e5d21395af0957",
+    "parcel_hrnet/size_metrics.py": "28c6840dcc3ea888ddc8029ee16b15efaac0a545554f80a17a12d68f0dda6536",
+    "parcel_hrnet/targets.py": "1b13d3bee6764d3a72d2b70d252d263322ba818f4f226ce30a656949db596d64",
+    "scripts/checkpoint_staging.py": "89e3d360e7d553be6f719974457193141c4034ff75369e81ea5d7ec0d84b3812",
+    "scripts/evaluate_ap_ar_sizes.py": "5b3d100b8cad712f6ccccb1e95eb3f8c88ce90cca06052e3e6c9b865b90d36d0",
+    "scripts/pilot_dependencies.py": "1d75591543185dc5d11d2fd890676c9586cb9e6e6d0a40d1b8d4c6e420635ace",
+    "scripts/preflight_segrefiner_spectral.py": "7d7ad45cc4beb1a8185f2ca49f10a1512f7b658603007734617bc6ded458618c",
+    "scripts/run_cascadepsp_loss_experiment.py": "a19b8d514e0e88bddc5ffce04f730867add52b60471af74c7f69f5539c4587a0",
+    "scripts/run_hrnet.py": "94719c3631853c32aebc6eec5a309261b597952c07a0c215d959ea9d396e9cb9",
+    "scripts/run_segrefiner_hrnet.py": "406bb6fee87825029c38b401ea046432b34f375a10cb2e4de3d3f39e7db3cf7c",
+    "scripts/run_segrefiner_texture_pilot.py": "e93b95dbbb0c72b1d161e4bc908ae759c0924234e60e0cd523cb6ec3e592f699",
+    "scripts/run_temporal_median_experiment.py": "78e038779b3cb8a4d3fe69c0c548e4090dbf4a21e7d6bf13a5e9e4e55c849254",
+    "tests/test_cascade_execution.py": "34b313a62f1a13fe78ff88dbf2c3d7d86b245b52b969ab3989f30971b7b749e3",
+    "tests/test_cascade_parcel.py": "d37b2543b941d2c4d28af0041a1b64ad18440def4c98eacf3430073dfd4c9901",
+    "tests/test_checkpoint_staging.py": "90ce1cd3638d03e06641fb1e88c29329d4a0ff08c125d193d054e94af98bfeb6",
+    "tests/test_delineation_losses.py": "1e1230cf53425415d99e9d0d541cf5711d7bd25ad2265dc692f82283da4bcf0b",
+    "tests/test_median_pipeline.py": "edcb9340befc80df60f958b15e78f850d090f4b6e32be86c76d920947214d5be",
+    "tests/test_pilot_dependencies.py": "e1e96ada328f19a66f96f57f89dd83b40869b950dc7761c897158bf5e15f60ea",
+    "tests/test_protocol.py": "8ff9732b8497c56d81550082a67a6d62ae09936487091dedf3cbd480ef821a41",
+    "tests/test_segrefiner.py": "1c254b448c7b562a8b079f2ef7498e9994100363d1fc947746d84d74884fc914",
+    "tests/test_segrefiner_spectral.py": "0f5aced81f7382b650050cc96f6ba8199d88d0ea1184ff917b77550c68a2e78a",
+    "tests/test_size_metrics.py": "09c30c0dba7f140a78e08712c2b7f0f7882ce321ef92f5751558cbeeb74f4bb0",
+    "tests/test_tanimoto.py": "a3448df498114359a7e9f7c42c7b320ffdc9926870b94d0e8b7227431a76ebee",
+    "tests/test_temporal_median.py": "096d8394bc70dfe424ccfbf2f97d7d7ef528dd111b2b3cff14858ea7b7cb003f",
+    "tests/test_texture_pilot.py": "687e756ecaaeca4f468b3f6d594d5cdbd2a9d6429762f48f1718e589ccbd3500"
+  },
+  "initial_checkpoint_sha256": "d5806a41a4bff6f1e313d1a9dcf18d11dab28e3a8e1497871a156214cd8fe07a",
+  "variants": {
+    "rgb": {
+      "finite": true,
+      "loss": 0.44974180062611896,
+      "batches": 3,
+      "train_seconds": 1.6793068679980934,
+      "seconds_per_native_patch": 1.037104211980477,
+      "peak_allocated_gib": 5.626223564147949,
+      "peak_reserved_gib": 6.02734375
+    },
+    "ten_bands": {
+      "finite": true,
+      "loss": 0.4497303267319997,
+      "batches": 3,
+      "train_seconds": 0.9285120370332152,
+      "seconds_per_native_patch": 0.6975164730101824,
+      "peak_allocated_gib": 5.824569225311279,
+      "peak_reserved_gib": 6.271484375,
+      "updates_by_band": [
+        0.022003863006830215,
+        0.021120574325323105,
+        0.02164791151881218,
+        0.02097487449645996,
+        0.021508654579520226,
+        0.024708455428481102,
+        0.024388795718550682
+      ],
+      "original_buffers_unchanged": true,
+      "max_initial_logit_difference": 3.147125244140625e-05
+    }
+  },
+  "test_evaluated": false,
+  "train_patch_ids": [
+    10000,
+    10001,
+    10005,
+    10006,
+    10007,
+    10009,
+    10013,
+    10015,
+    10016
+  ],
+  "validation_patch_id": 10002,
+  "full_network_equivalent": true,
+  "native_predictions_equivalent": true,
+  "optimizer_resume_verified": true
+}

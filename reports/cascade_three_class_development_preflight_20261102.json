@@ -1,0 +1,74 @@
+{
+  "valid": true,
+  "three_classes": true,
+  "rgb_ten_band_initial_equivalence": true,
+  "results": [
+    {
+      "input": "rgb",
+      "loss": {
+        "loss": 0.572539746761322,
+        "gdl": 0.572539746761322,
+        "valid_pixels": 60799
+      },
+      "gradient_norm": 1.124804139137268,
+      "margin_gradient_by_output": {
+        "out_224": 1.30078125,
+        "out_28": 1.2237861156463623,
+        "out_56": 1.2615797519683838,
+        "out_28_2": 1.2535455226898193,
+        "out_28_3": 1.2294756174087524,
+        "out_56_2": 1.2537431716918945
+      },
+      "margin_classifier_updates": [
+        0.005623888224363327,
+        0.00631824042648077,
+        0.0071838898584246635
+      ],
+      "extra_band_gradient": null,
+      "crop_logit_max_difference": {
+        "out_224": 0.0,
+        "out_28": 0.0,
+        "out_56": 0.0,
+        "out_28_2": 0.0,
+        "out_28_3": 0.0,
+        "out_56_2": 0.0
+      },
+      "peak_memory_gib": 1.4568657875061035,
+      "batch_size": 4
+    },
+    {
+      "input": "10bands",
+      "loss": {
+        "loss": 0.5861603021621704,
+        "gdl": 0.5861603021621704,
+        "valid_pixels": 60799
+      },
+      "gradient_norm": 1.4786473512649536,
+      "margin_gradient_by_output": {
+        "out_224": 1.318359375,
+        "out_28": 1.2395961284637451,
+        "out_56": 1.2903287410736084,
+        "out_28_2": 1.2711899280548096,
+        "out_28_3": 1.2581572532653809,
+        "out_56_2": 1.279934048652649
+      },
+      "margin_classifier_updates": [
+        0.0056234560906887054,
+        0.006312043406069279,
+        0.007178014609962702
+      ],
+      "extra_band_gradient": 15.620729446411133,
+      "crop_logit_max_difference": {
+        "out_224": 0.0,
+        "out_28": 0.0,
+        "out_56": 0.0,
+        "out_28_2": 0.0,
+        "out_28_3": 0.0,
+        "out_56_2": 0.0
+      },
+      "peak_memory_gib": 1.4683589935302734,
+      "batch_size": 4
+    }
+  ],
+  "test_evaluated": false
+}

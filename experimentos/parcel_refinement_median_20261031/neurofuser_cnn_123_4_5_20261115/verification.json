@@ -1,0 +1,10 @@
+{
+  "tests": 288,
+  "failures": 0,
+  "errors": 0,
+  "command": "TMPDIR=/workspace/pastis-parcel-refinement/.nftmp python -m unittest discover -s tests -q",
+  "seconds": 41.04,
+  "execution_workspace": "/tmp/neurofixer-cnn-work-20261115",
+  "notes": "Old tests require >5GiB free temporary filesystem and historical panel/metrics templates; supplied from existing project, without test changes.",
+  "verified_at": "2026-11-15T18:10:18.734217+00:00"
+}

@@ -1,0 +1,22 @@
+{
+  "created_at": "2026-11-02T14:10:43.391619+00:00",
+  "candidates": [
+    {
+      "name": "rgb",
+      "image_channels": 3,
+      "texture_weight": 0.0,
+      "tanimoto_weight": 0.0
+    },
+    {
+      "name": "ten_bands",
+      "image_channels": 10,
+      "texture_weight": 0.0,
+      "tanimoto_weight": 0.0
+    }
+  ],
+  "epochs_per_candidate": 3,
+  "train_patches": 1455,
+  "subset_validation_patches": 64,
+  "full_validation_patches": 482,
+  "test_evaluated": false
+}

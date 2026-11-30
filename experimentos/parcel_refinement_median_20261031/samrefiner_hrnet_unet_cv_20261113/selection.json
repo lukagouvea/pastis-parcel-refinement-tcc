@@ -1,0 +1,91 @@
+{
+  "splits": {
+    "1": {
+      "name": "s60_g1_i1",
+      "backbone": "vit_b",
+      "strength": 60.0,
+      "gamma": 1.0,
+      "iterations": 1,
+      "metrics": {
+        "hrnet": {
+          "iou": 0.6891217644584312,
+          "boundary_iou": 0.731487301452476
+        },
+        "unet2d": {
+          "iou": 0.6673759049274761,
+          "boundary_iou": 0.7071249345929933
+        }
+      }
+    },
+    "2": {
+      "name": "s30_g1_i1",
+      "backbone": "vit_b",
+      "strength": 30.0,
+      "gamma": 1.0,
+      "iterations": 1,
+      "metrics": {
+        "hrnet": {
+          "iou": 0.688723185220222,
+          "boundary_iou": 0.7089120102285678
+        },
+        "unet2d": {
+          "iou": 0.6768077409231574,
+          "boundary_iou": 0.6909009772046301
+        }
+      }
+    },
+    "3": {
+      "name": "s60_g1_i1",
+      "backbone": "vit_b",
+      "strength": 60.0,
+      "gamma": 1.0,
+      "iterations": 1,
+      "metrics": {
+        "hrnet": {
+          "iou": 0.7071056305972249,
+          "boundary_iou": 0.7053763440860215
+        },
+        "unet2d": {
+          "iou": 0.7136407261018978,
+          "boundary_iou": 0.7144383783372905
+        }
+      }
+    },
+    "4": {
+      "name": "s60_g1_i1",
+      "backbone": "vit_b",
+      "strength": 60.0,
+      "gamma": 1.0,
+      "iterations": 1,
+      "metrics": {
+        "hrnet": {
+          "iou": 0.6724188889983562,
+          "boundary_iou": 0.7072489127480294
+        },
+        "unet2d": {
+          "iou": 0.685309663486163,
+          "boundary_iou": 0.7284745879952271
+        }
+      }
+    },
+    "5": {
+      "name": "s60_g1_i1",
+      "backbone": "vit_b",
+      "strength": 60.0,
+      "gamma": 1.0,
+      "iterations": 1,
+      "metrics": {
+        "hrnet": {
+          "iou": 0.7095534461215958,
+          "boundary_iou": 0.7160191462415257
+        },
+        "unet2d": {
+          "iou": 0.7039172235495077,
+          "boundary_iou": 0.7159714979278772
+        }
+      }
+    }
+  },
+  "selection_source": "validation subset only; common across both producers",
+  "source_sha256": "95c1926c5c841e220e9a898b3d8ba5c8f8b1114fcfc6e9ba761e041d1cc10550"
+}

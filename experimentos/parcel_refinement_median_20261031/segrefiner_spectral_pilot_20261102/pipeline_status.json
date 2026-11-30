@@ -1,0 +1,25 @@
+{
+  "started_at": "2026-11-02T14:11:59.366501+00:00",
+  "stages_sha256": "9fb0b3f32d703e49197ae3ba8a5d536eabfe358216bb63405b990fa6f69bc39d",
+  "jobs": [
+    {
+      "name": "rgb",
+      "status": "completed",
+      "started_at": "2026-11-02T14:11:59.366560+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_spectral_pilot_20261102/logs/01_rgb.log",
+      "completed_at": "2026-11-02T14:31:59.904030+00:00"
+    },
+    {
+      "name": "ten_bands",
+      "status": "completed",
+      "started_at": "2026-11-02T14:31:59.921986+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_spectral_pilot_20261102/logs/02_ten_bands.log",
+      "completed_at": "2026-11-02T14:51:10.945862+00:00"
+    }
+  ],
+  "status": "completed",
+  "pid": 3831,
+  "updated_at": "2026-11-02T14:31:59.922012+00:00",
+  "current_stage": "ten_bands",
+  "completed_at": "2026-11-02T14:51:10.948494+00:00"
+}

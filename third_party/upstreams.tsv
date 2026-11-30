@@ -1,0 +1,3 @@
+# nome	url	commit	destino (relativo a WORKSPACE)	patch
+CascadePSP	https://github.com/hkchengrex/CascadePSP.git	481847c8f20d11e036c2b29d0be290aa8fa26071	CascadePSP	patches/CascadePSP.patch
+SAMRefiner	https://github.com/linyq2117/SAMRefiner.git	4bb7f95738c7a2e805f189210fb09e02a2197557	SAMRefiner	patches/SAMRefiner.patch

@@ -1,0 +1,39 @@
+{
+  "status": "completed",
+  "started_at": "2026-10-31T13:15:35.502881+00:00",
+  "pid": 720,
+  "jobs": [
+    {
+      "fold": 1,
+      "status": "completed",
+      "started_at": "2026-10-31T13:15:35.502921+00:00",
+      "completed_at": "2026-10-31T16:57:14.264026+00:00"
+    },
+    {
+      "fold": 2,
+      "status": "completed",
+      "started_at": "2026-10-31T16:57:14.349178+00:00",
+      "completed_at": "2026-10-31T20:37:00.004815+00:00"
+    },
+    {
+      "fold": 3,
+      "status": "completed",
+      "started_at": "2026-10-31T20:37:00.087268+00:00",
+      "completed_at": "2026-11-01T00:14:51.851005+00:00"
+    },
+    {
+      "fold": 4,
+      "status": "completed",
+      "started_at": "2026-11-01T00:14:51.909579+00:00",
+      "completed_at": "2026-11-01T03:56:41.069055+00:00"
+    },
+    {
+      "fold": 5,
+      "status": "completed",
+      "started_at": "2026-11-01T03:56:41.124943+00:00",
+      "completed_at": "2026-11-01T07:36:22.105140+00:00"
+    }
+  ],
+  "current_fold": 5,
+  "completed_at": "2026-11-01T07:36:36.775437+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "mean_patch_iou_current": 0.6315275441782706,
+  "mean_patch_iou_best_of_three": 0.6517210266299859,
+  "current_geometry": 0.6920318520230218,
+  "oracle_local_iou_geometry": 0.7149357757580089,
+  "oracle_used_for_selection": false,
+  "fold": 4,
+  "patches": 482
+}

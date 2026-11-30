@@ -1,0 +1,86 @@
+{
+  "source_training_run": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/preflight/segrefiner_median_split123_4_5_20261031",
+  "loss_candidates": [
+    {
+      "name": "dice",
+      "texture_weight": 0.0,
+      "tanimoto_weight": 0.0,
+      "bce_weight": 0.0,
+      "dice_weight": 1.0
+    },
+    {
+      "name": "bce_dice",
+      "texture_weight": 0.0,
+      "tanimoto_weight": 0.0,
+      "dice_weight": 1.0
+    },
+    {
+      "name": "bce_boundary",
+      "texture_weight": 0.0,
+      "tanimoto_weight": 0.0,
+      "boundary_weight": 1.0
+    },
+    {
+      "name": "bce_boundary_dice",
+      "texture_weight": 0.0,
+      "tanimoto_weight": 0.0,
+      "boundary_dice_weight": 1.0
+    },
+    {
+      "name": "bce_edge",
+      "texture_weight": 0.0,
+      "tanimoto_weight": 0.0,
+      "edge_weight": 1.0
+    }
+  ],
+  "epochs_per_candidate": 1,
+  "validation_subset_size": 1,
+  "base_config": {
+    "coarse_run": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/preflight/hrnet_median_oof_20261031",
+    "initial_checkpoint": "/workspace/pastis-parcel-refinement/checkpoints/refiners/segrefiner_lr_initial.pth",
+    "splits": {
+      "train": [
+        1,
+        2,
+        3
+      ],
+      "val": [
+        4
+      ],
+      "test": [
+        5
+      ]
+    },
+    "timestamp_index": null,
+    "positive_class": 1,
+    "margin_to_background": true,
+    "ignore_void": true,
+    "area_thr": 0,
+    "empty_coarse": "keep_empty_and_evaluate",
+    "model_size": 256,
+    "pad_width": 20,
+    "epochs": 1,
+    "batch_size": 1,
+    "accumulation_steps": 1,
+    "learning_rate": 1e-05,
+    "encoder_learning_rate": 1e-06,
+    "weight_decay": 0.0,
+    "texture_weight": 5.0,
+    "grad_clip": 1.0,
+    "initial_stage": "decoder",
+    "unfreeze_on_plateau": true,
+    "unfreeze_patience": 5,
+    "min_stage_epochs": 5,
+    "patience": 12,
+    "min_delta": 0.0001,
+    "seed": 42,
+    "num_workers": 0,
+    "cpu_threads": 4,
+    "amp": true,
+    "device": "cuda",
+    "boundary_tolerance_pixels": 2,
+    "tensorboard_images": 1,
+    "max_samples": null,
+    "temporal_mode": "median"
+  }
+}

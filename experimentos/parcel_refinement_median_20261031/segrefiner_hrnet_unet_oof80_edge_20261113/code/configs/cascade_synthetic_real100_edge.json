@@ -1,0 +1,15 @@
+{
+  "initialization": "synthetic",
+  "cascade_source": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_agnostic_v2_60_20261109",
+  "baseline_reference": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_mixed_losses_20261111/cases/bce_edge",
+  "real_only": true,
+  "producers": {
+    "hrnet": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/hrnet_median_oof_20261031",
+    "unet2d": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/unet2d_median_oof_20261108"
+  },
+  "existing_oof_authorized": true,
+  "loss": "bce_edge",
+  "epochs": 30,
+  "patience": 6,
+  "learning_rate": 0.0000225
+}

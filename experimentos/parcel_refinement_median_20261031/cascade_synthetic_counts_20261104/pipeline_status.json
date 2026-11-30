@@ -1,0 +1,88 @@
+{
+  "started_at": "2026-11-05T04:12:02.750985+00:00",
+  "stages_sha256": "4cd7f2cfb00902c6fea31496c10fa1bf77c920d3cc1675f8cae736e7c0ff12ad",
+  "jobs": [
+    {
+      "name": "gpu_preflight",
+      "status": "completed",
+      "started_at": "2026-11-05T04:12:02.751027+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_counts_20261104/logs/01_gpu_preflight.log",
+      "completed_at": "2026-11-05T04:12:21.283119+00:00"
+    },
+    {
+      "name": "rgb_synthetic_1",
+      "status": "completed",
+      "started_at": "2026-11-05T04:12:21.284164+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_counts_20261104/logs/02_rgb_synthetic_1.log",
+      "completed_at": "2026-11-05T04:55:34.191251+00:00"
+    },
+    {
+      "name": "10bands_synthetic_1",
+      "status": "completed",
+      "started_at": "2026-11-05T04:55:34.192174+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_counts_20261104/logs/03_10bands_synthetic_1.log",
+      "completed_at": "2026-11-05T05:39:16.693689+00:00"
+    },
+    {
+      "name": "rgb_synthetic_4",
+      "status": "completed",
+      "started_at": "2026-11-05T05:39:16.722813+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_counts_20261104/logs/04_rgb_synthetic_4.log",
+      "completed_at": "2026-11-05T06:22:39.187090+00:00"
+    },
+    {
+      "name": "10bands_synthetic_4",
+      "status": "completed",
+      "started_at": "2026-11-05T06:22:39.189918+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_counts_20261104/logs/05_10bands_synthetic_4.log",
+      "completed_at": "2026-11-05T07:06:46.869169+00:00"
+    },
+    {
+      "name": "rgb_synthetic_8",
+      "status": "completed",
+      "started_at": "2026-11-05T07:06:47.007946+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_counts_20261104/logs/06_rgb_synthetic_8.log",
+      "completed_at": "2026-11-05T07:50:15.219507+00:00"
+    },
+    {
+      "name": "10bands_synthetic_8",
+      "status": "completed",
+      "started_at": "2026-11-05T07:50:15.222107+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_counts_20261104/logs/07_10bands_synthetic_8.log",
+      "completed_at": "2026-11-05T08:34:13.507030+00:00"
+    },
+    {
+      "name": "rgb_synthetic_16",
+      "status": "completed",
+      "started_at": "2026-11-05T08:34:13.509538+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_counts_20261104/logs/08_rgb_synthetic_16.log",
+      "completed_at": "2026-11-05T09:17:32.816207+00:00"
+    },
+    {
+      "name": "10bands_synthetic_16",
+      "status": "completed",
+      "started_at": "2026-11-05T09:17:32.819007+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_counts_20261104/logs/09_10bands_synthetic_16.log",
+      "completed_at": "2026-11-05T10:01:37.918096+00:00"
+    },
+    {
+      "name": "rgb_oof_control",
+      "status": "completed",
+      "started_at": "2026-11-05T10:01:37.940339+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_counts_20261104/logs/10_rgb_oof_control.log",
+      "completed_at": "2026-11-05T10:44:42.905289+00:00"
+    },
+    {
+      "name": "10bands_oof_control",
+      "status": "completed",
+      "started_at": "2026-11-05T10:44:42.908522+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_counts_20261104/logs/11_10bands_oof_control.log",
+      "completed_at": "2026-11-05T11:28:19.292694+00:00"
+    }
+  ],
+  "status": "completed",
+  "pid": 10098,
+  "updated_at": "2026-11-05T10:44:42.908695+00:00",
+  "current_stage": "10bands_oof_control",
+  "completed_at": "2026-11-05T11:28:19.307565+00:00"
+}

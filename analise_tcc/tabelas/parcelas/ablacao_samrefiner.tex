@@ -1,0 +1,40 @@
+% Gerado por scripts/parcelas/resultados_principais.py; não editar à mão.
+\begin{table}[htbp]
+\centering
+\scriptsize
+\caption{Contrastes da adaptação por LoRA no HyperFree Base e Huge.}
+\label{tab:ablacao_samrefiner}
+\setlength{\tabcolsep}{1.7pt}
+\begin{tabular}{@{}lrrrrr@{\hspace{7pt}}rr@{}}
+\toprule
+ & \multicolumn{5}{c}{Principais} & \multicolumn{2}{c}{Auxiliares} \\
+\cmidrule(lr){2-6}\cmidrule(l){7-8}
+Contraste & IoU & BIoU & GTC & AP$_{50}$ & AR$_{50}$ & Prec. & Rec. \\
+\midrule
+\multicolumn{8}{@{}l}{\textit{HRNet}} \\
+Base LoRA $-$ Base congelado & +1{,}13\,(5) & +1{,}24\,(5) & +6{,}58\,(5) & +9{,}00\,(5) & +12{,}33\,(5) & +3{,}33\,(5) & $-$2{,}65\,(0) \\
+ & {\fontsize{6}{7}\selectfont[0{,}93; 1{,}33]} & {\fontsize{6}{7}\selectfont[1{,}11; 1{,}40]} & {\fontsize{6}{7}\selectfont[6{,}03; 7{,}11]} & {\fontsize{6}{7}\selectfont[8{,}15; 9{,}90]} & {\fontsize{6}{7}\selectfont[11{,}39; 13{,}33]} &  &  \\[1pt]
+Huge LoRA $-$ Huge congelado & +5{,}08\,(5) & +1{,}91\,(5) & $-$6{,}20\,(0) & $-$3{,}02\,(0) & $-$4{,}58\,(0) & $-$2{,}91\,(0) & +11{,}14\,(5) \\
+ & {\fontsize{6}{7}\selectfont[4{,}43; 5{,}77]} & {\fontsize{6}{7}\selectfont[1{,}41; 2{,}40]} & {\fontsize{6}{7}\selectfont[$-$6{,}75; $-$5{,}63]} & {\fontsize{6}{7}\selectfont[$-$3{,}50; $-$2{,}56]} & {\fontsize{6}{7}\selectfont[$-$5{,}30; $-$3{,}87]} &  &  \\[1pt]
+Base LoRA $-$ Huge LoRA & +6{,}57\,(5) & +4{,}82\,(5) & +8{,}11\,(4) & +7{,}96\,(4) & +9{,}72\,(4) & +2{,}92\,(3) & +6{,}79\,(3) \\
+ & {\fontsize{6}{7}\selectfont[5{,}92; 7{,}24]} & {\fontsize{6}{7}\selectfont[4{,}35; 5{,}31]} & {\fontsize{6}{7}\selectfont[7{,}34; 8{,}86]} & {\fontsize{6}{7}\selectfont[7{,}00; 8{,}94]} & {\fontsize{6}{7}\selectfont[8{,}58; 10{,}90]} &  &  \\[1pt]
+\midrule
+\multicolumn{8}{@{}l}{\textit{U-Net 2D}} \\
+Base LoRA $-$ Base congelado & +0{,}98\,(4) & +1{,}18\,(5) & +6{,}16\,(5) & +7{,}17\,(5) & +10{,}33\,(5) & +3{,}32\,(5) & $-$2{,}79\,(0) \\
+ & {\fontsize{6}{7}\selectfont[0{,}78; 1{,}17]} & {\fontsize{6}{7}\selectfont[1{,}04; 1{,}32]} & {\fontsize{6}{7}\selectfont[5{,}66; 6{,}61]} & {\fontsize{6}{7}\selectfont[6{,}42; 7{,}96]} & {\fontsize{6}{7}\selectfont[9{,}49; 11{,}19]} &  &  \\[1pt]
+Huge LoRA $-$ Huge congelado & +5{,}06\,(5) & +1{,}88\,(5) & $-$5{,}80\,(0) & $-$2{,}27\,(0) & $-$3{,}68\,(0) & $-$2{,}77\,(0) & +11{,}04\,(5) \\
+ & {\fontsize{6}{7}\selectfont[4{,}38; 5{,}77]} & {\fontsize{6}{7}\selectfont[1{,}34; 2{,}39]} & {\fontsize{6}{7}\selectfont[$-$6{,}37; $-$5{,}22]} & {\fontsize{6}{7}\selectfont[$-$2{,}77; $-$1{,}76]} & {\fontsize{6}{7}\selectfont[$-$4{,}42; $-$2{,}95]} &  &  \\[1pt]
+Base LoRA $-$ Huge LoRA & +6{,}37\,(5) & +4{,}66\,(5) & +7{,}59\,(5) & +6{,}70\,(5) & +8{,}36\,(4) & +2{,}78\,(3) & +6{,}79\,(3) \\
+ & {\fontsize{6}{7}\selectfont[5{,}80; 6{,}94]} & {\fontsize{6}{7}\selectfont[4{,}20; 5{,}15]} & {\fontsize{6}{7}\selectfont[6{,}83; 8{,}32]} & {\fontsize{6}{7}\selectfont[5{,}84; 7{,}59]} & {\fontsize{6}{7}\selectfont[7{,}36; 9{,}41]} &  &  \\[1pt]
+\midrule
+\multicolumn{8}{@{}l}{\textit{NeuroFuser CNN}} \\
+Base LoRA $-$ Base congelado & +1{,}18\,(5) & +1{,}38\,(5) & +6{,}91\,(5) & +7{,}51\,(5) & +10{,}80\,(5) & +3{,}48\,(5) & $-$2{,}73\,(0) \\
+ & {\fontsize{6}{7}\selectfont[0{,}93; 1{,}44]} & {\fontsize{6}{7}\selectfont[1{,}22; 1{,}56]} & {\fontsize{6}{7}\selectfont[6{,}41; 7{,}38]} & {\fontsize{6}{7}\selectfont[6{,}75; 8{,}31]} & {\fontsize{6}{7}\selectfont[9{,}95; 11{,}68]} &  &  \\[1pt]
+Huge LoRA $-$ Huge congelado & +4{,}91\,(5) & +1{,}48\,(5) & $-$6{,}50\,(0) & $-$2{,}28\,(0) & $-$3{,}78\,(0) & $-$2{,}99\,(0) & +10{,}85\,(5) \\
+ & {\fontsize{6}{7}\selectfont[4{,}28; 5{,}58]} & {\fontsize{6}{7}\selectfont[0{,}99; 1{,}97]} & {\fontsize{6}{7}\selectfont[$-$7{,}06; $-$5{,}91]} & {\fontsize{6}{7}\selectfont[$-$2{,}72; $-$1{,}83]} & {\fontsize{6}{7}\selectfont[$-$4{,}45; $-$3{,}09]} &  &  \\[1pt]
+Base LoRA $-$ Huge LoRA & +6{,}92\,(5) & +5{,}27\,(5) & +8{,}13\,(4) & +6{,}57\,(5) & +8{,}39\,(4) & +3{,}05\,(4) & +7{,}25\,(3) \\
+ & {\fontsize{6}{7}\selectfont[6{,}28; 7{,}57]} & {\fontsize{6}{7}\selectfont[4{,}79; 5{,}75]} & {\fontsize{6}{7}\selectfont[7{,}40; 8{,}83]} & {\fontsize{6}{7}\selectfont[5{,}74; 7{,}45]} & {\fontsize{6}{7}\selectfont[7{,}41; 9{,}40]} &  &  \\[1pt]
+\bottomrule
+\end{tabular}
+\legend{Fonte: elaborado pelo autor. Base e Huge com LoRA usam a IoU com a referência para ordenar os candidatos no treino. Diferenças médias em p.p. nos cinco folds. Valores positivos favorecem a primeira variante do contraste, considerando a redução do erro na GTC. Entre parênteses, número de folds com diferença positiva. A linha inferior apresenta o IC95\% do bootstrap pareado por células de 25 km para as métricas principais.}
+\end{table}

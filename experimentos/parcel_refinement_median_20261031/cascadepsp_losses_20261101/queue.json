@@ -1,0 +1,284 @@
+[
+  {
+    "name": "gpu_preflight",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/code/scripts/run_cascadepsp_loss_experiment.py",
+      "preflight",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101"
+    ]
+  },
+  {
+    "name": "trial_rgb_native",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/code/scripts/run_cascadepsp_loss_experiment.py",
+      "trial",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101",
+      "--candidate",
+      "rgb_native"
+    ]
+  },
+  {
+    "name": "trial_rgb_bce",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/code/scripts/run_cascadepsp_loss_experiment.py",
+      "trial",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101",
+      "--candidate",
+      "rgb_bce"
+    ]
+  },
+  {
+    "name": "trial_rgb_bce_tanimoto",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/code/scripts/run_cascadepsp_loss_experiment.py",
+      "trial",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101",
+      "--candidate",
+      "rgb_bce_tanimoto"
+    ]
+  },
+  {
+    "name": "trial_rgb_dice",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/code/scripts/run_cascadepsp_loss_experiment.py",
+      "trial",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101",
+      "--candidate",
+      "rgb_dice"
+    ]
+  },
+  {
+    "name": "trial_rgb_bce_dice",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/code/scripts/run_cascadepsp_loss_experiment.py",
+      "trial",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101",
+      "--candidate",
+      "rgb_bce_dice"
+    ]
+  },
+  {
+    "name": "trial_rgb_bce_boundary",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/code/scripts/run_cascadepsp_loss_experiment.py",
+      "trial",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101",
+      "--candidate",
+      "rgb_bce_boundary"
+    ]
+  },
+  {
+    "name": "trial_rgb_bce_boundary_dice",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/code/scripts/run_cascadepsp_loss_experiment.py",
+      "trial",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101",
+      "--candidate",
+      "rgb_bce_boundary_dice"
+    ]
+  },
+  {
+    "name": "trial_rgb_bce_edge",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/code/scripts/run_cascadepsp_loss_experiment.py",
+      "trial",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101",
+      "--candidate",
+      "rgb_bce_edge"
+    ]
+  },
+  {
+    "name": "trial_10bands_native",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/code/scripts/run_cascadepsp_loss_experiment.py",
+      "trial",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101",
+      "--candidate",
+      "10bands_native"
+    ]
+  },
+  {
+    "name": "trial_10bands_bce",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/code/scripts/run_cascadepsp_loss_experiment.py",
+      "trial",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101",
+      "--candidate",
+      "10bands_bce"
+    ]
+  },
+  {
+    "name": "trial_10bands_bce_tanimoto",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/code/scripts/run_cascadepsp_loss_experiment.py",
+      "trial",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101",
+      "--candidate",
+      "10bands_bce_tanimoto"
+    ]
+  },
+  {
+    "name": "trial_10bands_dice",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/code/scripts/run_cascadepsp_loss_experiment.py",
+      "trial",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101",
+      "--candidate",
+      "10bands_dice"
+    ]
+  },
+  {
+    "name": "trial_10bands_bce_dice",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/code/scripts/run_cascadepsp_loss_experiment.py",
+      "trial",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101",
+      "--candidate",
+      "10bands_bce_dice"
+    ]
+  },
+  {
+    "name": "trial_10bands_bce_boundary",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/code/scripts/run_cascadepsp_loss_experiment.py",
+      "trial",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101",
+      "--candidate",
+      "10bands_bce_boundary"
+    ]
+  },
+  {
+    "name": "trial_10bands_bce_boundary_dice",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/code/scripts/run_cascadepsp_loss_experiment.py",
+      "trial",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101",
+      "--candidate",
+      "10bands_bce_boundary_dice"
+    ]
+  },
+  {
+    "name": "trial_10bands_bce_edge",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/code/scripts/run_cascadepsp_loss_experiment.py",
+      "trial",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101",
+      "--candidate",
+      "10bands_bce_edge"
+    ]
+  },
+  {
+    "name": "select_by_validation",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/code/scripts/run_cascadepsp_loss_experiment.py",
+      "select",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101"
+    ]
+  },
+  {
+    "name": "full_rgb",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/code/scripts/run_cascadepsp_loss_experiment.py",
+      "full",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101",
+      "--input",
+      "rgb"
+    ]
+  },
+  {
+    "name": "test_rgb",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/code/scripts/run_cascadepsp_loss_experiment.py",
+      "test",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101",
+      "--input",
+      "rgb"
+    ]
+  },
+  {
+    "name": "full_10bands",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/code/scripts/run_cascadepsp_loss_experiment.py",
+      "full",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101",
+      "--input",
+      "10bands"
+    ]
+  },
+  {
+    "name": "test_10bands",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101/code/scripts/run_cascadepsp_loss_experiment.py",
+      "test",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101",
+      "--input",
+      "10bands"
+    ]
+  }
+]

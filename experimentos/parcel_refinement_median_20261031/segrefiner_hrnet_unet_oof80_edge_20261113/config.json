@@ -1,0 +1,112 @@
+{
+  "request": {
+    "synthetic_source": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_agnostic_v2_60_20261107",
+    "cascade_reference": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_mixed_losses_20261111/cases/bce_edge",
+    "segrefiner_mixed_reference": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/unet_oof80_strong20_refiners_20261109"
+  },
+  "training": {
+    "coarse_run": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/unet2d_median_oof_20261108",
+    "initial_checkpoint": "/workspace/pastis-parcel-refinement/checkpoints/refiners/segrefiner_lr_initial.pth",
+    "splits": {
+      "train": [
+        1,
+        2,
+        3
+      ],
+      "val": [
+        4
+      ],
+      "test": [
+        5
+      ]
+    },
+    "timestamp_index": null,
+    "positive_class": 1,
+    "margin_to_background": true,
+    "ignore_void": true,
+    "area_thr": 0,
+    "empty_coarse": "keep_empty_and_evaluate",
+    "model_size": 256,
+    "pad_width": 20,
+    "epochs": 30,
+    "batch_size": 3,
+    "accumulation_steps": 1,
+    "learning_rate": 1e-06,
+    "encoder_learning_rate": 1e-07,
+    "weight_decay": 0.0,
+    "texture_weight": 0.0,
+    "grad_clip": 1.0,
+    "initial_stage": "decoder",
+    "unfreeze_on_plateau": false,
+    "unfreeze_patience": 5,
+    "min_stage_epochs": 5,
+    "patience": 6,
+    "min_delta": 0.0001,
+    "seed": 42,
+    "num_workers": 0,
+    "cpu_threads": 4,
+    "amp": true,
+    "device": "cuda",
+    "boundary_tolerance_pixels": 2,
+    "tensorboard_images": 4,
+    "max_samples": null,
+    "temporal_mode": "median",
+    "image_channels": 10,
+    "synthetic_repeats": 1,
+    "synthetic_identity_probability": 0.0,
+    "training_source": "mixed_producer_oof",
+    "optimizer": "adamw",
+    "amp_initial_scale": 1024.0,
+    "synthetic_generator": "aggressive_compositions_v1",
+    "synthetic_policy": {
+      "iou_band": [
+        0.2,
+        0.55
+      ],
+      "empty_fp_band": [
+        0.15,
+        0.4
+      ],
+      "max_attempts": 32,
+      "strength_range": [
+        0.55,
+        1.0
+      ]
+    },
+    "name": "segrefiner_hrnet_unet_oof80_strong20_bce_edge",
+    "early_stopping": true,
+    "validation_source": "both_real_oof",
+    "warm_start": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_agnostic_v2_60_20261107/trials/long_60/best_model.pth",
+    "mixed_coarse_ratio": {
+      "real": 0.8,
+      "synthetic_strong": 0.2
+    },
+    "selection_source": "mean_geometry_both_producers_fold4",
+    "presentations_per_patch": 5,
+    "model": "segrefiner",
+    "loss": "bce_edge",
+    "split_id": 1,
+    "initialization": "synthetic",
+    "producers": {
+      "hrnet": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/hrnet_median_oof_20261031",
+      "unet2d": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/unet2d_median_oof_20261108"
+    },
+    "real_only": false,
+    "conditional_real_producer_probability": {
+      "hrnet": 0.5,
+      "unet2d": 0.5
+    }
+  },
+  "producers": {
+    "hrnet": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/hrnet_median_oof_20261031",
+    "unet2d": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/unet2d_median_oof_20261108"
+  },
+  "existing_oof_authorized": true,
+  "indirect_test_fold_dependency": true,
+  "independent_outer_test": false,
+  "selection_metric": "mean_geometry_both_producers",
+  "mixture_ratio": {
+    "real": 0.8,
+    "synthetic_strong": 0.2
+  }
+}

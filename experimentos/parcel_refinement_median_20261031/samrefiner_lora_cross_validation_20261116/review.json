@@ -1,0 +1,12 @@
+{
+  "result": "No critical or important static findings",
+  "verified": [
+    "split routing",
+    "per-split SAM parameters",
+    "fresh adapters per split",
+    "NeuroFuser only after selection",
+    "box-only feature reuse with GPU bitwise proof",
+    "ddof1 paired aggregation and disjoint test coverage"
+  ],
+  "unit_tests_new": 2
+}

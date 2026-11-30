@@ -1,0 +1,7 @@
+{
+  "completed_epoch": 18,
+  "best_epoch": 1,
+  "best_score": 0.7266337939485024,
+  "final_stage": "late_encoder",
+  "test_evaluated": false
+}

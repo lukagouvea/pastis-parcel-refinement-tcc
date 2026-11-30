@@ -1,0 +1,18 @@
+{
+  "counts": {
+    "train": 1455,
+    "val": 482,
+    "test": 496
+  },
+  "epochs": 60,
+  "training_samples_per_epoch": 5820,
+  "batches_per_epoch": 1455,
+  "coarses_per_patch": 4,
+  "selection_metric": "mean_iou_boundary_iou",
+  "training_source": "synthetic",
+  "validation_source": "synthetic",
+  "primary_ap_confidence": "refiner_own",
+  "auxiliary_ap_confidence": "original_producer",
+  "producer_predictions_used_for_training_or_selection": false,
+  "test_evaluated": false
+}

@@ -1,0 +1,35 @@
+% Gerado por scripts/parcelas/ablacoes.py.
+\begin{table}[htbp]
+\centering
+\caption{Ablações do CascadePSP no fold experimental 1.}
+\label{tab:ablacao_cascadepsp}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}Xrrrrrrr@{}}
+\toprule
+Configuração & Val. & IoU & BIoU & Prec. & Rec. & AP$_{50}$ & AR$_{50}$ \\
+\midrule
+\multicolumn{8}{@{}l}{\textit{Máscaras HRNet}} \\
+Máscara inicial & $72{,}27$ & $72{,}01$ & $73{,}51$ & $81{,}80$ & $85{,}75$ & $37{,}04$ & $45{,}48$ \\
+Só pré-treino (BCE) & -- & $72{,}14$ & $73{,}45$ & $81{,}62$ & $86{,}14$ & $34{,}59$ & $45{,}51$ \\
+Só pré-treino (BCE + Edge) & -- & $72{,}13$ & $73{,}62$ & $81{,}73$ & $86{,}00$ & $34{,}78$ & $46{,}11$ \\
+Ajuste 80/20, BCE & $72{,}43$ & $72{,}23$ & $72{,}98$ & $83{,}01$ & $84{,}77$ & $36{,}94$ & $44{,}92$ \\
+Ajuste 80/20, GDL & $72{,}49$ & $72{,}15$ & $73{,}65$ & $82{,}47$ & $85{,}22$ & $34{,}56$ & $46{,}40$ \\
+Ajuste 80/20, BCE + Edge$^{\dagger}$ & $72{,}84$ & $72{,}16$ & $74{,}01$ & $82{,}30$ & $85{,}42$ & $37{,}69$ & $46{,}58$ \\
+Sem pré-treino, 80/20, BCE + Edge & $72{,}31$ & $71{,}60$ & $73{,}53$ & $82{,}58$ & $84{,}34$ & $35{,}19$ & $44{,}70$ \\
+Ajuste 100\% reais, BCE + Edge & $72{,}77$ & $72{,}16$ & $74{,}05$ & $83{,}46$ & $84{,}19$ & $37{,}39$ & $46{,}36$ \\
+\midrule
+\multicolumn{8}{@{}l}{\textit{Máscaras U-Net 2D}} \\
+Máscara inicial & $72{,}27$ & $71{,}32$ & $73{,}02$ & $80{,}89$ & $85{,}77$ & $33{,}34$ & $41{,}42$ \\
+Só pré-treino (BCE) & -- & $71{,}44$ & $72{,}92$ & $80{,}75$ & $86{,}10$ & $31{,}87$ & $41{,}99$ \\
+Só pré-treino (BCE + Edge) & -- & $71{,}42$ & $73{,}19$ & $80{,}97$ & $85{,}83$ & $31{,}89$ & $42{,}61$ \\
+Ajuste 80/20, BCE & $72{,}43$ & $71{,}77$ & $72{,}73$ & $82{,}69$ & $84{,}45$ & $35{,}37$ & $43{,}16$ \\
+Ajuste 80/20, GDL & $72{,}49$ & $71{,}61$ & $73{,}26$ & $82{,}15$ & $84{,}80$ & $32{,}44$ & $44{,}05$ \\
+Ajuste 80/20, BCE + Edge$^{\dagger}$ & $72{,}84$ & $71{,}65$ & $73{,}69$ & $82{,}02$ & $85{,}00$ & $35{,}74$ & $44{,}42$ \\
+Sem pré-treino, 80/20, BCE + Edge & $72{,}31$ & $71{,}19$ & $73{,}23$ & $82{,}13$ & $84{,}24$ & $32{,}59$ & $42{,}11$ \\
+Ajuste 100\% reais, BCE + Edge & $72{,}77$ & $71{,}49$ & $73{,}79$ & $83{,}19$ & $83{,}56$ & $35{,}17$ & $43{,}87$ \\
+\bottomrule
+\end{tabularx}
+\legend{Fonte: elaborado pelo autor a partir dos relatórios experimentais. Fold experimental 1, teste na partição 5 (496 patches); escala 0--100. Val.: média de IoU e Boundary IoU das máscaras de HRNet e U-Net 2D na partição de validação, critério de seleção do checkpoint. Os braços de pré-treino foram selecionados na validação sintética. $^{\dagger}$Configuração usada na validação cruzada.}
+\end{table}

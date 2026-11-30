@@ -1,0 +1,294 @@
+{
+  "patches": 482,
+  "total_patches": 482,
+  "coarse": {
+    "all": {
+      "ap50": 0.34372718541134045,
+      "ar50": 0.4255357321445398
+    },
+    "small": {
+      "ap50": 0.33820064691438273,
+      "ar50": 0.4168815755684492
+    },
+    "medium": {
+      "ap50": 0.1658454356846473,
+      "ar50": 0.18219225449515905
+    }
+  },
+  "variants": {
+    "0": {
+      "all": {
+        "ap50": 0.31407376961810146,
+        "ar50": 0.4309939815142278
+      },
+      "small": {
+        "ap50": 0.3079280797107229,
+        "ar50": 0.4222899233825959
+      },
+      "medium": {
+        "ap50": 0.16324054863992624,
+        "ar50": 0.17887275242047024
+      },
+      "delta_vs_coarse": {
+        "mean": -0.029653415793238973,
+        "ci95": [
+          -0.03432000618513856,
+          -0.02549368108480463
+        ]
+      },
+      "delta_vs_refined_own_scores": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "0.25": {
+      "all": {
+        "ap50": 0.34733068904159464,
+        "ar50": 0.4309939815142278
+      },
+      "small": {
+        "ap50": 0.3414131753925284,
+        "ar50": 0.4222899233825959
+      },
+      "medium": {
+        "ap50": 0.16370159059474412,
+        "ar50": 0.17887275242047024
+      },
+      "delta_vs_coarse": {
+        "mean": 0.003603503630254174,
+        "ci95": [
+          0.0017155040113916884,
+          0.005448755315596705
+        ]
+      },
+      "delta_vs_refined_own_scores": {
+        "mean": 0.033256919423493146,
+        "ci95": [
+          0.029426745060110768,
+          0.0374043983620022
+        ]
+      }
+    },
+    "0.5": {
+      "all": {
+        "ap50": 0.3473356317925202,
+        "ar50": 0.4309939815142278
+      },
+      "small": {
+        "ap50": 0.3413643050738336,
+        "ar50": 0.4222899233825959
+      },
+      "medium": {
+        "ap50": 0.16370159059474412,
+        "ar50": 0.17887275242047024
+      },
+      "delta_vs_coarse": {
+        "mean": 0.0036084463811796906,
+        "ci95": [
+          0.001737848486882237,
+          0.005433469926300248
+        ]
+      },
+      "delta_vs_refined_own_scores": {
+        "mean": 0.03326186217441866,
+        "ci95": [
+          0.029384811244356494,
+          0.03738259594870316
+        ]
+      }
+    },
+    "0.75": {
+      "all": {
+        "ap50": 0.3473979738559488,
+        "ar50": 0.4309939815142278
+      },
+      "small": {
+        "ap50": 0.3414283713165117,
+        "ar50": 0.4222899233825959
+      },
+      "medium": {
+        "ap50": 0.16370159059474412,
+        "ar50": 0.17887275242047024
+      },
+      "delta_vs_coarse": {
+        "mean": 0.003670788444608281,
+        "ci95": [
+          0.0018136498676749086,
+          0.0054595869033669305
+        ]
+      },
+      "delta_vs_refined_own_scores": {
+        "mean": 0.03332420423784725,
+        "ci95": [
+          0.029433392833832145,
+          0.03743208200515408
+        ]
+      }
+    },
+    "1": {
+      "all": {
+        "ap50": 0.34743196957326955,
+        "ar50": 0.4309939815142278
+      },
+      "small": {
+        "ap50": 0.3414652485992526,
+        "ar50": 0.4222899233825959
+      },
+      "medium": {
+        "ap50": 0.16370159059474412,
+        "ar50": 0.17887275242047024
+      },
+      "delta_vs_coarse": {
+        "mean": 0.0037047841619290765,
+        "ci95": [
+          0.0018526359044600518,
+          0.005476292032252192
+        ]
+      },
+      "delta_vs_refined_own_scores": {
+        "mean": 0.03335819995516805,
+        "ci95": [
+          0.029451918459448587,
+          0.037499394518202556
+        ]
+      }
+    }
+  },
+  "selected_alpha": 1.0,
+  "selection": "Highest validation AP50; exact ties prefer larger HRNet weight",
+  "bootstrap": {
+    "repetitions": 2000,
+    "seed": 42,
+    "unit": "paired patch",
+    "limitation": "Exploratory; does not account for all spatial dependence or selection among alphas"
+  },
+  "status": "completed",
+  "completed_at": "2026-11-04T13:50:21.713362+00:00",
+  "seconds": 354.32471814297605,
+  "geometry": {
+    "coarse": {
+      "iou": 0.7139285575516192,
+      "precision": 0.7979160596076434,
+      "recall": 0.8715085174360504,
+      "gtc": 0.30422628389048934,
+      "ap": 0.34372718541134084,
+      "ar": 0.42553573214454027,
+      "patches": 482,
+      "valid_pixels": 7120106,
+      "tp": 2406988,
+      "fp": 609605,
+      "fn": 354876,
+      "gtc_weighted": 917726.8784000629,
+      "prediction_area": 3016593.0,
+      "target_objects4": 23572,
+      "ap_sum": 165.67650336826628,
+      "ar_sum": 205.1082228936684,
+      "predicted_objects8": 18466,
+      "target_objects8": 20363,
+      "boundary_iou": 0.7417854811480022,
+      "by_size": {
+        "all": {
+          "ap50": 0.34372718541134084,
+          "ar50": 0.42553573214454027
+        },
+        "small": {
+          "ap50": 0.3382006469143831,
+          "ar50": 0.41688157556844946
+        },
+        "medium": {
+          "ap50": 0.1658454356846473,
+          "ar50": 0.18219225449515905
+        }
+      }
+    },
+    "refined": {
+      "iou": 0.7140307373092709,
+      "precision": 0.7978819443293708,
+      "recall": 0.8717015030428725,
+      "gtc": 0.302717040866542,
+      "ap": 0.314073769618102,
+      "ar": 0.4309939815142284,
+      "patches": 482,
+      "valid_pixels": 7120106,
+      "tp": 2407521,
+      "fp": 609869,
+      "fn": 354343,
+      "gtc_weighted": 913415.3719402951,
+      "prediction_area": 3017390.0,
+      "target_objects4": 23572,
+      "ap_sum": 151.38355695592517,
+      "ar_sum": 207.7390990898581,
+      "predicted_objects8": 18524,
+      "target_objects8": 20363,
+      "boundary_iou": 0.7414081015748069,
+      "by_size": {
+        "all": {
+          "ap50": 0.314073769618102,
+          "ar50": 0.4309939815142284
+        },
+        "small": {
+          "ap50": 0.30792807971072267,
+          "ar50": 0.42228992338259624
+        },
+        "medium": {
+          "ap50": 0.16324054863992624,
+          "ar50": 0.17887275242047024
+        }
+      }
+    },
+    "gains": {
+      "iou": 0.00010217975765169918,
+      "recall": 0.00019298560682212695,
+      "precision": -3.41152782726839e-05,
+      "ap": -0.029653415793238824,
+      "ar": 0.0054582493696881396,
+      "boundary_iou": -0.00037737957319539106,
+      "gtc_reduction": 0.0015092430239473376
+    }
+  },
+  "checkpoint_sha256": "a3408bc8fbb061167fe0e913783a66b6e76f7ccb81843c5d92eec83ed7a981e4",
+  "synthetic_epoch": 1,
+  "source_provenance_sha256": "ea3d4c8017424ea971d8ecbfcd92b993778356ddda5a48c9f1a204bf63aa30e9",
+  "training_started": false,
+  "test_evaluated": false,
+  "changed_valid_pixels": 7197,
+  "valid_pixels": 7120106,
+  "changed_fraction": 0.0010107995583211822,
+  "empty_masks_kept": 3,
+  "nonempty_below_512_refined": 6,
+  "original_validation_reproduced": true,
+  "selected_policy": {
+    "name": "SegRefiner synthetic mask with HRNet confidence",
+    "status": "selected_on_validation_only",
+    "validation_fold": 4,
+    "checkpoint": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_oof_20261103/synthetic/best_model.pth",
+    "checkpoint_sha256": "a3408bc8fbb061167fe0e913783a66b6e76f7ccb81843c5d92eec83ed7a981e4",
+    "synthetic_epoch": 1,
+    "mask_threshold": 0.5,
+    "object_connectivity": 8,
+    "score_hrnet_weight": 1.0,
+    "score_definition": "Mean alpha*p_HRNet+(1-alpha)*p_SegRefiner over valid pixels of each fixed refined component",
+    "empty_coarse": "keep_empty_and_evaluate",
+    "void_ignored": true,
+    "validation_ap50": 0.34743196957326955,
+    "validation_ar50": 0.4309939815142278,
+    "test_evaluated": false,
+    "source_provenance_sha256": "ea3d4c8017424ea971d8ecbfcd92b993778356ddda5a48c9f1a204bf63aa30e9"
+  },
+  "run": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_score_comparison_20261104",
+  "tests": {
+    "new_tests_passed": 9,
+    "full_suite_default": "146 run: 142 passed, 4 existing checkpoint staging failures because filesystem has less than 5 GiB free",
+    "staging_rerun_on_mounted_ssd": "7/7 passed, including all four initially failing tests",
+    "environment_notes": [
+      "Long TMPDIR caused AF_UNIX path too long; that suite was stopped",
+      "Short symlink TMPDIR triggered test_process_check_handles_exit_and_pid_reuse canonical-path assumption",
+      "A path outside the SSD bind mount was on container root filesystem; same staging-space failures",
+      "Final staging-only rerun used the real SSD mount with sufficient space"
+    ],
+    "independent_review": "No blocking findings; 100 randomized patches verified endpoint/AR parity"
+  }
+}

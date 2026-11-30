@@ -1,0 +1,17 @@
+{
+  "created_at": "2026-11-10T13:17:14.143680+00:00",
+  "files": {
+    "segrefiner_mixed_per_patch.csv": "bc54d5a542a06d21879b96da1b01b635343e1b3ecfb2f276690a8de7c12ffa41",
+    "cascade_mixed_per_patch.csv": "1184c318d3c94a3f513b629d26c6be28ee5bb0dd708513bee3c1832e4ffe9e69",
+    "segrefiner_synthetic_per_patch.csv": "bc54d5a542a06d21879b96da1b01b635343e1b3ecfb2f276690a8de7c12ffa41",
+    "summary.json": "ad68df1cc421cd104926ca01267f91cbfa8fc0b9158df46a86e6342efa0e88a5",
+    "analyze.py": "a7cc110bf1b837388c90ede848bdfdfe86e516c401a4e12e6fe8de7566214fcd",
+    "cascade_synthetic_per_patch.csv": "0abde93a61069b749c89b85c87752805679a6787791d241f23e5f4450fe69ea5",
+    "README.md": "2b5965fd7d13bac201cab0f3c8d9519a18190f8c820f8a0508861e7eb8517714",
+    "input_provenance.json": "a007f27c9605233916f9e46cb338f4eaf3c1531ff82749dd59dc53a719921528",
+    "alteracoes_pixels.png": "e3b90cbbc1546631c9ed92de037d6a7dfd6fb361f5e73b29e1249b84d7a21c17",
+    "weight_changes.json": "06c27a5b4db5370fbad1486592ec40daa0f393f78d7456a895b1951154978ccd",
+    "alteracoes_pixels.pdf": "489f1a48142aff60a1064322f120042ff22bc04f93688835b31c39d4a579e2ae"
+  },
+  "independent_pixel_counts_match_original_metrics": true
+}

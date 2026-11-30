@@ -1,0 +1,103 @@
+{
+  "root": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_agnostic_es_vs60_20261105",
+  "launch": {
+    "pid": 13949,
+    "started_at": "2026-11-06T02:23:39.034184+00:00",
+    "root": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_agnostic_es_vs60_20261105",
+    "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_agnostic_es_vs60_20261105/logs/controller.log"
+  },
+  "prepared": {
+    "cases": [
+      {
+        "name": "early_stop",
+        "epochs": 30,
+        "early_stopping": true,
+        "patience": 6
+      },
+      {
+        "name": "long_60",
+        "epochs": 60,
+        "early_stopping": false,
+        "patience": 6
+      }
+    ],
+    "counts": {
+      "train": 1455,
+      "val": 482,
+      "test": 496
+    },
+    "training_samples_per_epoch": 5820,
+    "batches_per_epoch": 1940,
+    "validation_source": "fixed_synthetic_bank",
+    "validation_operations": {
+      "dilate": 51,
+      "identity": 55,
+      "blobs": 51,
+      "elastic": 82,
+      "shift": 67,
+      "resample": 56,
+      "holes": 67,
+      "erode": 53
+    },
+    "selection_metric": "mean_iou_boundary_iou",
+    "producer_predictions_used_for_training_or_selection": false,
+    "test_evaluated": false
+  },
+  "cpu_full_suite_passed": 182,
+  "resume_extended_check_passed": true,
+  "gpu_preflight": {
+    "valid": true,
+    "finite": true,
+    "head_update_l1": 0.003456003963947296,
+    "extra_band_updates": [
+      0.0034555988386273384,
+      0.003455177415162325,
+      0.003455223049968481,
+      0.0034554011654108763,
+      0.0034552928991615772,
+      0.0034554428420960903,
+      0.0034556074533611536
+    ],
+    "original_buffers_unchanged": true,
+    "source_provenance_sha256": "b0bebb2cd455b90374d8708c3fbe74ccd28f3963ca5cceee9f13798cd0bf9bb8",
+    "validation_bank_sha256": "1d16a14d4eb1d531c1383e92553a0b530c9247d66d43883b26f63b38e784cbb6",
+    "peak_memory_gib": 5.151853561401367,
+    "synthetic_validation_patches": 1,
+    "producer_predictions_accessed": false,
+    "test_evaluated": false
+  },
+  "pipeline_status_at_capture": {
+    "started_at": "2026-11-06T02:23:46.408972+00:00",
+    "stages_sha256": "8901d4d86691276cb3cdc74d832902c7132bbab09c70f495ac5515909a9f7b77",
+    "jobs": [
+      {
+        "name": "preflight",
+        "status": "completed",
+        "started_at": "2026-11-06T02:23:46.409016+00:00",
+        "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_agnostic_es_vs60_20261105/logs/01_preflight.log",
+        "completed_at": "2026-11-06T02:24:01.414858+00:00"
+      },
+      {
+        "name": "early_stop",
+        "status": "running",
+        "started_at": "2026-11-06T02:24:01.416139+00:00",
+        "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_agnostic_es_vs60_20261105/logs/02_early_stop.log"
+      },
+      {
+        "name": "long_60",
+        "status": "queued"
+      },
+      {
+        "name": "final_comparison",
+        "status": "queued"
+      }
+    ],
+    "status": "running",
+    "pid": 13949,
+    "updated_at": "2026-11-06T02:24:01.416150+00:00",
+    "current_stage": "early_stop"
+  },
+  "latest_training_log_at_capture": "validation epoch=0 patch=32/482 elapsed=27.5s\nvalidation epoch=0 patch=64/482 elapsed=54.5s\nvalidation epoch=0 patch=96/482 elapsed=81.5s\n",
+  "test_inputs_accessed": false,
+  "captured_at": "2026-11-06T02:25:57.936877+00:00"
+}

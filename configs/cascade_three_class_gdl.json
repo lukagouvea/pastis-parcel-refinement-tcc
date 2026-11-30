@@ -1,0 +1,16 @@
+{
+  "coarse_run": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/hrnet_median_oof_20261031",
+  "initial_checkpoint": "/workspace/CascadePSP/weights/cascadepsp_pretrained.pth",
+  "reference_campaign": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascadepsp_losses_20261101",
+  "inputs": ["rgb", "10bands"],
+  "classes": ["background", "crop", "margin"],
+  "void_label": 19,
+  "training": {
+    "epochs": 30, "patience": 6, "min_delta": 0.0001,
+    "seed": 42, "device": "cuda", "amp": true, "cpu_threads": 4,
+    "batch_size": 4, "learning_rate": 0.000225, "weight_decay": 0.0001,
+    "milestones": [15,24], "grad_clip": 1.0,
+    "boundary_tolerance_pixels": 2, "tensorboard_images": 4,
+    "photometric": {"probability": 0.5, "brightness": 0.1, "contrast": 0.1}
+  }
+}

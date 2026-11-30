@@ -1,0 +1,244 @@
+{
+  "base_config_file": "configs/segrefiner_synthetic_oof.json",
+  "initial_checkpoint_sha256": "d5806a41a4bff6f1e313d1a9dcf18d11dab28e3a8e1497871a156214cd8fe07a",
+  "image_channels": 10,
+  "synthetic_repeats": 4,
+  "learning_rate": 3e-06,
+  "validation_seed": 1729,
+  "validation_identity_probability": 0.05,
+  "selection_metric": "mean_iou_boundary_iou",
+  "test_hrnet_checkpoint_sha256": "628db1d0a95c89e2993de4c16664f9046757a81bad44e11eceb943d855e6fd60",
+  "cases": [
+    {
+      "name": "long_60",
+      "epochs": 60,
+      "early_stopping": false,
+      "patience": 6
+    }
+  ],
+  "synthetic_generator": "model_agnostic_v2",
+  "stress_seed": 1733,
+  "execution_mode": "single_60",
+  "epoch_logging": {
+    "version": "epoch_aligned_v1",
+    "batch_scalars": false,
+    "train_monitor_seed": 1741,
+    "retain_epoch_predictions": false
+  },
+  "request": {
+    "base_config_file": "configs/segrefiner_synthetic_oof.json",
+    "initial_checkpoint_sha256": "d5806a41a4bff6f1e313d1a9dcf18d11dab28e3a8e1497871a156214cd8fe07a",
+    "image_channels": 10,
+    "synthetic_repeats": 4,
+    "learning_rate": 3e-06,
+    "validation_seed": 1729,
+    "validation_identity_probability": 0.05,
+    "selection_metric": "mean_iou_boundary_iou",
+    "test_hrnet_checkpoint_sha256": "628db1d0a95c89e2993de4c16664f9046757a81bad44e11eceb943d855e6fd60",
+    "cases": [
+      {
+        "name": "long_60",
+        "epochs": 60,
+        "early_stopping": false,
+        "patience": 6
+      }
+    ],
+    "synthetic_generator": "model_agnostic_v2",
+    "stress_seed": 1733,
+    "execution_mode": "single_60",
+    "epoch_logging": {
+      "version": "epoch_aligned_v1",
+      "batch_scalars": false,
+      "train_monitor_seed": 1741,
+      "retain_epoch_predictions": false
+    }
+  },
+  "base_config": {
+    "coarse_run": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/hrnet_median_oof_20261031",
+    "initial_checkpoint": "/workspace/pastis-parcel-refinement/checkpoints/refiners/segrefiner_lr_initial.pth",
+    "splits": {
+      "train": [
+        1,
+        2,
+        3
+      ],
+      "val": [
+        4
+      ],
+      "test": [
+        5
+      ]
+    },
+    "timestamp_index": null,
+    "positive_class": 1,
+    "margin_to_background": true,
+    "ignore_void": true,
+    "area_thr": 0,
+    "empty_coarse": "keep_empty_and_evaluate",
+    "model_size": 256,
+    "pad_width": 20,
+    "epochs": 30,
+    "batch_size": 3,
+    "accumulation_steps": 1,
+    "learning_rate": 3e-06,
+    "encoder_learning_rate": 3.0000000000000004e-07,
+    "weight_decay": 0.0,
+    "texture_weight": 0.0,
+    "grad_clip": 1.0,
+    "initial_stage": "decoder",
+    "unfreeze_on_plateau": false,
+    "unfreeze_patience": 5,
+    "min_stage_epochs": 5,
+    "patience": 12,
+    "min_delta": 0.0001,
+    "seed": 42,
+    "num_workers": 0,
+    "cpu_threads": 4,
+    "amp": true,
+    "device": "cuda",
+    "boundary_tolerance_pixels": 2,
+    "tensorboard_images": 4,
+    "max_samples": null,
+    "temporal_mode": "median",
+    "image_channels": 10,
+    "synthetic_repeats": 4,
+    "synthetic_identity_probability": 0.05,
+    "training_source": "synthetic",
+    "optimizer": "adamw",
+    "amp_initial_scale": 1024.0,
+    "synthetic_generator": "model_agnostic_v2",
+    "synthetic_policy": {
+      "version": "model_agnostic_v2",
+      "replicas": 4,
+      "max_attempts": 16,
+      "proportions": {
+        "identity": 0.05,
+        "light": 0.2,
+        "medium": 0.5,
+        "strong": 0.25
+      },
+      "iou_bands": {
+        "light": [
+          0.85,
+          0.95
+        ],
+        "medium": [
+          0.65,
+          0.85
+        ],
+        "strong": [
+          0.35,
+          0.65
+        ]
+      },
+      "empty_fp_bands": {
+        "light": [
+          0.01,
+          0.05
+        ],
+        "medium": [
+          0.05,
+          0.15
+        ],
+        "strong": [
+          0.15,
+          0.3
+        ]
+      },
+      "recipes": {
+        "train": [
+          [
+            "boundary"
+          ],
+          [
+            "shift"
+          ],
+          [
+            "holes"
+          ],
+          [
+            "blobs"
+          ],
+          [
+            "resample"
+          ],
+          [
+            "component_drop"
+          ],
+          [
+            "region_add"
+          ],
+          [
+            "split"
+          ],
+          [
+            "merge"
+          ],
+          [
+            "boundary",
+            "holes"
+          ],
+          [
+            "shift",
+            "region_add"
+          ],
+          [
+            "boundary",
+            "component_drop"
+          ],
+          [
+            "resample",
+            "blobs"
+          ],
+          [
+            "split",
+            "region_add"
+          ],
+          [
+            "merge",
+            "holes"
+          ],
+          [
+            "component_drop",
+            "blobs"
+          ],
+          [
+            "boundary",
+            "region_add"
+          ]
+        ],
+        "stress": [
+          [
+            "boundary",
+            "component_drop",
+            "region_add"
+          ],
+          [
+            "shift",
+            "holes",
+            "merge"
+          ],
+          [
+            "split",
+            "region_add",
+            "boundary"
+          ],
+          [
+            "resample",
+            "component_drop",
+            "blobs"
+          ]
+        ]
+      },
+      "calibration": "fixed_geometric_priors_no_producer_predictions",
+      "acceptance_resolution": "native_valid_pixels",
+      "stress_used_for_selection": false
+    },
+    "epoch_logging": {
+      "version": "epoch_aligned_v1",
+      "batch_scalars": false,
+      "train_monitor_seed": 1741,
+      "retain_epoch_predictions": false
+    }
+  }
+}

@@ -1,0 +1,246 @@
+{
+  "updated_at": "2026-11-01T19:51:42.319671+00:00",
+  "partial": false,
+  "results": [
+    {
+      "candidate_name": "bce",
+      "texture_weight": 0.0,
+      "tanimoto_weight": 0.0,
+      "epochs": 3,
+      "train_patches": 1455,
+      "subset_validation_patches": 64,
+      "full_validation_patches": 482,
+      "best_epoch": 2,
+      "validation": {
+        "coarse": {
+          "iou": 0.7139285575516192,
+          "precision": 0.7979160596076434,
+          "recall": 0.8715085174360504,
+          "gtc": 0.30422628389048934,
+          "ap": 0.34372718541134084,
+          "ar": 0.42553573214454027,
+          "patches": 482,
+          "valid_pixels": 7120106,
+          "tp": 2406988,
+          "fp": 609605,
+          "fn": 354876,
+          "gtc_weighted": 917726.8784000629,
+          "prediction_area": 3016593.0,
+          "target_objects4": 23572,
+          "ap_sum": 165.67650336826628,
+          "ar_sum": 205.1082228936684,
+          "predicted_objects8": 18466,
+          "target_objects8": 20363,
+          "boundary_iou": 0.7417854811480022,
+          "by_size": {
+            "all": {
+              "ap50": 0.34372718541134084,
+              "ar50": 0.42553573214454027
+            },
+            "small": {
+              "ap50": 0.3382006469143831,
+              "ar50": 0.41688157556844946
+            },
+            "medium": {
+              "ap50": 0.1658454356846473,
+              "ar50": 0.18219225449515905
+            }
+          }
+        },
+        "refined": {
+          "iou": 0.7137017188021945,
+          "precision": 0.7973596509470076,
+          "recall": 0.8718347463886709,
+          "gtc": 0.30421180059116426,
+          "ap": 0.3097587282438535,
+          "ar": 0.42487695748917625,
+          "patches": 482,
+          "valid_pixels": 7120106,
+          "tp": 2407889,
+          "fp": 611939,
+          "fn": 353975,
+          "gtc_weighted": 918667.3133556143,
+          "prediction_area": 3019828.0,
+          "target_objects4": 23572,
+          "ap_sum": 149.30370701353738,
+          "ar_sum": 204.79069350978295,
+          "predicted_objects8": 18077,
+          "target_objects8": 20363,
+          "boundary_iou": 0.7403206923638843,
+          "by_size": {
+            "all": {
+              "ap50": 0.3097587282438535,
+              "ar50": 0.42487695748917625
+            },
+            "small": {
+              "ap50": 0.30529171190497484,
+              "ar50": 0.41639198064057653
+            },
+            "medium": {
+              "ap50": 0.16192946058091287,
+              "ar50": 0.18094744121715073
+            }
+          }
+        },
+        "gains": {
+          "iou": -0.00022683874942475146,
+          "recall": 0.00032622895262046647,
+          "precision": -0.0005564086606358876,
+          "ap": -0.033968457167487365,
+          "ar": -0.0006587746553640139,
+          "boundary_iou": -0.001464788784117932,
+          "gtc_reduction": 1.4483299325074306e-05
+        },
+        "loss": 0.12599128299572454,
+        "bce": 0.12599128299572454,
+        "texture": 0.050014832206080086,
+        "tanimoto": 0.09276510360824616,
+        "loss_patches": 482,
+        "empty_masks_kept": 3,
+        "nonempty_below_512_refined": 6,
+        "patches": 482,
+        "seconds": 441.8289853350143,
+        "confidence_diagnostics": {
+          "coarse_mask_coarse_score_ap50": 0.34372718541134084,
+          "coarse_mask_refined_score_ap50": 0.3075386754066478,
+          "refined_mask_coarse_score_ap50": 0.3434717500556406,
+          "refined_mask_refined_score_ap50": 0.3097587282438535,
+          "changed_valid_pixels": 7213,
+          "valid_pixels": 7120106,
+          "changed_fraction": 0.0010130467158775446
+        }
+      },
+      "checkpoint_sha256": "0c7e32410a50dac6c6696db43a9b7b47ed78d86c2d4c369cb0a28ccf194928b6",
+      "source_provenance_sha256": "6914ad39edcd43b2267a24fdf5938f34a676bc8a1b16dab059e9ee59ea7fe2a1",
+      "test_evaluated": false,
+      "seconds_this_execution": 1188.6362024479895
+    },
+    {
+      "candidate_name": "bce_tanimoto",
+      "texture_weight": 0.0,
+      "tanimoto_weight": 1.0,
+      "epochs": 3,
+      "train_patches": 1455,
+      "subset_validation_patches": 64,
+      "full_validation_patches": 482,
+      "best_epoch": 2,
+      "validation": {
+        "coarse": {
+          "iou": 0.7139285575516192,
+          "precision": 0.7979160596076434,
+          "recall": 0.8715085174360504,
+          "gtc": 0.30422628389048934,
+          "ap": 0.34372718541134084,
+          "ar": 0.42553573214454027,
+          "patches": 482,
+          "valid_pixels": 7120106,
+          "tp": 2406988,
+          "fp": 609605,
+          "fn": 354876,
+          "gtc_weighted": 917726.8784000629,
+          "prediction_area": 3016593.0,
+          "target_objects4": 23572,
+          "ap_sum": 165.67650336826628,
+          "ar_sum": 205.1082228936684,
+          "predicted_objects8": 18466,
+          "target_objects8": 20363,
+          "boundary_iou": 0.7417854811480022,
+          "by_size": {
+            "all": {
+              "ap50": 0.34372718541134084,
+              "ar50": 0.42553573214454027
+            },
+            "small": {
+              "ap50": 0.3382006469143831,
+              "ar50": 0.41688157556844946
+            },
+            "medium": {
+              "ap50": 0.1658454356846473,
+              "ar50": 0.18219225449515905
+            }
+          }
+        },
+        "refined": {
+          "iou": 0.7137178264279621,
+          "precision": 0.7973955061337046,
+          "recall": 0.8718159185245906,
+          "gtc": 0.30441070103476153,
+          "ap": 0.3079726236378372,
+          "ar": 0.4246423348718951,
+          "patches": 482,
+          "valid_pixels": 7120106,
+          "tp": 2407837,
+          "fp": 611790,
+          "fn": 354027,
+          "gtc_weighted": 919206.7719334938,
+          "prediction_area": 3019627.0,
+          "target_objects4": 23572,
+          "ap_sum": 148.44280459343753,
+          "ar_sum": 204.67760540825344,
+          "predicted_objects8": 18127,
+          "target_objects8": 20363,
+          "boundary_iou": 0.7402626837639568,
+          "by_size": {
+            "all": {
+              "ap50": 0.3079726236378372,
+              "ar50": 0.4246423348718951
+            },
+            "small": {
+              "ap50": 0.30336497931567374,
+              "ar50": 0.41615719815381563
+            },
+            "medium": {
+              "ap50": 0.1605463347164592,
+              "ar50": 0.17887275242047024
+            }
+          }
+        },
+        "gains": {
+          "iou": -0.0002107311236571041,
+          "recall": 0.00030740108854021564,
+          "precision": -0.0005205534739388673,
+          "ap": -0.03575456177350367,
+          "ar": -0.0008933972726451467,
+          "boundary_iou": -0.0015227973840454823,
+          "gtc_reduction": -0.00018441714427219758
+        },
+        "loss": 0.2147562025323572,
+        "bce": 0.12464239545740358,
+        "texture": 0.04891852506980323,
+        "tanimoto": 0.0901138075159793,
+        "loss_patches": 482,
+        "empty_masks_kept": 3,
+        "nonempty_below_512_refined": 6,
+        "patches": 482,
+        "seconds": 437.95129426999483,
+        "confidence_diagnostics": {
+          "coarse_mask_coarse_score_ap50": 0.34372718541134084,
+          "coarse_mask_refined_score_ap50": 0.3068555460663988,
+          "refined_mask_coarse_score_ap50": 0.343035810344216,
+          "refined_mask_refined_score_ap50": 0.3079726236378372,
+          "changed_valid_pixels": 6850,
+          "valid_pixels": 7120106,
+          "changed_fraction": 0.0009620643288175766
+        }
+      },
+      "checkpoint_sha256": "04e49d525df852d965f8932a2446392ea90cdb1dab4067a2206a0991f45aec6b",
+      "source_provenance_sha256": "6914ad39edcd43b2267a24fdf5938f34a676bc8a1b16dab059e9ee59ea7fe2a1",
+      "test_evaluated": false,
+      "seconds_this_execution": 1213.8766592250322
+    }
+  ],
+  "test_evaluated": false,
+  "scope": "Short validation-only screen; no automatic long run",
+  "requested_candidates": [
+    {
+      "name": "bce",
+      "texture_weight": 0.0,
+      "tanimoto_weight": 0.0
+    },
+    {
+      "name": "bce_tanimoto",
+      "texture_weight": 0.0,
+      "tanimoto_weight": 1.0
+    }
+  ]
+}

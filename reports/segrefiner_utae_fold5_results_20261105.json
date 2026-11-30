@@ -1,0 +1,201 @@
+{
+  "root": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic4_utae_fold5_20261105",
+  "result": {
+    "status": "completed",
+    "patches": 496,
+    "geographic_fold": 5,
+    "coarse_source": "U-TAE",
+    "training_performed": false,
+    "checkpoint_sha256": "14b9b2d3a02dad94bee29b6e9e93b19fb1d74772a09efbdbbb426e735493054c",
+    "metrics": {
+      "coarse": {
+        "iou": 0.633197044284922,
+        "precision": 0.6702263334806523,
+        "recall": 0.9197483404611699,
+        "gtc": 0.559326275982074,
+        "ap": 0.0476948124632292,
+        "ar": 0.0759295495838162,
+        "patches": 496,
+        "valid_pixels": 7300541,
+        "tp": 2679650,
+        "fp": 1318477,
+        "fn": 233810,
+        "gtc_weighted": 2236257.4858133816,
+        "prediction_area": 3998127.0,
+        "target_objects4": 21797,
+        "ap_sum": 23.656626981761683,
+        "ar_sum": 37.66105659357284,
+        "predicted_objects8": 10704,
+        "target_objects8": 19056,
+        "boundary_iou": 0.5656508372649464,
+        "by_size": {
+          "all": {
+            "ap50": 0.0476948124632292,
+            "ar50": 0.0759295495838162
+          },
+          "small": {
+            "ap50": 0.048539880117449835,
+            "ar50": 0.07188622500308338
+          },
+          "medium": {
+            "ap50": 0.03903449820788531,
+            "ar50": 0.04334677419354839
+          }
+        }
+      },
+      "refined": {
+        "iou": 0.669021861626899,
+        "precision": 0.7270019289745268,
+        "recall": 0.8934895279152623,
+        "gtc": 0.43120718994450025,
+        "ap": 0.1297563120679976,
+        "ar": 0.21712683687239132,
+        "patches": 496,
+        "valid_pixels": 7300541,
+        "tp": 2603146,
+        "fp": 977513,
+        "fn": 310314,
+        "gtc_weighted": 1544005.9055394842,
+        "prediction_area": 3580659.0,
+        "target_objects4": 21797,
+        "ap_sum": 64.3591307857268,
+        "ar_sum": 107.69491108870609,
+        "predicted_objects8": 16101,
+        "target_objects8": 19056,
+        "boundary_iou": 0.6406386505403633,
+        "by_size": {
+          "all": {
+            "ap50": 0.1297563120679976,
+            "ar50": 0.21712683687239132
+          },
+          "small": {
+            "ap50": 0.1297466720622989,
+            "ar50": 0.20715329052798462
+          },
+          "medium": {
+            "ap50": 0.11232638888888893,
+            "ar50": 0.13608870967741934
+          }
+        }
+      },
+      "gains": {
+        "iou": 0.03582481734197707,
+        "recall": -0.026258812545907673,
+        "precision": 0.05677559549387445,
+        "ap": 0.08206149960476838,
+        "ar": 0.1411972872885751,
+        "boundary_iou": 0.07498781327541693,
+        "gtc_reduction": 0.12811908603757372
+      },
+      "loss": 0.15148511352655927,
+      "bce": 0.15148511352655927,
+      "texture": 0.055066961827011957,
+      "loss_patches": 496,
+      "empty_masks_kept": 0,
+      "nonempty_below_512_refined": 7,
+      "patches": 496,
+      "seconds": 436.77643906802405,
+      "confidence_diagnostics": {
+        "coarse_mask_coarse_score_ap50": 0.0476948124632292,
+        "coarse_mask_refined_score_ap50": 0.030667875351133942,
+        "refined_mask_coarse_score_ap50": 0.15466058737946398,
+        "refined_mask_refined_score_ap50": 0.1297563120679976,
+        "changed_valid_pixels": 428652,
+        "valid_pixels": 7300541,
+        "changed_fraction": 0.05871510070281093
+      }
+    },
+    "ap50_utae_scores": 0.15466058737946392,
+    "ap50_own_scores": 0.1297563120679976,
+    "score_comparison": {
+      "patches": 496,
+      "total_patches": 496,
+      "coarse": {
+        "all": {
+          "ap50": 0.047694812463229166,
+          "ar50": 0.07592954958381609
+        },
+        "small": {
+          "ap50": 0.04853988011744979,
+          "ar50": 0.07188622500308334
+        },
+        "medium": {
+          "ap50": 0.0390344982078853,
+          "ar50": 0.04334677419354839
+        }
+      },
+      "variants": {
+        "0": {
+          "all": {
+            "ap50": 0.12975631206799762,
+            "ar50": 0.21712683687239126
+          },
+          "small": {
+            "ap50": 0.1297466720622988,
+            "ar50": 0.20715329052798437
+          },
+          "medium": {
+            "ap50": 0.11232638888888889,
+            "ar50": 0.13608870967741934
+          },
+          "delta_vs_coarse": {
+            "mean": 0.08206149960476845,
+            "ci95": [
+              0.07361415656997755,
+              0.09065261944211536
+            ]
+          },
+          "delta_vs_refined_own_scores": {
+            "mean": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "1": {
+          "all": {
+            "ap50": 0.15466058737946392,
+            "ar50": 0.21712683687239126
+          },
+          "small": {
+            "ap50": 0.15372341147408317,
+            "ar50": 0.20715329052798437
+          },
+          "medium": {
+            "ap50": 0.11639224910394265,
+            "ar50": 0.13608870967741934
+          },
+          "delta_vs_coarse": {
+            "mean": 0.10696577491623477,
+            "ci95": [
+              0.09787693391104431,
+              0.1162963126516027
+            ]
+          },
+          "delta_vs_refined_own_scores": {
+            "mean": 0.024904275311466315,
+            "ci95": [
+              0.02142739235615772,
+              0.02852220039613988
+            ]
+          }
+        }
+      },
+      "selection": "No test-time score selection; report SegRefiner scores and U-TAE scores as fixed alternatives",
+      "bootstrap": {
+        "repetitions": 2000,
+        "seed": 42,
+        "unit": "paired patch",
+        "limitation": "Exploratory paired-patch bootstrap; does not capture all spatial dependence"
+      },
+      "score_sources": {
+        "0": "SegRefiner",
+        "1": "U-TAE"
+      }
+    },
+    "completed_at": "2026-11-06T01:21:08.366326+00:00"
+  },
+  "evaluation_minutes": 7.59683835,
+  "independent_coarse_control_passed": true
+}

@@ -1,0 +1,48 @@
+{
+  "cases": [
+    {
+      "name": "long_60",
+      "epochs": 60,
+      "early_stopping": false,
+      "patience": 6
+    }
+  ],
+  "counts": {
+    "train": 1455,
+    "val": 482,
+    "test": 496
+  },
+  "training_samples_per_epoch": 5820,
+  "batches_per_epoch": 1940,
+  "validation_source": "fixed_synthetic_bank",
+  "validation_operations": {
+    "holes": 16,
+    "shift+region_add": 41,
+    "merge+holes": 26,
+    "blobs": 18,
+    "shift": 35,
+    "component_drop": 37,
+    "resample": 44,
+    "boundary": 37,
+    "identity": 16,
+    "region_add": 3,
+    "split+region_add": 15,
+    "boundary+component_drop": 31,
+    "boundary+holes": 52,
+    "resample+blobs": 39,
+    "split": 9,
+    "boundary+region_add": 29,
+    "component_drop+blobs": 34
+  },
+  "selection_metric": "mean_iou_boundary_iou",
+  "producer_predictions_used_for_training_or_selection": false,
+  "test_evaluated": false,
+  "execution_mode": "single_60",
+  "epoch_logging_policy": {
+    "version": "epoch_aligned_v1",
+    "batch_scalars": false,
+    "train_monitor_seed": 1741,
+    "retain_epoch_predictions": false
+  },
+  "automatic_test_evaluation": false
+}

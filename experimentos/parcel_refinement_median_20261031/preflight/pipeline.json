@@ -1,0 +1,69 @@
+{
+  "created_at": "2026-10-31T13:03:24.463130+00:00",
+  "hrnet_campaign": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/preflight/hrnet_median_oof_20261031",
+  "segrefiner_campaign": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/preflight/segrefiner_median_split123_4_5_20261031",
+  "stages": [
+    {
+      "name": "prepare_hrnet_median",
+      "command": [
+        "/opt/venv/bin/python",
+        "-u",
+        "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/preflight/code/scripts/run_hrnet.py",
+        "prepare",
+        "--campaign",
+        "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/preflight/hrnet_median_oof_20261031",
+        "--config",
+        "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/preflight/hrnet_config.json"
+      ]
+    },
+    {
+      "name": "train_hrnet_oof",
+      "command": [
+        "/opt/venv/bin/python",
+        "-u",
+        "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/preflight/code/scripts/run_hrnet.py",
+        "run",
+        "--campaign",
+        "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/preflight/hrnet_median_oof_20261031"
+      ]
+    },
+    {
+      "name": "hrnet_ap_ar_by_size",
+      "command": [
+        "/opt/venv/bin/python",
+        "-u",
+        "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/preflight/code/scripts/evaluate_ap_ar_sizes.py",
+        "--campaign",
+        "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/preflight/hrnet_median_oof_20261031"
+      ],
+      "environment": {
+        "CUDA_VISIBLE_DEVICES": "",
+        "OMP_NUM_THREADS": "1"
+      }
+    },
+    {
+      "name": "prepare_segrefiner_median",
+      "command": [
+        "/opt/venv/bin/python",
+        "-u",
+        "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/preflight/code/scripts/run_segrefiner_hrnet.py",
+        "prepare",
+        "--run",
+        "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/preflight/segrefiner_median_split123_4_5_20261031",
+        "--config",
+        "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/preflight/segrefiner_config.json"
+      ]
+    },
+    {
+      "name": "train_test_segrefiner",
+      "command": [
+        "/opt/venv/bin/python",
+        "-u",
+        "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/preflight/code/scripts/run_segrefiner_hrnet.py",
+        "run",
+        "--run",
+        "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/preflight/segrefiner_median_split123_4_5_20261031"
+      ]
+    }
+  ]
+}

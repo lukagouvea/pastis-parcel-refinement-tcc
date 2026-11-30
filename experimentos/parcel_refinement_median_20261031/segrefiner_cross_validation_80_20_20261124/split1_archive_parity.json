@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "results": {
+    "hrnet": {
+      "iou": 72.1,
+      "boundary_iou": 73.492,
+      "precision": 81.768,
+      "recall": 85.91,
+      "ap": 34.218,
+      "ar": 45.919
+    },
+    "unet2d": {
+      "iou": 71.378,
+      "boundary_iou": 72.977,
+      "precision": 80.875,
+      "recall": 85.874,
+      "ap": 31.352,
+      "ar": 42.159
+    }
+  }
+}

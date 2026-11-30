@@ -1,0 +1,139 @@
+{
+  "candidates": [
+    {
+      "name": "rgb_native",
+      "input": "rgb",
+      "loss": "native",
+      "epoch": 2,
+      "replay_required": false,
+      "use_current_model": false
+    },
+    {
+      "name": "rgb_bce",
+      "input": "rgb",
+      "loss": "bce",
+      "epoch": 1,
+      "replay_required": true,
+      "use_current_model": false
+    },
+    {
+      "name": "rgb_bce_tanimoto",
+      "input": "rgb",
+      "loss": "bce_tanimoto",
+      "epoch": 2,
+      "replay_required": true,
+      "use_current_model": false
+    },
+    {
+      "name": "rgb_dice",
+      "input": "rgb",
+      "loss": "dice",
+      "epoch": 3,
+      "replay_required": false,
+      "use_current_model": false
+    },
+    {
+      "name": "rgb_bce_dice",
+      "input": "rgb",
+      "loss": "bce_dice",
+      "epoch": 1,
+      "replay_required": true,
+      "use_current_model": false
+    },
+    {
+      "name": "rgb_bce_boundary",
+      "input": "rgb",
+      "loss": "bce_boundary",
+      "epoch": 1,
+      "replay_required": true,
+      "use_current_model": false
+    },
+    {
+      "name": "rgb_bce_boundary_dice",
+      "input": "rgb",
+      "loss": "bce_boundary_dice",
+      "epoch": 2,
+      "replay_required": true,
+      "use_current_model": false
+    },
+    {
+      "name": "rgb_bce_edge",
+      "input": "rgb",
+      "loss": "bce_edge",
+      "epoch": 2,
+      "replay_required": true,
+      "use_current_model": false
+    },
+    {
+      "name": "10bands_native",
+      "input": "10bands",
+      "loss": "native",
+      "epoch": 2,
+      "replay_required": true,
+      "use_current_model": true
+    },
+    {
+      "name": "10bands_bce",
+      "input": "10bands",
+      "loss": "bce",
+      "epoch": 1,
+      "replay_required": true,
+      "use_current_model": false
+    },
+    {
+      "name": "10bands_bce_tanimoto",
+      "input": "10bands",
+      "loss": "bce_tanimoto",
+      "epoch": 2,
+      "replay_required": true,
+      "use_current_model": true
+    },
+    {
+      "name": "10bands_dice",
+      "input": "10bands",
+      "loss": "dice",
+      "epoch": 3,
+      "replay_required": false,
+      "use_current_model": false
+    },
+    {
+      "name": "10bands_bce_dice",
+      "input": "10bands",
+      "loss": "bce_dice",
+      "epoch": 1,
+      "replay_required": false,
+      "use_current_model": false
+    },
+    {
+      "name": "10bands_bce_boundary",
+      "input": "10bands",
+      "loss": "bce_boundary",
+      "epoch": 1,
+      "replay_required": true,
+      "use_current_model": false
+    },
+    {
+      "name": "10bands_bce_boundary_dice",
+      "input": "10bands",
+      "loss": "bce_boundary_dice",
+      "epoch": 1,
+      "replay_required": true,
+      "use_current_model": false
+    },
+    {
+      "name": "10bands_bce_edge",
+      "input": "10bands",
+      "loss": "bce_edge",
+      "epoch": 2,
+      "replay_required": true,
+      "use_current_model": false
+    }
+  ],
+  "criterion": "0.5*(AP50 all + AR50 all)",
+  "min_delta": 0.0001,
+  "selection_patches": 64,
+  "confirmation_patches": 482,
+  "original_budget_epochs": 3,
+  "test_evaluated": false,
+  "scope": "Reselect epochs and losses within the original pilot budget; no full training"
+}

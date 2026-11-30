@@ -1,0 +1,35 @@
+[
+  {
+    "name": "synthetic_pretraining",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_oof_20261103/synthetic/code/scripts/run_segrefiner_hrnet.py",
+      "train",
+      "--run",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_oof_20261103/synthetic"
+    ]
+  },
+  {
+    "name": "prepare_oof_finetuning",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_oof_20261103/synthetic/code/scripts/run_segrefiner_curriculum.py",
+      "handoff",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_oof_20261103"
+    ]
+  },
+  {
+    "name": "oof_finetuning_and_test",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_oof_20261103/oof/code/scripts/run_segrefiner_hrnet.py",
+      "run",
+      "--run",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_oof_20261103/oof"
+    ]
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "source_run": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_agnostic_v2_60_20261107",
+  "best_epoch": 18,
+  "checkpoint_sha256": "34850e66a055502525f43ec2956922ad88cd4c3283b0e05752aff36e5af67a60",
+  "training_summary_sha256": "0c863a2de8eba0e7bc018f1a7afe26cce51b387cfed7b0e9c1c009fd9025800d",
+  "training_completion_sha256": "8cc27530354009a7e5628c7187fffd28453876cf0fe967f3d3d75c7bec0715d2"
+}

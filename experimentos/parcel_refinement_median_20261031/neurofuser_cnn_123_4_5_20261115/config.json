@@ -1,0 +1,80 @@
+{
+  "dataset_root": "/data/pastis",
+  "folds": [
+    1
+  ],
+  "epochs": 100,
+  "batch_size": 4,
+  "eval_batch_size": 4,
+  "learning_rate": 0.001,
+  "auxiliary_weight": 0.0,
+  "seed": 1,
+  "num_workers": 2,
+  "cpu_threads": 4,
+  "precision": "bf16",
+  "tensorboard_images": 4,
+  "log_every": 25,
+  "max_samples": null,
+  "timestamp_index": null,
+  "bands": [
+    "B02",
+    "B03",
+    "B04",
+    "B05",
+    "B06",
+    "B07",
+    "B08",
+    "B8A",
+    "B11",
+    "B12"
+  ],
+  "margin": {
+    "window": 2,
+    "stride": 1,
+    "mark": "all valid pixels",
+    "void_ids": "ignored",
+    "overlap": "union"
+  },
+  "evaluation": {
+    "void": 19,
+    "positive": 1,
+    "margin_to_background": true,
+    "ap_ar_iou": 0.5,
+    "ap_ar_match": "strictly greater",
+    "ap_ar_connectivity": 8,
+    "ap_ar_aggregation": "mean per patch",
+    "gtc_connectivity": 4,
+    "gtc_aggregation": "prediction area weighted"
+  },
+  "temporal_mode": "median",
+  "model": "neurofuser_basic_cnn",
+  "num_classes": 3,
+  "device": "cuda",
+  "epoch_logging": true,
+  "log_batches": false,
+  "source_cache": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/hrnet_median_oof_20261031/inputs",
+  "latent_dim": 128,
+  "upstream_revision": "9462835bb69dae53423b2982de0bc9250c77e238",
+  "refiner_reference": {
+    "root": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_mixed_losses_20261111/cases/bce_edge",
+    "checkpoint": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_mixed_losses_20261111/cases/bce_edge/training/best_model.pth",
+    "checkpoint_sha256": "27f31032b169bc92c1dfef82b7eccc903dde79146e1ff76d75e8eb4a1d2e100d",
+    "initial_checkpoint": "/workspace/CascadePSP/weights/cascadepsp_pretrained.pth",
+    "initial_checkpoint_sha256": "fdfe793c9472c1e8209b834e8a63159498ee86a5a8d9bc4b09331a5e6e53276e",
+    "best_epoch": 2,
+    "train_folds": [
+      1,
+      2,
+      3
+    ],
+    "val_folds": [
+      4
+    ],
+    "indirect_test_fold_dependency": true,
+    "indirect_dependency_accepted": true,
+    "independent_outer_test": false,
+    "config_sha256": "8b2ab40249ddbbc00aa13861637bf12631172cba767ba3f27d5ec02814543d5b",
+    "split_sha256": "188698622ff3ef0aa11f324661d361406542d027c7cdef3771db6b9a5cd78062",
+    "summary_sha256": "a7db5310ec45f751ebd8e125e81bbb060f992f143eeac77a7bb95121ea3d5fec"
+  }
+}

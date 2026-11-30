@@ -1,0 +1,20 @@
+{
+  "launched_at": "2026-11-01T21:17:07.845212-03:00",
+  "pilot_candidates": 16,
+  "full_trainings": 2,
+  "selection_scope": "per_input",
+  "median_measured_batch_seconds": 0.15329890401335433,
+  "max_measured_peak_memory_gib": 1.9690923690795898,
+  "estimated_pilot_minutes": [
+    60,
+    90
+  ],
+  "estimated_total_minutes": [
+    150,
+    210
+  ],
+  "estimate_note": "Preliminary extrapolation from GPU preflight; full runs capped at30epochs and can end earlier by patience6. Update from first production epoch.",
+  "production_test_evaluated": false,
+  "first_production_epoch_seconds": 57.91841194103472,
+  "first_production_subset_validation_seconds": 2.473644997982774
+}

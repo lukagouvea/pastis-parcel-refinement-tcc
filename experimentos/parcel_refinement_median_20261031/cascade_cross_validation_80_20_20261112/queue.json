@@ -1,0 +1,273 @@
+[
+  {
+    "name": "split_2_synthetic_prepare",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112/code/scripts/run_cascade_cross_validation.py",
+      "synthetic_prepare",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112",
+      "--split",
+      "2"
+    ]
+  },
+  {
+    "name": "split_2_synthetic_preflight",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112/code/scripts/run_cascade_cross_validation.py",
+      "synthetic_preflight",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112",
+      "--split",
+      "2"
+    ]
+  },
+  {
+    "name": "split_2_synthetic_train",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112/code/scripts/run_cascade_cross_validation.py",
+      "synthetic_train",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112",
+      "--split",
+      "2"
+    ]
+  },
+  {
+    "name": "split_2_mixed_prepare",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112/code/scripts/run_cascade_cross_validation.py",
+      "mixed_prepare",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112",
+      "--split",
+      "2"
+    ]
+  },
+  {
+    "name": "split_2_mixed_run",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112/code/scripts/run_cascade_cross_validation.py",
+      "mixed_run",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112",
+      "--split",
+      "2"
+    ]
+  },
+  {
+    "name": "split_3_synthetic_prepare",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112/code/scripts/run_cascade_cross_validation.py",
+      "synthetic_prepare",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112",
+      "--split",
+      "3"
+    ]
+  },
+  {
+    "name": "split_3_synthetic_preflight",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112/code/scripts/run_cascade_cross_validation.py",
+      "synthetic_preflight",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112",
+      "--split",
+      "3"
+    ]
+  },
+  {
+    "name": "split_3_synthetic_train",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112/code/scripts/run_cascade_cross_validation.py",
+      "synthetic_train",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112",
+      "--split",
+      "3"
+    ]
+  },
+  {
+    "name": "split_3_mixed_prepare",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112/code/scripts/run_cascade_cross_validation.py",
+      "mixed_prepare",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112",
+      "--split",
+      "3"
+    ]
+  },
+  {
+    "name": "split_3_mixed_run",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112/code/scripts/run_cascade_cross_validation.py",
+      "mixed_run",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112",
+      "--split",
+      "3"
+    ]
+  },
+  {
+    "name": "split_4_synthetic_prepare",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112/code/scripts/run_cascade_cross_validation.py",
+      "synthetic_prepare",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112",
+      "--split",
+      "4"
+    ]
+  },
+  {
+    "name": "split_4_synthetic_preflight",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112/code/scripts/run_cascade_cross_validation.py",
+      "synthetic_preflight",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112",
+      "--split",
+      "4"
+    ]
+  },
+  {
+    "name": "split_4_synthetic_train",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112/code/scripts/run_cascade_cross_validation.py",
+      "synthetic_train",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112",
+      "--split",
+      "4"
+    ]
+  },
+  {
+    "name": "split_4_mixed_prepare",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112/code/scripts/run_cascade_cross_validation.py",
+      "mixed_prepare",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112",
+      "--split",
+      "4"
+    ]
+  },
+  {
+    "name": "split_4_mixed_run",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112/code/scripts/run_cascade_cross_validation.py",
+      "mixed_run",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112",
+      "--split",
+      "4"
+    ]
+  },
+  {
+    "name": "split_5_synthetic_prepare",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112/code/scripts/run_cascade_cross_validation.py",
+      "synthetic_prepare",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112",
+      "--split",
+      "5"
+    ]
+  },
+  {
+    "name": "split_5_synthetic_preflight",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112/code/scripts/run_cascade_cross_validation.py",
+      "synthetic_preflight",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112",
+      "--split",
+      "5"
+    ]
+  },
+  {
+    "name": "split_5_synthetic_train",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112/code/scripts/run_cascade_cross_validation.py",
+      "synthetic_train",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112",
+      "--split",
+      "5"
+    ]
+  },
+  {
+    "name": "split_5_mixed_prepare",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112/code/scripts/run_cascade_cross_validation.py",
+      "mixed_prepare",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112",
+      "--split",
+      "5"
+    ]
+  },
+  {
+    "name": "split_5_mixed_run",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112/code/scripts/run_cascade_cross_validation.py",
+      "mixed_run",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112",
+      "--split",
+      "5"
+    ]
+  },
+  {
+    "name": "summary",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112/code/scripts/run_cascade_cross_validation.py",
+      "summary",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112"
+    ]
+  }
+]

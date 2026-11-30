@@ -1,0 +1,32 @@
+{
+  "started_at": "2026-11-03T19:27:33.054347+00:00",
+  "stages_sha256": "265fe2a7a65721c806e2711895728438e2f4c58386094a8d3f4c8f7c06179d8f",
+  "jobs": [
+    {
+      "name": "synthetic_pretraining",
+      "status": "completed",
+      "started_at": "2026-11-03T19:27:33.054411+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_oof_20261103/logs/01_synthetic_pretraining.log",
+      "completed_at": "2026-11-03T23:45:47.633495+00:00"
+    },
+    {
+      "name": "prepare_oof_finetuning",
+      "status": "completed",
+      "started_at": "2026-11-03T23:45:47.697130+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_oof_20261103/logs/02_prepare_oof_finetuning.log",
+      "completed_at": "2026-11-03T23:46:27.272565+00:00"
+    },
+    {
+      "name": "oof_finetuning_and_test",
+      "status": "completed",
+      "started_at": "2026-11-03T23:46:27.276630+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_oof_20261103/logs/03_oof_finetuning_and_test.log",
+      "completed_at": "2026-11-04T08:47:07.194414+00:00"
+    }
+  ],
+  "status": "completed",
+  "pid": 7085,
+  "updated_at": "2026-11-03T23:46:27.276643+00:00",
+  "current_stage": "oof_finetuning_and_test",
+  "completed_at": "2026-11-04T08:47:07.236965+00:00"
+}

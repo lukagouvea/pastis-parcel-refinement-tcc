@@ -1,0 +1,58 @@
+{
+  "valid": true,
+  "checked_at": "2026-11-03T19:27:17.320141+00:00",
+  "unit_tests_passed": 137,
+  "smoke_run": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_oof_smoke_20261103",
+  "smoke_summary": {
+    "status": "completed",
+    "synthetic": {
+      "completed_epoch": 1,
+      "best_epoch": 0,
+      "best_score": 0.0,
+      "final_stage": "decoder",
+      "test_evaluated": false,
+      "training_source": "synthetic",
+      "training_samples_per_epoch": 6,
+      "initial_checkpoint_sha256": "d5806a41a4bff6f1e313d1a9dcf18d11dab28e3a8e1497871a156214cd8fe07a"
+    },
+    "oof": {
+      "completed_epoch": 1,
+      "best_epoch": 0,
+      "best_score": 0.0,
+      "final_stage": "decoder",
+      "test_evaluated": false,
+      "training_source": "oof",
+      "training_samples_per_epoch": 3,
+      "initial_checkpoint_sha256": "fd0d31bbc820d1927d3f5d940289d284eb706fa9ed0d21b812b67a8c1e414f20"
+    },
+    "handoff": {
+      "initial_checkpoint": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_oof_smoke_20261103/synthetic/best_model.pth",
+      "initial_checkpoint_sha256": "fd0d31bbc820d1927d3f5d940289d284eb706fa9ed0d21b812b67a8c1e414f20",
+      "selected_epoch": 0,
+      "selection_source": "real_oof_validation_fold_4",
+      "training_summary_sha256": "bac30a64a7045a5166b0fdd0153d6499a9c6c6c4c8e77d86dd35e4c6fe1e1f61",
+      "optimizer_transferred": false
+    },
+    "test_evaluated": true,
+    "test_metrics": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_oof_smoke_20261103/oof/test/metrics.json"
+  },
+  "smoke_test_audit": {
+    "valid": true,
+    "patches": 3,
+    "completed_at": "2026-11-03T19:26:33.812752+00:00"
+  },
+  "gpu_crop_size": 256,
+  "gpu_batch_size": 3,
+  "production_run": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_oof_20261103",
+  "production_splits": {
+    "train": 1455,
+    "val": 482,
+    "test": 496
+  },
+  "synthetic_samples_per_epoch": 11640,
+  "synthetic_epochs": 5,
+  "finetune_epochs": 30,
+  "test_scope": "Smoke uses only three patches per split; not performance evidence",
+  "independent_review": "Two important integrity findings fixed with RED-GREEN regressions; no critical findings",
+  "smoke_snapshot_note": "GPU smoke snapshot precedes split/resume integrity checks and equivalent dataset default handling; those changes covered by the 137-test suite"
+}

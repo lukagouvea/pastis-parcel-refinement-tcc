@@ -1,0 +1,5 @@
+{
+  "source_campaign": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102",
+  "epochs": 3,
+  "photometric": {"probability": 0.5, "brightness": 0.1, "contrast": 0.1}
+}

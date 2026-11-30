@@ -1,0 +1,143 @@
+[
+  {
+    "name": "gpu_preflight",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_counts_20261104/code/scripts/run_cascade_synthetic_counts.py",
+      "preflight",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_counts_20261104"
+    ]
+  },
+  {
+    "name": "rgb_synthetic_1",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_counts_20261104/code/scripts/run_cascade_synthetic_counts.py",
+      "trial",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_counts_20261104",
+      "--candidate",
+      "rgb_synthetic_1"
+    ]
+  },
+  {
+    "name": "10bands_synthetic_1",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_counts_20261104/code/scripts/run_cascade_synthetic_counts.py",
+      "trial",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_counts_20261104",
+      "--candidate",
+      "10bands_synthetic_1"
+    ]
+  },
+  {
+    "name": "rgb_synthetic_4",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_counts_20261104/code/scripts/run_cascade_synthetic_counts.py",
+      "trial",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_counts_20261104",
+      "--candidate",
+      "rgb_synthetic_4"
+    ]
+  },
+  {
+    "name": "10bands_synthetic_4",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_counts_20261104/code/scripts/run_cascade_synthetic_counts.py",
+      "trial",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_counts_20261104",
+      "--candidate",
+      "10bands_synthetic_4"
+    ]
+  },
+  {
+    "name": "rgb_synthetic_8",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_counts_20261104/code/scripts/run_cascade_synthetic_counts.py",
+      "trial",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_counts_20261104",
+      "--candidate",
+      "rgb_synthetic_8"
+    ]
+  },
+  {
+    "name": "10bands_synthetic_8",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_counts_20261104/code/scripts/run_cascade_synthetic_counts.py",
+      "trial",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_counts_20261104",
+      "--candidate",
+      "10bands_synthetic_8"
+    ]
+  },
+  {
+    "name": "rgb_synthetic_16",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_counts_20261104/code/scripts/run_cascade_synthetic_counts.py",
+      "trial",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_counts_20261104",
+      "--candidate",
+      "rgb_synthetic_16"
+    ]
+  },
+  {
+    "name": "10bands_synthetic_16",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_counts_20261104/code/scripts/run_cascade_synthetic_counts.py",
+      "trial",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_counts_20261104",
+      "--candidate",
+      "10bands_synthetic_16"
+    ]
+  },
+  {
+    "name": "rgb_oof_control",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_counts_20261104/code/scripts/run_cascade_synthetic_counts.py",
+      "trial",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_counts_20261104",
+      "--candidate",
+      "rgb_oof_control"
+    ]
+  },
+  {
+    "name": "10bands_oof_control",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_counts_20261104/code/scripts/run_cascade_synthetic_counts.py",
+      "trial",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_counts_20261104",
+      "--candidate",
+      "10bands_oof_control"
+    ]
+  }
+]

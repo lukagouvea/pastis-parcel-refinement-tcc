@@ -1,0 +1,156 @@
+{
+  "candidates": [
+    {
+      "name": "rgb_native",
+      "input": "rgb",
+      "loss": "native",
+      "fresh_training": true,
+      "max_epochs": 3,
+      "replay_required": true,
+      "use_current_model": false
+    },
+    {
+      "name": "rgb_bce",
+      "input": "rgb",
+      "loss": "bce",
+      "fresh_training": true,
+      "max_epochs": 3,
+      "replay_required": true,
+      "use_current_model": false
+    },
+    {
+      "name": "rgb_bce_tanimoto",
+      "input": "rgb",
+      "loss": "bce_tanimoto",
+      "fresh_training": true,
+      "max_epochs": 3,
+      "replay_required": true,
+      "use_current_model": false
+    },
+    {
+      "name": "rgb_dice",
+      "input": "rgb",
+      "loss": "dice",
+      "fresh_training": true,
+      "max_epochs": 3,
+      "replay_required": true,
+      "use_current_model": false
+    },
+    {
+      "name": "rgb_bce_dice",
+      "input": "rgb",
+      "loss": "bce_dice",
+      "fresh_training": true,
+      "max_epochs": 3,
+      "replay_required": true,
+      "use_current_model": false
+    },
+    {
+      "name": "rgb_bce_boundary",
+      "input": "rgb",
+      "loss": "bce_boundary",
+      "fresh_training": true,
+      "max_epochs": 3,
+      "replay_required": true,
+      "use_current_model": false
+    },
+    {
+      "name": "rgb_bce_boundary_dice",
+      "input": "rgb",
+      "loss": "bce_boundary_dice",
+      "fresh_training": true,
+      "max_epochs": 3,
+      "replay_required": true,
+      "use_current_model": false
+    },
+    {
+      "name": "rgb_bce_edge",
+      "input": "rgb",
+      "loss": "bce_edge",
+      "fresh_training": true,
+      "max_epochs": 3,
+      "replay_required": true,
+      "use_current_model": false
+    },
+    {
+      "name": "10bands_native",
+      "input": "10bands",
+      "loss": "native",
+      "fresh_training": true,
+      "max_epochs": 3,
+      "replay_required": true,
+      "use_current_model": false
+    },
+    {
+      "name": "10bands_bce",
+      "input": "10bands",
+      "loss": "bce",
+      "fresh_training": true,
+      "max_epochs": 3,
+      "replay_required": true,
+      "use_current_model": false
+    },
+    {
+      "name": "10bands_bce_tanimoto",
+      "input": "10bands",
+      "loss": "bce_tanimoto",
+      "fresh_training": true,
+      "max_epochs": 3,
+      "replay_required": true,
+      "use_current_model": false
+    },
+    {
+      "name": "10bands_dice",
+      "input": "10bands",
+      "loss": "dice",
+      "fresh_training": true,
+      "max_epochs": 3,
+      "replay_required": true,
+      "use_current_model": false
+    },
+    {
+      "name": "10bands_bce_dice",
+      "input": "10bands",
+      "loss": "bce_dice",
+      "fresh_training": true,
+      "max_epochs": 3,
+      "replay_required": true,
+      "use_current_model": false
+    },
+    {
+      "name": "10bands_bce_boundary",
+      "input": "10bands",
+      "loss": "bce_boundary",
+      "fresh_training": true,
+      "max_epochs": 3,
+      "replay_required": true,
+      "use_current_model": false
+    },
+    {
+      "name": "10bands_bce_boundary_dice",
+      "input": "10bands",
+      "loss": "bce_boundary_dice",
+      "fresh_training": true,
+      "max_epochs": 3,
+      "replay_required": true,
+      "use_current_model": false
+    },
+    {
+      "name": "10bands_bce_edge",
+      "input": "10bands",
+      "loss": "bce_edge",
+      "fresh_training": true,
+      "max_epochs": 3,
+      "replay_required": true,
+      "use_current_model": false
+    }
+  ],
+  "criterion": "0.5*(AP50 all + AR50 all)",
+  "min_delta": 0.0001,
+  "selection_patches": 64,
+  "confirmation_patches": 482,
+  "original_budget_epochs": 3,
+  "fresh_training": true,
+  "test_evaluated": false,
+  "scope": "Fresh online AP/AR screen"
+}

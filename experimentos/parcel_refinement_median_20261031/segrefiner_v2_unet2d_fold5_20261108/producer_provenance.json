@@ -1,0 +1,48 @@
+{
+  "source_run": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/unet2d_median_oof_20261108",
+  "files": {
+    "config.json": "37fe771a0fcf284c0ccaa9935e89b5ca6ae774aa50fc7c95452b62942c0089f9",
+    "source_provenance.json": "bb4464d230759f8d3335df0a205a2fae7d2cd2a678cdf7a74edb9b94856cf942",
+    "queue_status.json": "7a5093306f2850c0c31a7e5000dd4b8019dcda18f85b33791b145745d3d356ba",
+    "coarse/provenance_audit.json": "3077725131fb5ea4ecd4f6c9d394ccb65e4da85f1d1ff5196c57fb886b08c9d7",
+    "training/fold_1/summary.json": "63989441c8e14bd4ecc9f31c5cecae3d927d59d7ae54f861a944c69ef8b15f88",
+    "training/fold_1/split_manifest.json": "821601f85e91960fc6725cd718b6c3f0f0198cf3e91a1c05124502cef6c69def",
+    "training/fold_1/best_checkpoint.pt": "0c69f2676d4de9588dd9915fef2286a3187e081e7d13a4574100fad4d42344ab"
+  },
+  "selected": {
+    "fold": 1,
+    "model": "unet2d",
+    "epochs": 100,
+    "best_epoch": 21,
+    "best_validation_iou": 0.7031316441872283,
+    "checkpoint_sha256": "0c69f2676d4de9588dd9915fef2286a3187e081e7d13a4574100fad4d42344ab",
+    "source_provenance_sha256": "bb4464d230759f8d3335df0a205a2fae7d2cd2a678cdf7a74edb9b94856cf942",
+    "normalization": {
+      "source": "training patches only; temporal median; all pixels",
+      "mean": [
+        495.4971512312742,
+        764.8285799950669,
+        821.1788827168573,
+        1217.5083494835294,
+        2422.473557116322,
+        2827.1392830445593,
+        3003.0158595344046,
+        3130.2106676239327,
+        2219.6139627882703,
+        1396.4494638134934
+      ],
+      "std": [
+        232.14670147062645,
+        284.3313826359098,
+        422.5408669726736,
+        357.76095521789114,
+        436.7742240602457,
+        527.3034440355923,
+        583.0127848702838,
+        570.981035823002,
+        523.3671731596789,
+        480.86744258426444
+      ]
+    }
+  }
+}

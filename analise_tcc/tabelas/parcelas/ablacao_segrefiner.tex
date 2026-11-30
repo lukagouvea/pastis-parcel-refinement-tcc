@@ -1,0 +1,23 @@
+% Gerado por scripts/parcelas/ablacoes.py.
+\begin{table}[htbp]
+\centering
+\caption{SegRefiner no fold experimental 1: pré-treino sintético e ajuste 80/20.}
+\label{tab:ablacao_segrefiner}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}Xrrrrrrr@{}}
+\toprule
+Configuração & Val. & IoU & BIoU & Prec. & Rec. & AP$_{50}$ & AR$_{50}$ \\
+\midrule
+\multicolumn{8}{@{}l}{\textit{Máscaras HRNet}} \\
+Máscara inicial & $72{,}27$ & $72{,}01$ & $73{,}51$ & $81{,}80$ & $85{,}75$ & $37{,}04$ & $45{,}48$ \\
+Pré-treino = ajuste 80/20 (época 0) & $72{,}25$ & $72{,}10$ & $73{,}49$ & $81{,}77$ & $85{,}91$ & $34{,}22$ & $45{,}92$ \\
+\midrule
+\multicolumn{8}{@{}l}{\textit{Máscaras U-Net 2D}} \\
+Máscara inicial & $72{,}27$ & $71{,}32$ & $73{,}02$ & $80{,}89$ & $85{,}77$ & $33{,}34$ & $41{,}42$ \\
+Pré-treino = ajuste 80/20 (época 0) & $72{,}25$ & $71{,}38$ & $72{,}98$ & $80{,}87$ & $85{,}87$ & $31{,}35$ & $42{,}16$ \\
+\bottomrule
+\end{tabularx}
+\legend{Fonte: elaborado pelo autor a partir dos relatórios experimentais. Fold experimental 1, teste na partição 5 (496 patches); escala 0--100. Val.: média de IoU e Boundary IoU das máscaras de HRNet e U-Net 2D na partição de validação, critério de seleção do checkpoint. O ajuste selecionou a época 0; por isso, as máscaras são as do pré-treino.}
+\end{table}

@@ -1,0 +1,6 @@
+{
+  "unit_tests": 8,
+  "result": "passed",
+  "review": "No blocking static findings; runtime preflight remains part of cache stage",
+  "oracle_note": "Only best-of-three mean patch IoU is an upper bound; aggregate local-oracle geometry is diagnostic only"
+}

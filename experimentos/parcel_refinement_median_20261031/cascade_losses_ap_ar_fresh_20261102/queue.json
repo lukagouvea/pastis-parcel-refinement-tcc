@@ -1,0 +1,210 @@
+[
+  {
+    "name": "candidate_10bands_bce",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/code/scripts/run_cascade_loss_reselection.py",
+      "candidate",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102",
+      "--candidate",
+      "10bands_bce"
+    ]
+  },
+  {
+    "name": "candidate_10bands_bce_boundary",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/code/scripts/run_cascade_loss_reselection.py",
+      "candidate",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102",
+      "--candidate",
+      "10bands_bce_boundary"
+    ]
+  },
+  {
+    "name": "candidate_10bands_bce_boundary_dice",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/code/scripts/run_cascade_loss_reselection.py",
+      "candidate",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102",
+      "--candidate",
+      "10bands_bce_boundary_dice"
+    ]
+  },
+  {
+    "name": "candidate_10bands_bce_dice",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/code/scripts/run_cascade_loss_reselection.py",
+      "candidate",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102",
+      "--candidate",
+      "10bands_bce_dice"
+    ]
+  },
+  {
+    "name": "candidate_10bands_bce_edge",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/code/scripts/run_cascade_loss_reselection.py",
+      "candidate",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102",
+      "--candidate",
+      "10bands_bce_edge"
+    ]
+  },
+  {
+    "name": "candidate_10bands_bce_tanimoto",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/code/scripts/run_cascade_loss_reselection.py",
+      "candidate",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102",
+      "--candidate",
+      "10bands_bce_tanimoto"
+    ]
+  },
+  {
+    "name": "candidate_10bands_dice",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/code/scripts/run_cascade_loss_reselection.py",
+      "candidate",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102",
+      "--candidate",
+      "10bands_dice"
+    ]
+  },
+  {
+    "name": "candidate_10bands_native",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/code/scripts/run_cascade_loss_reselection.py",
+      "candidate",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102",
+      "--candidate",
+      "10bands_native"
+    ]
+  },
+  {
+    "name": "candidate_rgb_bce",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/code/scripts/run_cascade_loss_reselection.py",
+      "candidate",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102",
+      "--candidate",
+      "rgb_bce"
+    ]
+  },
+  {
+    "name": "candidate_rgb_bce_boundary",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/code/scripts/run_cascade_loss_reselection.py",
+      "candidate",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102",
+      "--candidate",
+      "rgb_bce_boundary"
+    ]
+  },
+  {
+    "name": "candidate_rgb_bce_boundary_dice",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/code/scripts/run_cascade_loss_reselection.py",
+      "candidate",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102",
+      "--candidate",
+      "rgb_bce_boundary_dice"
+    ]
+  },
+  {
+    "name": "candidate_rgb_bce_dice",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/code/scripts/run_cascade_loss_reselection.py",
+      "candidate",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102",
+      "--candidate",
+      "rgb_bce_dice"
+    ]
+  },
+  {
+    "name": "candidate_rgb_bce_edge",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/code/scripts/run_cascade_loss_reselection.py",
+      "candidate",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102",
+      "--candidate",
+      "rgb_bce_edge"
+    ]
+  },
+  {
+    "name": "candidate_rgb_bce_tanimoto",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/code/scripts/run_cascade_loss_reselection.py",
+      "candidate",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102",
+      "--candidate",
+      "rgb_bce_tanimoto"
+    ]
+  },
+  {
+    "name": "candidate_rgb_dice",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/code/scripts/run_cascade_loss_reselection.py",
+      "candidate",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102",
+      "--candidate",
+      "rgb_dice"
+    ]
+  },
+  {
+    "name": "candidate_rgb_native",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102/code/scripts/run_cascade_loss_reselection.py",
+      "candidate",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_fresh_20261102",
+      "--candidate",
+      "rgb_native"
+    ]
+  }
+]

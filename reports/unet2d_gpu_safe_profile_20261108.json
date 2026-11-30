@@ -1,0 +1,43 @@
+{
+  "results": [
+    {
+      "mode": "normal",
+      "batch": 4,
+      "median_seconds": 0.8399648829363286,
+      "times": [
+        0.8399648829363286,
+        0.8559266020311043,
+        0.838950082892552
+      ],
+      "peak_allocated_mib": 293.31005859375
+    },
+    {
+      "mode": "gpu_cache",
+      "batch": 4,
+      "median_seconds": 0.8202863320475444,
+      "times": [
+        0.8202863320475444,
+        0.8236001710174605,
+        0.8117125150747597
+      ],
+      "peak_allocated_mib": 293.31005859375
+    },
+    {
+      "mode": "gpu_cache",
+      "batch": 8,
+      "median_seconds": 0.4571667941054329,
+      "times": [
+        0.524763326975517,
+        0.4501002290053293,
+        0.4571667941054329
+      ],
+      "peak_allocated_mib": 396.9609375
+    }
+  ],
+  "batch4_weights_bitwise_identical": true,
+  "production_paused": false,
+  "production_modified": false,
+  "profiler_allocator_limit_fraction": 0.06,
+  "concurrent_measurements": true,
+  "limitation": "Relative timing indicative only: production remained active"
+}

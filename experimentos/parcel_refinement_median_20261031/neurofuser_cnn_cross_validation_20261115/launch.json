@@ -1,0 +1,22 @@
+{
+  "container": "pastis-median-campaign",
+  "started_at": "2026-11-15T21:28:27.801563+00:00",
+  "mode": "detached",
+  "reused_split": 1,
+  "new_splits": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "epochs_per_new_split": 100,
+  "pipeline": [
+    "train",
+    "export",
+    "matching_Cascade",
+    "global_OOF",
+    "aggregate_mean_sampleSD",
+    "tables_and_panels_PDF"
+  ],
+  "no_active_agent_monitoring": true
+}

@@ -1,0 +1,38 @@
+{
+  "seed": 20261113,
+  "rule": "One random eligible patch per test fold; >=80% valid,5–95% foreground; onlyGTused",
+  "patches": [
+    {
+      "id": 20214,
+      "fold": 1,
+      "split": 2,
+      "coverage": 0.6452293453110113
+    },
+    {
+      "id": 30497,
+      "fold": 2,
+      "split": 3,
+      "coverage": 0.3464189965530448
+    },
+    {
+      "id": 10146,
+      "fold": 3,
+      "split": 4,
+      "coverage": 0.5275584686429317
+    },
+    {
+      "id": 20365,
+      "fold": 4,
+      "split": 5,
+      "coverage": 0.22814614343707712
+    },
+    {
+      "id": 30442,
+      "fold": 5,
+      "split": 1,
+      "coverage": 0.35199847976182935
+    }
+  ],
+  "random_patch_id": 20214,
+  "extremes": "Posthoc max/min per-patch deltaIoU; random patch fixed by GT-only sampling before training"
+}

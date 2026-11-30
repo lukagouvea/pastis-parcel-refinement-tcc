@@ -1,0 +1,1000 @@
+diff --git a/dataset/__init__.py b/dataset/__init__.py
+index c511dfb..1d773f4 100644
+--- a/dataset/__init__.py
++++ b/dataset/__init__.py
+@@ -1,3 +1,4 @@
+ from .online_dataset import OnlineTransformDataset
+ from .offline_dataset import OfflineDataset
+-from .split_dataset import SplitTransformDataset
+\ No newline at end of file
++from .split_dataset import SplitTransformDataset
++from .eucalyptus_dataset import EucalyptusRefinementDataset, make_train_val_split
+\ No newline at end of file
+diff --git a/train.py b/train.py
+index 1af2e5a..fd395bd 100644
+--- a/train.py
++++ b/train.py
+@@ -13,6 +13,8 @@ from util.hyper_para import HyperParameters
+ from util.log_integrator import Integrator
+ from util.metrics_compute import compute_loss_and_metrics, iou_hooks_to_be_used
+ from util.image_saver import vis_prediction
++from checkpoint_utils import load_checkpoint_safely
++from dataset import EucalyptusRefinementDataset
+ 
+ import time
+ import os
+@@ -36,12 +38,10 @@ print('CUDA Device count: ', torch.cuda.device_count())
+ 
+ # Construct model
+ model = PSPNet(sizes=(1, 2, 3, 6), psp_size=2048, deep_features_size=1024, backend='resnet50')
+-model = nn.DataParallel(
+-        model.cuda(), device_ids=[0,1]
+-    )
++model = model.cuda()
+ 
+ if para['load'] is not None:
+-    model.load_state_dict(torch.load(para['load']))
++    model = load_checkpoint_safely(model, para['load'])
+ optimizer = optim.Adam(model.parameters(), lr=para['lr'], weight_decay=para['weight_decay'])
+ 
+ 
+@@ -62,8 +62,11 @@ print('DUTS-TE dataset size: ', len(duts_te_dataset))
+ print('ECSSD dataset size: ', len(ecssd_dataset))
+ print('MSRA-10K dataset size: ', len(msra_dataset))
+ 
+-train_dataset = ConcatDataset([fss_dataset, duts_tr_dataset, duts_te_dataset, ecssd_dataset, msra_dataset])
+-
++train_dataset = train_dataset = EucalyptusRefinementDataset(
++                    root='data/eucalyptus_tcc_train',
++                    coarse_prob=0.5,
++                    perturb=True,
++                )
+ print('Total training size: ', len(train_dataset))
+ 
+ # For randomness: https://github.com/pytorch/pytorch/issues/5059
+diff --git a/checkpoint_utils.py b/checkpoint_utils.py
+new file mode 100644
+index 0000000..34e6950
+--- /dev/null
++++ b/checkpoint_utils.py
+@@ -0,0 +1,55 @@
++"""
++Utilitário para lidar com o prefixo 'module.' que o nn.DataParallel
++adiciona às chaves de um state_dict.
++
++Cenário: o checkpoint pré-treinado do CascadePSP foi salvo a partir
++de um modelo envolto em nn.DataParallel (2 GPUs). Ao treinar em 1
++GPU (sem DataParallel), o state_dict do modelo NAO tem esse prefixo
++-- então carregar o checkpoint direto falha com Missing/Unexpected keys.
++"""
++
++import torch
++
++
++def strip_module_prefix(state_dict: dict) -> dict:
++    """Remove o prefixo 'module.' de cada chave, se presente."""
++    new_state_dict = {}
++    for key, value in state_dict.items():
++        new_key = key[len("module."):] if key.startswith("module.") else key
++        new_state_dict[new_key] = value
++    return new_state_dict
++
++
++def load_checkpoint_safely(model: torch.nn.Module, checkpoint_path: str, device: str = "cuda"):
++    """
++    Carrega um checkpoint no modelo, tratando automaticamente o caso em
++    que o checkpoint foi salvo com DataParallel (prefixo 'module.') mas
++    o modelo atual não usa DataParallel, ou vice-versa.
++    """
++    raw_state_dict = torch.load(checkpoint_path, map_location=device)
++
++    model_has_module_prefix = any(k.startswith("module.") for k in model.state_dict().keys())
++    checkpoint_has_module_prefix = any(k.startswith("module.") for k in raw_state_dict.keys())
++
++    if checkpoint_has_module_prefix and not model_has_module_prefix:
++        raw_state_dict = strip_module_prefix(raw_state_dict)
++    elif not checkpoint_has_module_prefix and model_has_module_prefix:
++        raw_state_dict = {f"module.{k}": v for k, v in raw_state_dict.items()}
++    # se ambos batem (ambos com ou ambos sem prefixo), usa como está
++
++    model.load_state_dict(raw_state_dict)
++    return model
++
++
++if __name__ == "__main__":
++    # Teste rápido e isolado da lógica de strip, sem depender do
++    # modelo real do CascadePSP (que só existe dentro do repo clonado).
++    fake_checkpoint = {
++        "module.conv1.weight": torch.randn(3, 3),
++        "module.conv1.bias": torch.randn(3),
++    }
++    stripped = strip_module_prefix(fake_checkpoint)
++    assert list(stripped.keys()) == ["conv1.weight", "conv1.bias"]
++    print("strip_module_prefix funcionando corretamente.")
++    print("Chaves originais:", list(fake_checkpoint.keys()))
++    print("Chaves após strip:", list(stripped.keys()))
+\ No newline at end of file
+diff --git a/dataset/eucalyptus_dataset.py b/dataset/eucalyptus_dataset.py
+new file mode 100644
+index 0000000..c67bb27
+--- /dev/null
++++ b/dataset/eucalyptus_dataset.py
+@@ -0,0 +1,227 @@
++"""
++EucalyptusRefinementDataset
++
++Reescrita do dataset de fine-tuning batendo com a interface real de
++OnlineTransformDataset (dataset/online_dataset.py do repo oficial).
++
++Espera a seguinte estrutura de pastas:
++
++    root/
++      satelite/amostra_0001.jpg
++      coarse/amostra_0001.png     # máscara grosseira do TerraClass
++      gt/amostra_0001.png         # máscara padrão-ouro
++
++Para cada amostra, com probabilidade `coarse_prob` a entrada "seg"
++usada no treino é a máscara coarse REAL do TerraClass; caso
++contrário, é gerada sinteticamente perturbando o GT via
++util.boundary_modification.modify_boundary -- o mesmo mecanismo
++usado no OnlineTransformDataset original, com o mesmo intervalo de
++iou_target ([0.8, 1.0]) usado por eles.
++
++Este arquivo deve ficar dentro da pasta dataset/ do repositório
++clonado do CascadePSP, ao lado de online_dataset.py, para que os
++imports relativos (dataset.reseed, util.boundary_modification)
++funcionem exatamente como no restante do projeto.
++"""
++
++import os
++from os import path
++import random
++
++import numpy as np
++from PIL import Image
++from torchvision import transforms
++from torch.utils.data.dataset import Dataset
++
++from dataset.reseed import reseed
++import util.boundary_modification as boundary_modification
++
++seg_normalization = transforms.Normalize(
++    mean=[0.5],
++    std=[0.5],
++)
++
++
++class EucalyptusRefinementDataset(Dataset):
++    def __init__(self, root, coarse_prob=0.5, need_name=False,
++                 iou_min=0.8, iou_max=1.0, perturb=True, file_list=None):
++        """
++        root: pasta contendo satelite/, coarse/, gt/
++        coarse_prob: probabilidade de usar a máscara coarse real do
++                     TerraClass como entrada "seg"; o complemento
++                     (1 - coarse_prob) usa a perturbação sintética
++                     do GT, igual ao OnlineTransformDataset original.
++        perturb: se True, usa RandomCrop+Flip+ColorJitter (treino);
++                 se False, usa Resize+CenterCrop determinístico
++                 (validação) -- mesma convenção do dataset original.
++        file_list: lista opcional de nomes de arquivo (ex.:
++                   'amostra_0001.jpg') já pré-selecionados. Quando
++                   fornecida, o diretório NÃO é escaneado -- usa-se
++                   exatamente essa lista. É o que permite fazer um
++                   split treino/val programático a partir de uma
++                   única pasta, sem duplicar arquivos em disco (ver
++                   make_train_val_split abaixo).
++        """
++        self.root = root
++        self.coarse_prob = coarse_prob
++        self.need_name = need_name
++        self.iou_min = iou_min
++        self.iou_max = iou_max
++
++        if file_list is not None:
++            self.im_list = list(file_list)
++        else:
++            sat_dir = path.join(root, 'satelite')
++            self.im_list = sorted(
++                im for im in os.listdir(sat_dir) if im.lower().endswith('.tif')
++            )
++        print('%d images found' % len(self.im_list))
++
++        if perturb:
++            self.bilinear_dual_transform = transforms.Compose([
++                transforms.RandomCrop((224, 224), pad_if_needed=True),
++                transforms.RandomHorizontalFlip(),
++            ])
++            self.bilinear_dual_transform_im = transforms.Compose([
++                transforms.RandomCrop((224, 224), pad_if_needed=True),
++                transforms.RandomHorizontalFlip(),
++            ])
++            self.im_transform = transforms.Compose([
++                transforms.ColorJitter(0.2, 0.05, 0.05, 0),
++                transforms.RandomGrayscale(),
++                transforms.ToTensor(),
++                transforms.Normalize(
++                    mean=[0.485, 0.456, 0.406],
++                    std=[0.229, 0.224, 0.225],
++                ),
++            ])
++        else:
++            self.bilinear_dual_transform = transforms.Compose([
++                transforms.Resize(224, interpolation=Image.NEAREST),
++                transforms.CenterCrop(224),
++            ])
++            self.bilinear_dual_transform_im = transforms.Compose([
++                transforms.Resize(224, interpolation=Image.BILINEAR),
++                transforms.CenterCrop(224),
++            ])
++            self.im_transform = transforms.Compose([
++                transforms.ToTensor(),
++                transforms.Normalize(
++                    mean=[0.485, 0.456, 0.406],
++                    std=[0.229, 0.224, 0.225],
++                ),
++            ])
++
++        self.gt_transform = transforms.Compose([
++            transforms.ToTensor(),
++        ])
++
++        self.seg_transform = transforms.Compose([
++            transforms.ToTensor(),
++            seg_normalization,
++        ])
++
++    def __getitem__(self, idx):
++        name = self.im_list[idx]
++        base = name[:-4]  # remove '.jpg'
++
++        im = Image.open(path.join(self.root, 'satelite', name)).convert('RGB')
++        gt = Image.open(path.join(self.root, 'gt', base + '.tif')).convert('L')
++        coarse = Image.open(path.join(self.root, 'coarse', base + '.tif')).convert('L')
++
++        # mesmo seed para im, gt e coarse => crop/flip cai no mesmo
++        # lugar nas três, mantendo o alinhamento espacial entre elas
++        seed = np.random.randint(2147483647)
++
++        reseed(seed)
++        im = self.bilinear_dual_transform_im(im)
++
++        reseed(seed)
++        gt = self.bilinear_dual_transform(gt)
++
++        reseed(seed)
++        coarse = self.bilinear_dual_transform(coarse)
++
++        # --- decide a origem da máscara de entrada (seg) ---
++        use_real_coarse = random.random() < self.coarse_prob
++
++        if use_real_coarse:
++            seg = coarse
++        else:
++            iou_target = np.random.rand() * (self.iou_max - self.iou_min) + self.iou_min
++            seg_arr = boundary_modification.modify_boundary(
++                (np.array(gt) > 0.5).astype('uint8') * 255,
++                iou_target=iou_target,
++            )
++            seg = Image.fromarray(seg_arr)
++
++        im = self.im_transform(im)
++        gt = self.gt_transform(gt)
++        seg = self.seg_transform(seg)
++
++        if self.need_name:
++            return im, seg, gt, base
++        else:
++            return im, seg, gt
++
++    def __len__(self):
++        return len(self.im_list)
++
++
++def make_train_val_split(root, val_fraction=0.2, seed=42,
++                          coarse_prob_train=0.5, coarse_prob_val=1.0):
++    """
++    Cria os datasets de treino e validação a partir de UMA ÚNICA pasta
++    'root' (contendo satelite/, coarse/, gt/), sem precisar duplicar
++    arquivos em disco. O split é embaralhado com `seed` fixo, para
++    ser reprodutível entre execuções.
++
++    Validação sempre usa coarse_prob=1.0 por padrão (máscara coarse
++    real do TerraClass), pois é o cenário que reflete o uso real do
++    modelo em teste -- misturar perturbação sintética na validação
++    mediria uma coisa que não é o objetivo final.
++
++    Uso:
++        train_dataset, val_dataset = make_train_val_split(
++            'data/eucalyptus_tcc', val_fraction=0.2, seed=42,
++        )
++    """
++    sat_dir = path.join(root, 'satelite')
++    all_files = sorted(
++        im for im in os.listdir(sat_dir) if im.lower().endswith('.tif')
++    )
++
++    rng = random.Random(seed)  # gerador próprio, não mexe no estado global de random
++    shuffled = all_files.copy()
++    rng.shuffle(shuffled)
++
++    n_val = max(1, int(round(len(shuffled) * val_fraction)))
++    val_files = sorted(shuffled[:n_val])
++    train_files = sorted(shuffled[n_val:])
++
++    print('Split: %d treino / %d validação (de %d amostras totais, seed=%d)' %
++          (len(train_files), len(val_files), len(all_files), seed))
++
++    # checagem de sanidade: nenhuma amostra deve aparecer nos dois splits
++    assert set(train_files).isdisjoint(set(val_files)), \
++        'Vazamento de dados detectado: alguma amostra está em treino E validação'
++
++    train_dataset = EucalyptusRefinementDataset(
++        root=root, coarse_prob=coarse_prob_train, perturb=True,
++        file_list=train_files,
++    )
++    val_dataset = EucalyptusRefinementDataset(
++        root=root, coarse_prob=coarse_prob_val, perturb=False,
++        file_list=val_files,
++    )
++    return train_dataset, val_dataset
++
++
++if __name__ == '__main__':
++    # Teste rápido: espera uma pasta data/eucalyptus_tcc_train com
++    # satelite/, coarse/ e gt/ dentro do repo clonado.
++    d = EucalyptusRefinementDataset('data/eucalyptus_tcc_train', coarse_prob=0.5)
++    im, seg, gt = d[0]
++    print('im:', im.shape, im.min().item(), im.max().item())
++    print('seg:', seg.shape, seg.min().item(), seg.max().item())
++    print('gt:', gt.shape, gt.min().item(), gt.max().item())
+\ No newline at end of file
+diff --git a/scripts/convert_eucalyptus_dataset.py b/scripts/convert_eucalyptus_dataset.py
+new file mode 100644
+index 0000000..600faeb
+--- /dev/null
++++ b/scripts/convert_eucalyptus_dataset.py
+@@ -0,0 +1,134 @@
++#!/usr/bin/env python3
++"""Convert the Eucalyptus GeoTIFF dataset to the CascadePSP pair format.
++
++The source dataset contains satellite images and gold-standard masks in
++separate directories.  CascadePSP expects an RGB JPEG and a binary PNG mask
++with the same basename in a single dataset directory.
++"""
++
++from __future__ import annotations
++
++import argparse
++import sys
++from pathlib import Path
++
++import numpy as np
++from PIL import Image
++
++
++SCRIPT_DIR = Path(__file__).resolve().parent
++CASCADEPSP_DIR = SCRIPT_DIR.parent
++WORKSPACE_DIR = CASCADEPSP_DIR.parent
++DEFAULT_SOURCE = WORKSPACE_DIR / "datasets" / "dataset_teste"
++DEFAULT_OUTPUT = CASCADEPSP_DIR / "data" / "eucalyptus_tcc"
++
++
++def tif_files_by_id(directory: Path) -> dict[int, Path]:
++    """Return numeric TIFF filenames indexed by their sample id.
++
++    Dataset files are expected to be named like ``001.tif``.  Non-TIFF files
++    (for example the accompanying ``.tfw`` files) are deliberately ignored.
++    """
++    files: dict[int, Path] = {}
++    for file_path in directory.glob("*.tif"):
++        try:
++            sample_id = int(file_path.stem)
++        except ValueError as error:
++            raise ValueError(
++                f"Nome de TIFF inválido em {directory}: {file_path.name}. "
++                "Use somente identificadores numéricos, por exemplo 001.tif."
++            ) from error
++        if sample_id in files:
++            raise ValueError(f"Identificador duplicado em {directory}: {sample_id}")
++        files[sample_id] = file_path
++    return files
++
++
++def collect_and_validate_pairs(source: Path) -> list[tuple[int, Path, Path]]:
++    """Validate all input pairs and return them ordered by sample id."""
++    satellite_dir = source / "satelite"
++    gt_dir = source / "gt"
++    for directory in (satellite_dir, gt_dir):
++        if not directory.is_dir():
++            raise FileNotFoundError(f"Diretório de origem não encontrado: {directory}")
++
++    satellites = tif_files_by_id(satellite_dir)
++    masks = tif_files_by_id(gt_dir)
++    if not satellites:
++        raise ValueError(f"Nenhuma imagem TIFF encontrada em {satellite_dir}")
++
++    satellite_ids = set(satellites)
++    mask_ids = set(masks)
++    missing_masks = sorted(satellite_ids - mask_ids)
++    missing_images = sorted(mask_ids - satellite_ids)
++    if missing_masks or missing_images:
++        messages = []
++        if missing_masks:
++            messages.append(f"sem GT: {missing_masks}")
++        if missing_images:
++            messages.append(f"sem imagem de satélite: {missing_images}")
++        raise ValueError("Pares TIFF incompatíveis: " + "; ".join(messages))
++
++    pairs = [(sample_id, satellites[sample_id], masks[sample_id]) for sample_id in sorted(satellite_ids)]
++    for sample_id, image_path, mask_path in pairs:
++        with Image.open(image_path) as image, Image.open(mask_path) as mask:
++            if image.size != mask.size:
++                raise ValueError(
++                    f"Dimensões incompatíveis na amostra {sample_id:03d}: "
++                    f"imagem {image.size}, máscara {mask.size}"
++                )
++    return pairs
++
++
++def save_pair(sample_id: int, image_path: Path, mask_path: Path, output: Path) -> None:
++    """Save one RGB JPEG and one binary grayscale PNG under a shared name."""
++    basename = f"amostra_{sample_id:04d}"
++    image_output = output / f"{basename}.jpg"
++    mask_output = output / f"{basename}.png"
++
++    with Image.open(image_path) as image:
++        image.convert("RGB").save(image_output, format="JPEG", quality=95)
++
++    with Image.open(mask_path) as mask:
++        rgb_mask = np.asarray(mask.convert("RGB"))
++        binary_mask = (np.any(rgb_mask != 0, axis=2).astype(np.uint8) * 255)
++        Image.fromarray(binary_mask, mode="L").save(mask_output, format="PNG")
++
++
++def parse_args() -> argparse.Namespace:
++    parser = argparse.ArgumentParser(description=__doc__)
++    parser.add_argument(
++        "--source",
++        type=Path,
++        default=DEFAULT_SOURCE,
++        help=f"diretório com satelite/ e gt/ (padrão: {DEFAULT_SOURCE})",
++    )
++    parser.add_argument(
++        "--output",
++        type=Path,
++        default=DEFAULT_OUTPUT,
++        help=f"diretório dos pares JPEG/PNG (padrão: {DEFAULT_OUTPUT})",
++    )
++    return parser.parse_args()
++
++
++def main() -> int:
++    args = parse_args()
++    source = args.source.resolve()
++    output = args.output.resolve()
++
++    try:
++        pairs = collect_and_validate_pairs(source)
++        output.mkdir(parents=True, exist_ok=True)
++        for sample_id, image_path, mask_path in pairs:
++            save_pair(sample_id, image_path, mask_path, output)
++    except (FileNotFoundError, ValueError, OSError) as error:
++        print(f"Erro: {error}", file=sys.stderr)
++        return 1
++
++    print(f"{len(pairs)} pares gerados em {output}")
++    return 0
++
++
++if __name__ == "__main__":
++    raise SystemExit(main())
+diff --git a/train_finetune.py b/train_finetune.py
+new file mode 100644
+index 0000000..ed583f4
+--- /dev/null
++++ b/train_finetune.py
+@@ -0,0 +1,504 @@
++"""
++train.py adaptado para fine-tuning do CascadePSP no domínio de
++silvicultura (TerraClass + padrao-ouro).
++
++Baseado no train.py original enviado pelo usuário. Mudancas:
++  1. Dataset trocado: ConcatDataset([fss, duts, ecssd, msra]) ->
++     make_train_val_split, que gera train_dataset e val_dataset a
++     partir de UMA ÚNICA pasta (data/eucalyptus_tcc), com split
++     reprodutível via seed fixo. O script original não tinha
++     nenhuma validação -- foi inserida manualmente (ver item 3).
++  2. Removido nn.DataParallel(device_ids=[0,1]) -- só 1 GPU disponível
++     (RTX 5060, 8GB). Checkpoint carregado via load_checkpoint_safely
++     para lidar com o prefixo 'module.' independentemente de como foi
++     salvo.
++  3. Loop de validação inserido manualmente a cada `val_interval`
++     iterações -- o script original não fazia nenhuma validação.
++  4. Mixed precision (torch.cuda.amp) adicionado como opção, para
++     caber em 8GB de VRAM com batch size um pouco maior.
++  5. Early stopping e checkpoint do melhor modelo adicionados com base
++     na IoU final de validação.
++
++O congelamento parcial é controlado por ``FREEZE_STRATEGY``. A
++estratégia ``'B'`` congela o backbone ResNet-50 e os ramos de pooling
++multi-escala do PSP, mas mantém treináveis o bottleneck do PSP, os
++blocos de upsampling e as cabeças de predição.
++"""
++
++import cv2
++import numpy as np
++from pathlib import Path
++import torch
++import torch.nn as nn
++from torch import optim
++from torch.cuda.amp import autocast, GradScaler
++from torch.utils.data import DataLoader, Dataset
++
++from models.psp.pspnet import PSPNet
++from models.sobel_op import SobelComputer
++from dataset import make_train_val_split
++from util.logger import BoardLogger, fix_width_trunc
++from util.model_saver import ModelSaver
++from util.hyper_para import HyperParameters
++from util.log_integrator import Integrator
++from util.metrics_compute import (
++    compute_loss_and_metrics,
++    iou_hooks_final_only,
++    iou_hooks_to_be_used,
++)
++from util.image_saver import vis_prediction
++from checkpoint_utils import load_checkpoint_safely  # utilitário feito anteriormente
++
++import time
++import os
++import datetime
++import gc
++import sys
++from pathlib import Path
++
++
++SEGMENTATION_REFINEMENT_ROOT = Path(__file__).resolve().parent / 'segmentation-refinement'
++if str(SEGMENTATION_REFINEMENT_ROOT) not in sys.path:
++    sys.path.insert(0, str(SEGMENTATION_REFINEMENT_ROOT))
++
++from segmentation_refinement.eval_helper import process_im_single_pass
++
++torch.backends.cudnn.benchmark = True
++
++# ==========================================
++# Configuração adicional específica deste fine-tuning
++# (não faz parte do HyperParameters original -- ajuste à mão aqui)
++# ==========================================
++USE_AMP = True            # mixed precision, recomendado para 8GB
++VAL_INTERVAL = 200         # validação em resolução completa é mais custosa
++VALIDATION_L = 1000        # igual à inferência final; cabe com margem em 8 GB
++COARSE_PROB_TRAIN = 0.5    # metade dos batches vê a máscara coarse real
++COARSE_PROB_VAL = 1.0      # validação sempre no cenário real de teste
++EARLY_STOP_PATIENCE = 3    # 3 x 400 = 1200 iterações sem melhoria
++EARLY_STOP_MIN_DELTA = 1e-4  # ganho mínimo de IoU para renovar a paciência
++SAVE_IMAGE_INTERVAL = VAL_INTERVAL
++REPORT_INTERVAL = 50
++
++# Parse command line arguments
++para = HyperParameters()
++para.parse()
++
++# Logging
++if para['id'].lower() != 'null':
++    long_id = '%s_%s' % (para['id'], datetime.datetime.now().strftime('%Y-%m-%d_%H:%M:%S'))
++else:
++    long_id = None
++
++# Os writers vivem somente em ``train`` e ``val``. Um writer adicional
++# em ``log/<id>`` seria interpretado pelo TensorBoard como um terceiro run.
++# Métricas compartilhadas usam a mesma tag nos dois writers para aparecerem
++# sobrepostas no TensorBoard.
++train_logger = BoardLogger('%s/train' % long_id if long_id is not None else None)
++val_logger = BoardLogger('%s/val' % long_id if long_id is not None else None)
++train_logger.log_string('hyperpara', str(para))
++
++
++class FlatIntegrator(Integrator):
++    """
++    Igual ao Integrator original, mas grava cada métrica com o NOME
++    PURO da métrica (ex.: 'total_loss'), sem prefixar 'train/' ou
++    'val/' na tag. A separação treino/validação passa a vir de CADA
++    UM ter seu próprio SummaryWriter, apontando para uma subpasta
++    diferente (log/<id>/train e log/<id>/val) dentro do mesmo
++    experimento -- assim o TensorBoard trata como dois "runs" que
++    compartilham as mesmas tags, e sobrepõe as curvas no mesmo
++    gráfico automaticamente (em vez de criar gráficos separados,
++    como acontecia com train/total_loss vs val/total_loss).
++    """
++    def finalize(self, label, iter, f=None):
++        for hook in self.hooks:
++            k, v = hook(self.values)
++            self.add_tensor(k, v)
++
++        averages = {}
++        for k, v in self.values.items():
++            avg = v / self.counts[k]
++            averages[k] = avg
++            text = 'It {:8d} [{:5s}] [{:19s}]: {:s}'.format(
++                iter, label.upper(), k, fix_width_trunc(avg))
++            print(text)
++            if f is not None:
++                f.write(text + '\n')
++                f.flush()
++            self.logger.log_scalar(k, avg, iter)
++
++        return averages
++
++print('CUDA Device count: ', torch.cuda.device_count())
++
++# ==========================================
++# Construção do modelo -- 1 GPU, sem DataParallel
++# ==========================================
++model = PSPNet(sizes=(1, 2, 3, 6), psp_size=2048, deep_features_size=1024, backend='resnet50')
++model = model.cuda()
++
++if para['load'] is not None:
++    model = load_checkpoint_safely(model, para['load'])
++    print('Checkpoint carregado de: ', para['load'])
++
++
++def set_trainable_layers(model, strategy='B'):
++    """Configura quais camadas do CascadePSP participam do fine-tuning.
++
++    Estratégias:
++      ``'full'``: todo o modelo é treinável (comportamento original).
++      ``'A'``: congela somente o backbone ResNet-50 (``feats``).
++      ``'B'``: congela o backbone e os quatro ramos de pooling do PSP
++      (``psp.stages``), mantendo o bottleneck de fusão e os blocos de
++      reconstrução treináveis. Esta é a estratégia recomendada.
++      ``'D'``: congela o backbone e todo o módulo PSP, treinando somente
++      os blocos de upsampling e as cabeças finais.
++    """
++    # Recomeçar destravando tudo torna a função segura para testes A/B/D na
++    # mesma sessão Python.
++    for parameter in model.parameters():
++        parameter.requires_grad = True
++
++    if strategy == 'full':
++        pass
++    elif strategy == 'A':
++        for parameter in model.feats.parameters():
++            parameter.requires_grad = False
++    elif strategy == 'B':
++        for parameter in model.feats.parameters():
++            parameter.requires_grad = False
++        for parameter in model.psp.stages.parameters():
++            parameter.requires_grad = False
++    elif strategy == 'D':
++        for parameter in model.feats.parameters():
++            parameter.requires_grad = False
++        for parameter in model.psp.parameters():
++            parameter.requires_grad = False
++    else:
++        raise ValueError(
++            "strategy deve ser 'full', 'A', 'B' ou 'D'; recebido: %r" % strategy
++        )
++
++    trainable = sum(parameter.numel() for parameter in model.parameters()
++                    if parameter.requires_grad)
++    total = sum(parameter.numel() for parameter in model.parameters())
++    print('Estrategia de congelamento: %s -- %d / %d parametros treinaveis (%.1f%%)' %
++          (strategy, trainable, total, 100 * trainable / total))
++    return model
++
++
++def set_finetuning_train_mode(model):
++    """Ativa treino sem alterar estatísticas de módulos congelados.
++
++    ``requires_grad=False`` impede atualização de pesos, mas não impede
++    BatchNorm de atualizar ``running_mean`` e ``running_var`` quando o modelo
++    está em modo treino. Para a estratégia B, manter o ResNet congelado inclui
++    preservar essas estatísticas pré-treinadas.
++    """
++    model.train()
++
++    # ``feats`` é totalmente congelado nas estratégias A, B e D. Colocá-lo em
++    # eval preserva a normalização pré-treinada, sem afetar os módulos que
++    # permanecem treináveis. ``psp.stages`` não possui BatchNorm hoje, mas o
++    # mesmo tratamento o mantém congelado caso a arquitetura mude.
++    for module in (model.feats, model.psp.stages):
++        if not any(parameter.requires_grad for parameter in module.parameters()):
++            module.eval()
++
++    return model
++
++
++# Estratégia B: congela o backbone e o pooling multi-escala genérico, e
++# adapta a fusão de contexto e a reconstrução de máscara ao TerraClass.
++FREEZE_STRATEGY = 'B'
++model = set_trainable_layers(model, strategy=FREEZE_STRATEGY)
++
++# Só parâmetros treináveis entram no Adam. Isso evita que o otimizador
++# reserve estados (momentum/variância) para os módulos congelados.
++optimizer = optim.Adam(
++    filter(lambda parameter: parameter.requires_grad, model.parameters()),
++    lr=para['lr'],
++    weight_decay=para['weight_decay'],
++)
++scaler = GradScaler(enabled=USE_AMP)
++
++# ==========================================
++# Dataset: split treino/val feito programaticamente a partir de UMA
++# ÚNICA pasta ('data/eucalyptus_tcc'), com seed fixo (reprodutível,
++# sem duplicar arquivos em disco, sem risco de vazamento de dados).
++# Treino usa mistura coarse real / perturbação sintética; validação
++# usa sempre a máscara coarse real (cenário de teste real).
++# ==========================================
++VAL_FRACTION = 0.2
++SPLIT_SEED = 42
++
++train_dataset, val_dataset = make_train_val_split(
++    root=Path(__file__).resolve().parent.parent / "datasets" / "dataset_teste",
++    val_fraction=VAL_FRACTION,
++    seed=SPLIT_SEED,
++    coarse_prob_train=COARSE_PROB_TRAIN,
++    coarse_prob_val=COARSE_PROB_VAL,
++)
++
++print('Eucalyptus training size: ', len(train_dataset))
++print('Eucalyptus validation size: ', len(val_dataset))
++
++
++# For randomness: https://github.com/pytorch/pytorch/issues/5059
++def worker_init_fn(worker_id):
++    np.random.seed(np.random.get_state()[1][0] + worker_id)
++
++
++class FullResolutionValidationDataset(Dataset):
++    """Validação no mesmo pré-processamento da inferência de produção.
++
++    O treino continua com crops 224x224, conforme o CascadePSP original. Já
++    esta classe entrega as imagens inteiras e reproduz a normalização RGB, a
++    binarização da coarse e os redimensionamentos da inferência final.
++    """
++
++    def __init__(self, root, file_list):
++        self.root = Path(root)
++        self.file_list = list(file_list)
++
++    def __len__(self):
++        return len(self.file_list)
++
++    def __getitem__(self, index):
++        filename = self.file_list[index]
++        image = cv2.imread(str(self.root / 'satelite' / filename), cv2.IMREAD_COLOR)
++        coarse = cv2.imread(str(self.root / 'coarse' / filename), cv2.IMREAD_GRAYSCALE)
++        gt = cv2.imread(str(self.root / 'gt' / filename), cv2.IMREAD_GRAYSCALE)
++
++        if image is None or coarse is None or gt is None:
++            raise FileNotFoundError('Falha ao ler a amostra de validação: %s' % filename)
++
++        # A entrada da PSPNet precisa estar alinhada à coarse. O mesmo ajuste é
++        # aplicado em cascadepsp_finetune.py antes da inferência.
++        if image.shape[:2] != coarse.shape:
++            image = cv2.resize(
++                image,
++                (coarse.shape[1], coarse.shape[0]),
++                interpolation=cv2.INTER_LINEAR,
++            )
++        if gt.shape != coarse.shape:
++            gt = cv2.resize(
++                gt,
++                (coarse.shape[1], coarse.shape[0]),
++                interpolation=cv2.INTER_NEAREST,
++            )
++
++        image_rgb = cv2.cvtColor(image, cv2.COLOR_BGR2RGB)
++        image_tensor = torch.from_numpy(np.ascontiguousarray(image_rgb))
++        image_tensor = image_tensor.permute(2, 0, 1).float().div_(255.0)
++        mean = image_tensor.new_tensor((0.485, 0.456, 0.406)).view(3, 1, 1)
++        std = image_tensor.new_tensor((0.229, 0.224, 0.225)).view(3, 1, 1)
++        image_tensor = (image_tensor - mean) / std
++
++        coarse_tensor = torch.from_numpy(
++            np.ascontiguousarray((coarse > 127).astype(np.float32))
++        ).unsqueeze(0)
++        coarse_tensor = coarse_tensor * 2.0 - 1.0
++        gt_tensor = torch.from_numpy(
++            np.ascontiguousarray((gt > 127).astype(np.float32))
++        ).unsqueeze(0)
++        return image_tensor, coarse_tensor, gt_tensor
++
++
++# Dataloaders -- num_workers reduzido: dataset pequeno não precisa de 8
++train_loader = DataLoader(train_dataset, para['batch_size'], shuffle=True, num_workers=2,
++                           worker_init_fn=worker_init_fn, drop_last=True, pin_memory=True)
++full_res_val_dataset = FullResolutionValidationDataset(
++    root=val_dataset.root,
++    file_list=val_dataset.im_list,
++)
++# A inferência em 1000 px é feita uma imagem por vez para respeitar os 8 GB
++# de VRAM e reproduzir ``cascadepsp_finetune.py``.
++full_res_val_loader = DataLoader(
++    full_res_val_dataset,
++    batch_size=1,
++    shuffle=False,
++    num_workers=0,
++    pin_memory=True,
++)
++
++sobel_compute = SobelComputer()
++
++# Learning rate decay scheduling
++scheduler = optim.lr_scheduler.MultiStepLR(optimizer, para['steps'], para['gamma'])
++
++saver = ModelSaver(long_id)
++
++
++
++# ``model_best`` fica na mesma pasta dos checkpoints periódicos, por
++# exemplo: weights/<id>_<data>/model_best. O formato é um state_dict puro,
++# portanto pode ser recarregado diretamente por ``load_checkpoint_safely``.
++best_checkpoint_path = (
++    os.path.join(saver.save_path, 'model_best') if not saver.no_log else None
++)
++best_val_iou = float('-inf')
++patience_counter = 0
++early_stop = False
++
++total_epoch = int(para['iterations'] / len(train_loader) + 0.5)
++print('Actual training epoch: ', total_epoch)
++
++train_integrator = FlatIntegrator(train_logger)
++train_integrator.add_hook(iou_hooks_to_be_used)
++
++val_integrator = FlatIntegrator(val_logger)
++val_integrator.add_hook(iou_hooks_final_only)
++
++total_iter = 0
++last_time = 0
++
++
++def run_validation(total_iter):
++    """
++    Avalia a divisão de validação com o mesmo fluxo da inferência final:
++    imagem inteira, RGB e ``process_im_single_pass(..., L=1000)``. Para
++    limitar VRAM e tempo, registra somente as IoUs; as losses por escala
++    continuam disponíveis no run de treino.
++    """
++    # Após um batch de treino, gradientes e blocos reservados pelo allocator
++    # ainda ocupam VRAM. A cascata inteira em imagem grande precisa de uma
++    # margem contínua de memória, portanto liberamos ambos antes da validação.
++    optimizer.zero_grad(set_to_none=True)
++    gc.collect()
++    torch.cuda.empty_cache()
++    model.eval()
++    val_integrator.reset_except_hooks()
++    with torch.no_grad():
++        for im, seg, gt in full_res_val_loader:
++            im, seg, gt = im.cuda(), seg.cuda(), gt.cuda()
++
++            # Sem AMP aqui: o resultado deve coincidir com a inferência que
++            # gera as máscaras finais, inclusive numericamente.
++            prediction = process_im_single_pass(model, im, seg, VALIDATION_L)
++            images = {
++                'pred_224': prediction,
++                'seg': seg,
++                'gt': gt,
++            }
++            metrics = compute_loss_and_metrics(
++                images,
++                para,
++                need_loss=False,
++                has_lower_res=False,
++            )
++
++            val_integrator.add_dict(metrics)
++            del prediction, images, metrics, im, seg, gt
++
++    average_metrics = val_integrator.finalize('val', total_iter)
++    gc.collect()
++    torch.cuda.empty_cache()
++    set_finetuning_train_mode(model)
++    return average_metrics['iou/new_iou_224']
++
++
++for e in range(total_epoch):
++    if early_stop:
++        break
++
++    np.random.seed()  # reset seed
++    epoch_start_time = time.time()
++
++    # Train loop
++    model = set_finetuning_train_mode(model)
++    for im, seg, gt in train_loader:
++        im, seg, gt = im.cuda(), seg.cuda(), gt.cuda()
++
++        total_iter += 1
++
++        if total_iter % 5000 == 0:
++            saver.save_model(model, total_iter)
++
++        optimizer.zero_grad()
++
++        with autocast(enabled=USE_AMP):
++            images = model(im, seg)
++            images['im'] = im
++            images['seg'] = seg
++            images['gt'] = gt
++            sobel_compute.compute_edges(images)
++            loss_and_metrics = compute_loss_and_metrics(images, para)
++
++        train_integrator.add_dict(loss_and_metrics)
++
++        scaler.scale(loss_and_metrics['total_loss']).backward()
++        scaler.step(optimizer)
++        scaler.update()
++
++        if total_iter % REPORT_INTERVAL == 0:
++            train_logger.log_scalar('lr', scheduler.get_lr()[0], total_iter)
++            train_integrator.finalize('train', total_iter)
++            train_integrator.reset_except_hooks()
++
++        # Need to put step AFTER get_lr() for correct logging, see issue #22107 in PyTorch
++        scheduler.step()
++
++        if total_iter % SAVE_IMAGE_INTERVAL == 0:
++            train_logger.log_cv2('predict', vis_prediction(images), total_iter)
++
++        # Não retemos as ativações do batch entre iterações. Isso é essencial
++        # antes da validação em resolução completa e também reduz fragmentação
++        # no allocator CUDA ao longo do treino.
++        del images, loss_and_metrics, im, seg, gt
++
++        # --- validação periódica, inserida manualmente ---
++        if total_iter % VAL_INTERVAL == 0:
++            val_iou = run_validation(total_iter)
++
++            if val_iou > best_val_iou + EARLY_STOP_MIN_DELTA:
++                best_val_iou = val_iou
++                patience_counter = 0
++                if best_checkpoint_path is not None:
++                    saver.save_model(model, 'best')
++                    print(
++                        'Novo melhor val IoU: %.4f na iteração %d -- '
++                        'checkpoint salvo em %s'
++                        % (best_val_iou, total_iter, best_checkpoint_path)
++                    )
++            else:
++                patience_counter += 1
++                print(
++                    'Val IoU não melhorou o mínimo de %.4f '
++                    '(%.4f; melhor: %.4f). Paciência: %d/%d'
++                    % (
++                        EARLY_STOP_MIN_DELTA,
++                        val_iou,
++                        best_val_iou,
++                        patience_counter,
++                        EARLY_STOP_PATIENCE,
++                    )
++                )
++                if patience_counter >= EARLY_STOP_PATIENCE:
++                    print(
++                        'Early stopping na iteração %d. Melhor val IoU: %.4f'
++                        % (total_iter, best_val_iou)
++                    )
++                    early_stop = True
++                    break
++
++# Final save!
++saver.save_model(model, total_iter)
++if not early_stop:
++    final_val_iou = run_validation(total_iter)
++    if final_val_iou > best_val_iou + EARLY_STOP_MIN_DELTA:
++        best_val_iou = final_val_iou
++        if best_checkpoint_path is not None:
++            saver.save_model(model, 'best')
++            print(
++                'Novo melhor val IoU: %.4f na validação final -- checkpoint salvo em %s'
++                % (best_val_iou, best_checkpoint_path)
++            )
++
++if best_checkpoint_path is None:
++    print('Treino finalizado. Checkpoints desabilitados porque o id é NULL.')
++else:
++    print(
++        'Treino finalizado. Melhor val IoU: %.4f -- melhor checkpoint: %s'
++        % (best_val_iou, best_checkpoint_path)
++    )

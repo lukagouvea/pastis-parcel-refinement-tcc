@@ -1,0 +1,90 @@
+{
+  "started_at": "2026-11-02T20:14:46.894992+00:00",
+  "stages_sha256": "e596871224eada8a42d4c4a8383cf29f858430963a39925c59eb6fb039a7abef",
+  "jobs": [
+    {
+      "name": "candidate_10bands_bce_dice",
+      "status": "completed",
+      "started_at": "2026-11-02T20:14:46.895056+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_20261102/logs/01_candidate_10bands_bce_dice.log",
+      "completed_at": "2026-11-02T20:14:53.741044+00:00"
+    },
+    {
+      "name": "candidate_10bands_dice",
+      "status": "completed",
+      "started_at": "2026-11-02T20:14:53.742388+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_20261102/logs/02_candidate_10bands_dice.log",
+      "completed_at": "2026-11-02T20:14:59.123988+00:00"
+    },
+    {
+      "name": "candidate_rgb_dice",
+      "status": "completed",
+      "started_at": "2026-11-02T20:14:59.124893+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_20261102/logs/03_candidate_rgb_dice.log",
+      "completed_at": "2026-11-02T20:15:04.661235+00:00"
+    },
+    {
+      "name": "candidate_rgb_native",
+      "status": "completed",
+      "started_at": "2026-11-02T20:15:04.662933+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_20261102/logs/04_candidate_rgb_native.log",
+      "completed_at": "2026-11-02T20:15:10.655770+00:00"
+    },
+    {
+      "name": "candidate_10bands_bce",
+      "status": "failed",
+      "started_at": "2026-11-02T20:15:10.656941+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_losses_ap_ar_20261102/logs/05_candidate_10bands_bce.log"
+    },
+    {
+      "name": "candidate_10bands_bce_boundary",
+      "status": "queued"
+    },
+    {
+      "name": "candidate_10bands_bce_boundary_dice",
+      "status": "queued"
+    },
+    {
+      "name": "candidate_10bands_bce_edge",
+      "status": "queued"
+    },
+    {
+      "name": "candidate_10bands_bce_tanimoto",
+      "status": "queued"
+    },
+    {
+      "name": "candidate_10bands_native",
+      "status": "queued"
+    },
+    {
+      "name": "candidate_rgb_bce",
+      "status": "queued"
+    },
+    {
+      "name": "candidate_rgb_bce_boundary",
+      "status": "queued"
+    },
+    {
+      "name": "candidate_rgb_bce_boundary_dice",
+      "status": "queued"
+    },
+    {
+      "name": "candidate_rgb_bce_dice",
+      "status": "queued"
+    },
+    {
+      "name": "candidate_rgb_bce_edge",
+      "status": "queued"
+    },
+    {
+      "name": "candidate_rgb_bce_tanimoto",
+      "status": "queued"
+    }
+  ],
+  "status": "failed",
+  "pid": 4379,
+  "updated_at": "2026-11-02T20:15:10.656958+00:00",
+  "current_stage": "candidate_10bands_bce",
+  "error": "RuntimeError('Stage candidate_10bands_bce exited with status 1')",
+  "failed_at": "2026-11-02T20:16:53.030931+00:00"
+}

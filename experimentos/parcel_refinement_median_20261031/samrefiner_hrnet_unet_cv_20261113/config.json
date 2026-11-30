@@ -1,0 +1,133 @@
+{
+  "reference": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_cross_validation_80_20_20261112",
+  "producers": {
+    "hrnet": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/hrnet_median_oof_20261031",
+    "unet2d": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/unet2d_median_oof_20261108"
+  },
+  "seed": 42,
+  "samples_per_validation": 24,
+  "grid": [
+    {
+      "strength": 8.0,
+      "gamma": 1.0,
+      "iterations": 1
+    },
+    {
+      "strength": 8.0,
+      "gamma": 1.0,
+      "iterations": 3
+    },
+    {
+      "strength": 8.0,
+      "gamma": 1.0,
+      "iterations": 5
+    },
+    {
+      "strength": 8.0,
+      "gamma": 4.0,
+      "iterations": 1
+    },
+    {
+      "strength": 8.0,
+      "gamma": 4.0,
+      "iterations": 3
+    },
+    {
+      "strength": 8.0,
+      "gamma": 4.0,
+      "iterations": 5
+    },
+    {
+      "strength": 30.0,
+      "gamma": 1.0,
+      "iterations": 1
+    },
+    {
+      "strength": 30.0,
+      "gamma": 1.0,
+      "iterations": 3
+    },
+    {
+      "strength": 30.0,
+      "gamma": 1.0,
+      "iterations": 5
+    },
+    {
+      "strength": 30.0,
+      "gamma": 4.0,
+      "iterations": 1
+    },
+    {
+      "strength": 30.0,
+      "gamma": 4.0,
+      "iterations": 3
+    },
+    {
+      "strength": 30.0,
+      "gamma": 4.0,
+      "iterations": 5
+    },
+    {
+      "strength": 60.0,
+      "gamma": 1.0,
+      "iterations": 1
+    },
+    {
+      "strength": 60.0,
+      "gamma": 1.0,
+      "iterations": 3
+    },
+    {
+      "strength": 60.0,
+      "gamma": 1.0,
+      "iterations": 5
+    },
+    {
+      "strength": 60.0,
+      "gamma": 4.0,
+      "iterations": 1
+    },
+    {
+      "strength": 60.0,
+      "gamma": 4.0,
+      "iterations": 3
+    },
+    {
+      "strength": 60.0,
+      "gamma": 4.0,
+      "iterations": 5
+    }
+  ],
+  "backbones": [
+    "vit_b",
+    "vit_h"
+  ],
+  "rgb_bands": [
+    2,
+    1,
+    0
+  ],
+  "rgb_percentiles": [
+    2,
+    98
+  ],
+  "amp": false,
+  "checkpoint_policy": "Original pretrained SAM, no training; official full-patch SAMRefiner prompts",
+  "selection": "Per split common geometry mean over both producers; validation subset only",
+  "dependency_paths": [
+    "/workspace/pastis-refinement/.samrefiner-deps",
+    "/workspace/pastis-refinement/.promptmoe-deps"
+  ],
+  "checkpoints": {
+    "vit_b": {
+      "path": "/workspace/sam_vit_b_01ec64.pth",
+      "sha256": "ec2df62732614e57411cdcf32a23ffdf28910380d03139ee0f4fcbe91eb8c912"
+    },
+    "vit_h": {
+      "path": "/workspace/sam_vit_h_4b8939.pth",
+      "sha256": "a7bf3b02f3ebf1267aba913ff637d9a2d5c33d3173bb679e46d9f338c26f262e"
+    }
+  },
+  "indirect_test_fold_dependency": true,
+  "independent_outer_test": false
+}

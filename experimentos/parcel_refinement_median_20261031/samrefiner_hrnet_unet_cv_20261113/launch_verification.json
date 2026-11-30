@@ -1,0 +1,43 @@
+{
+  "tests_passed": 276,
+  "integration": "Search/selection/five-fold export resume/metrics/report generated and tested on small fixture",
+  "review": "Independent review completed; FastGeodis native and Python dependencies now pinned",
+  "gpu_preflights": {
+    "vit_b": {
+      "valid": true,
+      "backbone": "vit_b",
+      "official_binary_parity_iterations": [
+        1,
+        3
+      ],
+      "empty_coarse_supported": true,
+      "encoder_seconds": 0.5002707249950618,
+      "decoder_iteration_seconds": 0.06660053500672802,
+      "peak_memory_gib": 2.7364277839660645,
+      "probability_native_threshold_verified": true,
+      "checkpoint_sha256": "ec2df62732614e57411cdcf32a23ffdf28910380d03139ee0f4fcbe91eb8c912",
+      "source_sha256": "95c1926c5c841e220e9a898b3d8ba5c8f8b1114fcfc6e9ba761e041d1cc10550"
+    },
+    "vit_h": {
+      "valid": true,
+      "backbone": "vit_h",
+      "official_binary_parity_iterations": [
+        1,
+        3
+      ],
+      "empty_coarse_supported": true,
+      "encoder_seconds": 1.3364697030046955,
+      "decoder_iteration_seconds": 0.07217994059901685,
+      "peak_memory_gib": 5.634859561920166,
+      "probability_native_threshold_verified": true,
+      "checkpoint_sha256": "a7bf3b02f3ebf1267aba913ff637d9a2d5c33d3173bb679e46d9f338c26f262e",
+      "source_sha256": "95c1926c5c841e220e9a898b3d8ba5c8f8b1114fcfc6e9ba761e041d1cc10550"
+    }
+  },
+  "visual_qa": "Small-fixture table and full panel PDF rendered and inspected before launch",
+  "expected_artifacts": [
+    "visuals/paineis_e_metricas.pdf",
+    "visuals/extremos/melhor_pior_aleatorio.pdf"
+  ],
+  "waiting_policy": "Detached autonomous queue; no assistant polling while long execution runs"
+}

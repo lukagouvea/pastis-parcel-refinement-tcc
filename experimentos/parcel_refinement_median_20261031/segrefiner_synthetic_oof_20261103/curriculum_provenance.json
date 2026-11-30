@@ -1,0 +1,10 @@
+{
+  "files": {
+    "curriculum_config.json": "c71150e76b7ea5cfedab98f9c7e8ddb8c2949a412dd3f35e69e51b4406389b96",
+    "queue.json": "265ff9aba1258495001f9bc1ceadfab4940230b3d4096eb5e43af68d38c6adfc",
+    "synthetic/config.json": "3916307e29f5e0cff74707775ce0728f691607407a3b116a37ae93ebe7599926",
+    "synthetic/split_manifest.json": "a3b291905ccf3a75fb2a086b0437eaea20e67eb3ac1c3ccc10cc586fe2ccd860",
+    "synthetic/source_provenance.json": "d8154afad3ee49e87d3e22e753da7378236873378c6316480bfc3a32655826ed",
+    "synthetic/input_provenance.json": "d252612f62ed079fe14a83bb38c5c06f8667206032142fb43a8e20d0096359b9"
+  }
+}

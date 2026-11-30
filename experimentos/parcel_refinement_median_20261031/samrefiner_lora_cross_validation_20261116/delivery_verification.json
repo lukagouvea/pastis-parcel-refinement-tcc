@@ -1,0 +1,12 @@
+{
+  "status": "completed",
+  "workbook": "/home/luka-gouvea/\u00c1rea de trabalho/tcc/algoritmos/outputs/experimentos_refinamento_20261116/experimentos_refinamento.xlsx",
+  "workbook_sha256": "fc65455f53f56e6cea4b9284d1f3c1aa2615d6002c9c64952476edada3f85692",
+  "preserved_old_cells_and_formulas": true,
+  "folds": 5,
+  "unique_patches_per_comparison": 2433,
+  "new_cv_groups": 6,
+  "new_records": 24,
+  "ap_size": "all",
+  "new_gpu_cache_proofs": 4
+}

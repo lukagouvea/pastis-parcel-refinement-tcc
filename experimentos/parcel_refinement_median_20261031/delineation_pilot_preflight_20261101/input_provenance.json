@@ -1,0 +1,29 @@
+{
+  "coarse_run": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/preflight/hrnet_median_oof_20261031",
+  "initial_checkpoint": "/workspace/pastis-parcel-refinement/checkpoints/refiners/segrefiner_lr_initial.pth",
+  "initial_checkpoint_sha256": "d5806a41a4bff6f1e313d1a9dcf18d11dab28e3a8e1497871a156214cd8fe07a",
+  "files": {
+    "inputs/images/10000.npy": "c4a3a971352e7507174775108bba8710b6f698ff0dfa39a2c4bdd0e0addbf03c",
+    "inputs/targets/10000.npy": "b637f29f899682fc3284ac4af2cd237bc5b95838df812607ee94290b8ada1ac3",
+    "coarse/official_out_of_fold/masks/10000.npy": "67f1d2b003858a0728842164f05679ab338106732a9c8dc9224e8d0cc21fbcf1",
+    "coarse/official_out_of_fold/probabilities/10000.npy": "998c038e67a7f61e146addc7504b32fd6bcca55f9151d9e5ca42aac10f8778f5",
+    "coarse/official_out_of_fold/metadata/10000.json": "e82a23a92b2529ced3396f383c2ace1205cf41dba7fbda8272af9f5659a35756",
+    "inputs/images/10001.npy": "cfa5fa9a32253dc03c655bfdc7f13d4c98b396992ea0124269c7a1a34911a517",
+    "inputs/targets/10001.npy": "6fa679586b4be7a2739e3bcbc235ff7f30f6388cd62077eb673f77e994611711",
+    "coarse/official_out_of_fold/masks/10001.npy": "515c5229baa29a3486ebf5abc367098da27a2d423dc2ddc064e1a57798c8233f",
+    "coarse/official_out_of_fold/probabilities/10001.npy": "2bd575e745581aa242935e9b24751cda0b3baa1ee1ec1b91669802e9dc8c578b",
+    "coarse/official_out_of_fold/metadata/10001.json": "f8357e9a9b088b429356f9ef0670f92566b80f538759b3d71b117d23813b3a4a",
+    "inputs/images/10005.npy": "131a631e9d6905ce7ce2f18c8e9ba4036857c1af2880447ceffdf67888454abe",
+    "inputs/targets/10005.npy": "db08ffffca5fff1f2896dcc5b98a6dcd9b6c29fa2f4e25311e1b34ff0289480e",
+    "coarse/official_out_of_fold/masks/10005.npy": "b246061d20a918822ec1c8477a286ea1f9ae35e7888b8e0bab6c7326771fc32f",
+    "coarse/official_out_of_fold/probabilities/10005.npy": "ee7baab1133215f336fb1539e904189d2fbc3b0a8505df7aabfe22efd58d46d3",
+    "coarse/official_out_of_fold/metadata/10005.json": "973852a914fc9bccf389325967e449403a836e41478ff8aaa13a9004ff290f7d",
+    "inputs/images/10002.npy": "cbf503cb14d9b4e4f4221c997f07d27ca5ee7d5c157b756b646a92a0e6ecac55",
+    "inputs/targets/10002.npy": "ee22dc1e8d7954898315aa27e8b2d2cc42aae8aa15f5bb3712512550eb73e665",
+    "coarse/official_out_of_fold/masks/10002.npy": "b246061d20a918822ec1c8477a286ea1f9ae35e7888b8e0bab6c7326771fc32f",
+    "coarse/official_out_of_fold/probabilities/10002.npy": "89b7eb33e7a1343841988a0d174b56a3e99a6d81580d9bbfa513be3f99a1e018",
+    "coarse/official_out_of_fold/metadata/10002.json": "40b57af6f8cd441415adf3807548239b9af73a5f28a30fb201682c6ad85323f0"
+  },
+  "reference_source_sha256": "977a9018d41c7c8730b2f06e54946fc5c5efec824b325a23d32e57e63e077496",
+  "test_arrays_accessed": false
+}

@@ -1,0 +1,79 @@
+{
+  "candidates": [
+    {
+      "name": "rgb_synthetic_1",
+      "input": "rgb",
+      "loss": "bce",
+      "coarses_per_patch": 1,
+      "coarse_source": "synthetic"
+    },
+    {
+      "name": "10bands_synthetic_1",
+      "input": "10bands",
+      "loss": "bce",
+      "coarses_per_patch": 1,
+      "coarse_source": "synthetic"
+    },
+    {
+      "name": "rgb_synthetic_4",
+      "input": "rgb",
+      "loss": "bce",
+      "coarses_per_patch": 4,
+      "coarse_source": "synthetic"
+    },
+    {
+      "name": "10bands_synthetic_4",
+      "input": "10bands",
+      "loss": "bce",
+      "coarses_per_patch": 4,
+      "coarse_source": "synthetic"
+    },
+    {
+      "name": "rgb_synthetic_8",
+      "input": "rgb",
+      "loss": "bce",
+      "coarses_per_patch": 8,
+      "coarse_source": "synthetic"
+    },
+    {
+      "name": "10bands_synthetic_8",
+      "input": "10bands",
+      "loss": "bce",
+      "coarses_per_patch": 8,
+      "coarse_source": "synthetic"
+    },
+    {
+      "name": "rgb_synthetic_16",
+      "input": "rgb",
+      "loss": "bce",
+      "coarses_per_patch": 16,
+      "coarse_source": "synthetic"
+    },
+    {
+      "name": "10bands_synthetic_16",
+      "input": "10bands",
+      "loss": "bce",
+      "coarses_per_patch": 16,
+      "coarse_source": "synthetic"
+    },
+    {
+      "name": "rgb_oof_control",
+      "input": "rgb",
+      "loss": "bce",
+      "coarses_per_patch": 0,
+      "coarse_source": "oof"
+    },
+    {
+      "name": "10bands_oof_control",
+      "input": "10bands",
+      "loss": "bce",
+      "coarses_per_patch": 0,
+      "coarse_source": "oof"
+    }
+  ],
+  "epochs": 3,
+  "training_samples_per_epoch": 23280,
+  "batches_per_epoch": 5820,
+  "validation_patches": 482,
+  "test_evaluated": false
+}

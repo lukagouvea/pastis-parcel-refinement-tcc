@@ -1,0 +1,34 @@
+{
+  "valid": true,
+  "source_sha256": "f1f7113e42347bc2eb953e247d4b11b1b58efdd0582f09b1b625e7b41b503ba1",
+  "splits": [
+    {
+      "split": 2,
+      "test_fold": 1,
+      "validation_patch_id": 10003,
+      "checkpoint_sha256": "1a4e060a2ec5a88eb96ab90c3eeac9aebff1b80c99f1c328f33cfe5191adc40f",
+      "finite_output": true
+    },
+    {
+      "split": 3,
+      "test_fold": 2,
+      "validation_patch_id": 10000,
+      "checkpoint_sha256": "c3588d6f73b47a9724692f65296afe250ae45dff6647481c07198f941cacb3fa",
+      "finite_output": true
+    },
+    {
+      "split": 4,
+      "test_fold": 3,
+      "validation_patch_id": 10001,
+      "checkpoint_sha256": "35255ed21ba2662831aa9ec84ec1645c0e693b0f57062c635d820f3ee0871063",
+      "finite_output": true
+    },
+    {
+      "split": 5,
+      "test_fold": 4,
+      "validation_patch_id": 10005,
+      "checkpoint_sha256": "9707cbfa05107e443bae4161a93168c995c38857c28861ec3f8e5ba06395eab9",
+      "finite_output": true
+    }
+  ]
+}

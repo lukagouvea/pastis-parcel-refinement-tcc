@@ -1,0 +1,31 @@
+{
+  "valid": true,
+  "finite": true,
+  "head_update_l1": 0.010300692170858383,
+  "extra_band_updates": [
+    0.007422483991831541,
+    0.005562674254179001,
+    0.00655247550457716,
+    0.00581171503290534,
+    0.006221867632120848,
+    0.0067422110587358475,
+    0.007221868261694908
+  ],
+  "original_buffers_unchanged": true,
+  "source_provenance_sha256": "2e217ad01d0a407baac81cc2c7dc1f4a6dabe89f23fb08b361bb0c3c19e32d60",
+  "validation_bank_sha256": "8721a83947bd162ee468c49c70e7c393852e1c9bf1978481d5eb2fd7ab3e4658",
+  "peak_memory_gib": 5.826526641845703,
+  "synthetic_validation_patches": 1,
+  "producer_predictions_accessed": false,
+  "test_evaluated": false,
+  "epoch_monitoring_finite": true,
+  "monitor_rng_unchanged": true,
+  "monitoring_patches": {
+    "train": 1,
+    "validation": 1
+  },
+  "monitoring_losses": {
+    "train": 0.4410262405872345,
+    "validation": 0.2175961583852768
+  }
+}

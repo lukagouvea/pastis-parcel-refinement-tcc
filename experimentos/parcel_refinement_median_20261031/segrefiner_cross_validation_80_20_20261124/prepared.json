@@ -1,0 +1,7 @@
+{
+  "prepared_at": "2026-11-25T01:38:10.251960+00:00",
+  "split1_retrained": false,
+  "coarse_parity": true,
+  "archive_parity": true,
+  "first_gpu_stage": "split_1_native_parity"
+}

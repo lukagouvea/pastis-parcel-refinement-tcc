@@ -1,0 +1,28 @@
+{
+  "base_config_file": "configs/segrefiner_synthetic_oof.json",
+  "initial_checkpoint_sha256": "d5806a41a4bff6f1e313d1a9dcf18d11dab28e3a8e1497871a156214cd8fe07a",
+  "image_channels": 10,
+  "synthetic_repeats": 4,
+  "learning_rate": 3e-06,
+  "validation_seed": 1729,
+  "validation_identity_probability": 0.05,
+  "selection_metric": "mean_iou_boundary_iou",
+  "test_hrnet_checkpoint_sha256": "628db1d0a95c89e2993de4c16664f9046757a81bad44e11eceb943d855e6fd60",
+  "cases": [
+    {
+      "name": "long_60",
+      "epochs": 60,
+      "early_stopping": false,
+      "patience": 6
+    }
+  ],
+  "synthetic_generator": "model_agnostic_v2",
+  "stress_seed": 1733,
+  "execution_mode": "single_60",
+  "epoch_logging": {
+    "version": "epoch_aligned_v1",
+    "batch_scalars": false,
+    "train_monitor_seed": 1741,
+    "retain_epoch_predictions": false
+  }
+}

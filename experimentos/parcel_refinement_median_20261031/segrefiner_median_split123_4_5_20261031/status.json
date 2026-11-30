@@ -1,0 +1,8 @@
+{
+  "status": "completed",
+  "phase": "run",
+  "pid": 1171,
+  "started_at": "2026-11-01T07:37:19.781191+00:00",
+  "smoke_test": false,
+  "completed_at": "2026-11-01T17:00:40.772627+00:00"
+}

@@ -1,0 +1,37 @@
+{
+  "tests_passed": 279,
+  "independent_review": "No blocking findings",
+  "model": "segrefiner",
+  "cross_validation": false,
+  "pretraining_reused": {
+    "epochs_completed": 60,
+    "selected_epoch": 18,
+    "source": "segrefiner_agnostic_v2_60_20261107"
+  },
+  "gpu_preflight": {
+    "valid": true,
+    "loss": "bce_edge",
+    "sources": [
+      "hrnet_oof",
+      "unet2d_oof",
+      "synthetic_strong"
+    ],
+    "head_update_l1": 0.001151250209659338,
+    "extra_band_updates": [
+      0.0011519256513565779,
+      0.0011517406674101949,
+      0.0011518311221152544,
+      0.0011519076069816947,
+      0.0011518793180584908,
+      0.0011518688406795263,
+      0.001151869772002101
+    ],
+    "frozen_input_filters_unchanged": true,
+    "peak_memory_gib": 5.151853084564209
+  },
+  "estimated_hours": [
+    3,
+    5
+  ],
+  "waiting_policy": "Detached queue; no assistant polling while training waits"
+}

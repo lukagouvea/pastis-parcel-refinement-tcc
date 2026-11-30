@@ -1,0 +1,11 @@
+{
+  "status": "completed",
+  "splits": 5,
+  "outputs": {
+    "metrics_per_fold.csv": "6a0f382ddec0d112c47ac4e5a2002308d6dfaf1f6ead1eefeba64e13a20567fa",
+    "metrics_mean_std.csv": "ffe4de81bd9c12efbc13e323c7876df76ef47c904fc1d860a356fbeb69078b21",
+    "metrics_per_patch.csv": "cb7e0d289719b4be70ac72beaa3e047ad847fd6b0407ccf25cd3ae945f9ba9da",
+    "results.md": "166164f22a4b1d7d5c6402bc8ffed1b385a30177979d0146b9957d655f5e63cd"
+  },
+  "completed_at": "2026-11-29T20:33:57.528961+00:00"
+}

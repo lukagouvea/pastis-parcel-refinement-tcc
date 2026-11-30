@@ -1,0 +1,7 @@
+{
+  "baseline": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_hrnet_unet_oof80_strong20_20261110",
+  "losses": [
+    "gdl",
+    "bce_edge"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "root": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_agnostic_v2_60_20261109",
+  "verified_at": "2026-11-10T01:04:37.242182+00:00",
+  "verification_command_exit_code": 0,
+  "summary_sha256": "0a0ded2beb11a441af4d805d5455d988394269b64ce327c027cc1b4cba67fccd",
+  "completion_sha256": "cc386cd6212fe2eb86a503362236f46ffe507d521e77d9edfc470a586edc2c94",
+  "checkpoint_sha256": "084175768af19192dbdfd41154577b1aeee1ddc61d06231c22454536264f2218",
+  "same_checkpoint_for_both_producers": true,
+  "epochs_completed": 60,
+  "best_epoch": 43,
+  "patches_per_test": 496,
+  "elapsed_seconds": 17629.555353
+}

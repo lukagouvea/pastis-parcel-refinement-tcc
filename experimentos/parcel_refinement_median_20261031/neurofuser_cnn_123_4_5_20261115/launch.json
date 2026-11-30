@@ -1,0 +1,13 @@
+{
+  "container": "pastis-median-campaign",
+  "mode": "detached",
+  "started_at": "2026-11-15T18:10:18.737075+00:00",
+  "pipeline": [
+    "training100epochs",
+    "fold5_export",
+    "coarse_audit",
+    "fixed_cascade_bce_edge",
+    "paired_metrics_report"
+  ],
+  "no_active_agent_monitoring": true
+}

@@ -1,0 +1,33 @@
+{
+  "status": "completed",
+  "synthetic": {
+    "completed_epoch": 5,
+    "best_epoch": 1,
+    "best_score": 0.7277194194420389,
+    "final_stage": "decoder",
+    "test_evaluated": false,
+    "training_source": "synthetic",
+    "training_samples_per_epoch": 11640,
+    "initial_checkpoint_sha256": "d5806a41a4bff6f1e313d1a9dcf18d11dab28e3a8e1497871a156214cd8fe07a"
+  },
+  "oof": {
+    "completed_epoch": 17,
+    "best_epoch": 0,
+    "best_score": 0.7277194194420389,
+    "final_stage": "late_encoder",
+    "test_evaluated": false,
+    "training_source": "oof",
+    "training_samples_per_epoch": 1455,
+    "initial_checkpoint_sha256": "a3408bc8fbb061167fe0e913783a66b6e76f7ccb81843c5d92eec83ed7a981e4"
+  },
+  "handoff": {
+    "initial_checkpoint": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_oof_20261103/synthetic/best_model.pth",
+    "initial_checkpoint_sha256": "a3408bc8fbb061167fe0e913783a66b6e76f7ccb81843c5d92eec83ed7a981e4",
+    "selected_epoch": 1,
+    "selection_source": "real_oof_validation_fold_4",
+    "training_summary_sha256": "1234d13cbd15de62e291a3e7d265b965ba3c1c38ced113dfb3d7bdf16500882d",
+    "optimizer_transferred": false
+  },
+  "test_evaluated": true,
+  "test_metrics": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_synthetic_oof_20261103/oof/test/metrics.json"
+}

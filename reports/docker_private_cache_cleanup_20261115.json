@@ -1,0 +1,30 @@
+{
+  "completed_at": "2026-11-16T02:36:20.434558+00:00",
+  "selected_records_removed": 931,
+  "docker_reported_reclaimed": "13.36GB",
+  "preserved": {
+    "containers": 17,
+    "running_containers": 10,
+    "images": 21,
+    "volumes": 315
+  },
+  "missing": {
+    "containers": [],
+    "running_containers": [],
+    "images": [],
+    "volumes": []
+  },
+  "free_before_bytes": {
+    "/": 3641999360,
+    "/mnt/ssd1tb": 85675024384
+  },
+  "free_after_bytes": {
+    "/": 17008742400,
+    "/mnt/ssd1tb": 85672386560
+  },
+  "filesystem_delta_bytes": {
+    "/": 13366743040,
+    "/mnt/ssd1tb": -2637824
+  },
+  "remaining_private_cache_records": 0
+}

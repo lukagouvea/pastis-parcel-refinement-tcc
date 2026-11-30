@@ -1,0 +1,69 @@
+{
+  "valid": true,
+  "models": {
+    "cascade": {
+      "finite": true,
+      "warm_start_verified": true,
+      "head_update_l1": 0.0007199645042419434,
+      "extra_band_updates": [
+        0.07055256515741348,
+        0.07054851949214935,
+        0.07055160403251648,
+        0.0705515667796135,
+        0.07055146992206573,
+        0.07055105268955231,
+        0.07053758203983307
+      ],
+      "sources": [
+        "unet2d_oof",
+        "unet2d_oof",
+        "synthetic_strong",
+        "unet2d_oof"
+      ],
+      "optimization": {
+        "loss_components": {
+          "loss": 0.6858550310134888,
+          "bce": 0.6858550310134888,
+          "l1": 0.0,
+          "l2": 0.0,
+          "sobel": 0.0
+        },
+        "updates": 1,
+        "skipped_steps": 0,
+        "seconds": 1.5446340769995004
+      },
+      "batch_seconds": 1.545775008999044,
+      "validation_patch_seconds": 0.13792710901179817,
+      "peak_memory_gib": 1.4571661949157715
+    },
+    "segrefiner": {
+      "finite": true,
+      "warm_start_verified": true,
+      "head_update_l1": 0.0011512578930705786,
+      "extra_band_updates": [
+        0.0011519467225298285,
+        0.0011518842075020075,
+        0.0011518525425344706,
+        0.0011517738457769156,
+        0.0011518568499013782,
+        0.0011518232058733702,
+        0.0011517172679305077
+      ],
+      "sources": [
+        "unet2d_oof",
+        "synthetic_strong",
+        "unet2d_oof"
+      ],
+      "optimization": {
+        "loss": 0.28932952880859375,
+        "bce": 0.28932952880859375,
+        "texture": 0.07135692238807678,
+        "seconds": 0.6239640910062008
+      },
+      "batch_seconds": 0.6387928019976243,
+      "validation_patch_seconds": 0.8812124510004651,
+      "peak_memory_gib": 5.152582168579102
+    }
+  },
+  "source_sha256": "8167faa600f447722a95fc5635c86aa9789839485bce1568b42d551c31d603a8"
+}

@@ -1,0 +1,95 @@
+{
+  "started_at": "2026-11-13T19:44:42.173314+00:00",
+  "stages_sha256": "0ced23f025ace627b4e7b2dc2dc2ca8687cf010639e58d782875873bee1276b9",
+  "jobs": [
+    {
+      "name": "preflight_vit_b",
+      "status": "completed",
+      "started_at": "2026-11-13T19:44:42.173355+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_hrnet_unet_cv_20261113/logs/01_preflight_vit_b.log",
+      "completed_at": "2026-11-13T19:44:51.539413+00:00"
+    },
+    {
+      "name": "preflight_vit_h",
+      "status": "completed",
+      "started_at": "2026-11-13T19:44:51.557945+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_hrnet_unet_cv_20261113/logs/02_preflight_vit_h.log",
+      "completed_at": "2026-11-13T19:45:15.644105+00:00"
+    },
+    {
+      "name": "grid_vit_b",
+      "status": "completed",
+      "started_at": "2026-11-13T19:45:15.646774+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_hrnet_unet_cv_20261113/logs/03_grid_vit_b.log",
+      "completed_at": "2026-11-13T19:46:50.509420+00:00"
+    },
+    {
+      "name": "grid_vit_h",
+      "status": "completed",
+      "started_at": "2026-11-13T19:46:50.510476+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_hrnet_unet_cv_20261113/logs/04_grid_vit_h.log",
+      "completed_at": "2026-11-13T19:49:56.994443+00:00"
+    },
+    {
+      "name": "select",
+      "status": "completed",
+      "started_at": "2026-11-13T19:49:56.996865+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_hrnet_unet_cv_20261113/logs/05_select.log",
+      "completed_at": "2026-11-13T19:50:03.043984+00:00"
+    },
+    {
+      "name": "test_1",
+      "status": "completed",
+      "started_at": "2026-11-13T19:50:03.046589+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_hrnet_unet_cv_20261113/logs/06_test_1.log",
+      "completed_at": "2026-11-13T19:52:45.838302+00:00"
+    },
+    {
+      "name": "test_2",
+      "status": "completed",
+      "started_at": "2026-11-13T19:52:45.840619+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_hrnet_unet_cv_20261113/logs/07_test_2.log",
+      "completed_at": "2026-11-13T19:55:26.179401+00:00"
+    },
+    {
+      "name": "test_3",
+      "status": "completed",
+      "started_at": "2026-11-13T19:55:26.183618+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_hrnet_unet_cv_20261113/logs/08_test_3.log",
+      "completed_at": "2026-11-13T19:58:15.829226+00:00"
+    },
+    {
+      "name": "test_4",
+      "status": "completed",
+      "started_at": "2026-11-13T19:58:15.855541+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_hrnet_unet_cv_20261113/logs/09_test_4.log",
+      "completed_at": "2026-11-13T20:00:49.829170+00:00"
+    },
+    {
+      "name": "test_5",
+      "status": "completed",
+      "started_at": "2026-11-13T20:00:49.834471+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_hrnet_unet_cv_20261113/logs/10_test_5.log",
+      "completed_at": "2026-11-13T20:03:26.273848+00:00"
+    },
+    {
+      "name": "summary",
+      "status": "completed",
+      "started_at": "2026-11-13T20:03:26.276375+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_hrnet_unet_cv_20261113/logs/11_summary.log",
+      "completed_at": "2026-11-13T20:03:36.827225+00:00"
+    },
+    {
+      "name": "visuals",
+      "status": "completed",
+      "started_at": "2026-11-13T20:03:36.829704+00:00",
+      "log": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/samrefiner_hrnet_unet_cv_20261113/logs/12_visuals.log",
+      "completed_at": "2026-11-13T20:03:48.658405+00:00"
+    }
+  ],
+  "status": "completed",
+  "pid": 5907,
+  "updated_at": "2026-11-13T20:03:36.829713+00:00",
+  "current_stage": "visuals",
+  "completed_at": "2026-11-13T20:03:48.660613+00:00"
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "pid": 16337,
+    "command": [
+      "/opt/venv/bin/python3.11",
+      "/opt/venv/bin/tensorboard",
+      "--logdir",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_agnostic_v2_60_20261107/tensorboard/long_60/curves",
+      "--host",
+      "0.0.0.0",
+      "--port",
+      "6007",
+      "--load_fast=false",
+      "--reload_interval=15",
+      "--samples_per_plugin=scalars=1000",
+      "--window_title",
+      "SegRefiner v2 - 60 epocas"
+    ]
+  }
+]

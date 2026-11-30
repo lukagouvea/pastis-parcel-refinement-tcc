@@ -1,0 +1,20 @@
+{
+  "dataset_root": "/data/pastis",
+  "folds": [1, 2, 3, 4, 5],
+  "epochs": 100,
+  "batch_size": 4,
+  "eval_batch_size": 4,
+  "learning_rate": 0.001,
+  "auxiliary_weight": 0.4,
+  "seed": 1,
+  "num_workers": 2,
+  "cpu_threads": 4,
+  "precision": "bf16",
+  "tensorboard_images": 4,
+  "log_every": 25,
+  "max_samples": null,
+  "timestamp_index": 0,
+  "bands": ["B02", "B03", "B04", "B05", "B06", "B07", "B08", "B8A", "B11", "B12"],
+  "margin": {"window": 2, "stride": 1, "mark": "all valid pixels", "void_ids": "ignored", "overlap": "union"},
+  "evaluation": {"void": 19, "positive": 1, "margin_to_background": true, "ap_ar_iou": 0.5, "ap_ar_match": "strictly greater", "ap_ar_connectivity": 8, "ap_ar_aggregation": "mean per patch", "gtc_connectivity": 4, "gtc_aggregation": "prediction area weighted"}
+}

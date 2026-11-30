@@ -1,0 +1,41 @@
+{
+  "created_at": "2026-11-01T19:40:28.280761+00:00",
+  "candidates": [
+    {
+      "name": "dice",
+      "texture_weight": 0.0,
+      "tanimoto_weight": 0.0,
+      "bce_weight": 0.0,
+      "dice_weight": 1.0
+    },
+    {
+      "name": "bce_dice",
+      "texture_weight": 0.0,
+      "tanimoto_weight": 0.0,
+      "dice_weight": 1.0
+    },
+    {
+      "name": "bce_boundary",
+      "texture_weight": 0.0,
+      "tanimoto_weight": 0.0,
+      "boundary_weight": 1.0
+    },
+    {
+      "name": "bce_boundary_dice",
+      "texture_weight": 0.0,
+      "tanimoto_weight": 0.0,
+      "boundary_dice_weight": 1.0
+    },
+    {
+      "name": "bce_edge",
+      "texture_weight": 0.0,
+      "tanimoto_weight": 0.0,
+      "edge_weight": 1.0
+    }
+  ],
+  "epochs_per_candidate": 1,
+  "train_patches": 3,
+  "subset_validation_patches": 1,
+  "full_validation_patches": 1,
+  "test_evaluated": false
+}

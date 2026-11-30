@@ -1,0 +1,29 @@
+% Gerado por scripts/parcelas/ablacoes.py.
+\begin{table}[htbp]
+\centering
+\caption{Triagens curtas do SegRefiner na partição de validação do fold experimental 1.}
+\label{tab:triagem_segrefiner}
+\footnotesize
+\renewcommand{\arraystretch}{1.12}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}Xrrrr@{}}
+\toprule
+Configuração & IoU & BIoU & AP$_{50}$ & AR$_{50}$ \\
+\midrule
+Máscara inicial (HRNet) & $71{,}39$ & $74{,}18$ & $34{,}37$ & $42{,}55$ \\
+\midrule
+BCE + 5 $\times$ textura & $71{,}39$ & $73{,}94$ & $30{,}13$ & $42{,}23$ \\
+BCE + 1 $\times$ textura & $71{,}37$ & $74{,}01$ & $30{,}66$ & $42{,}40$ \\
+BCE & $71{,}37$ & $74{,}03$ & $30{,}98$ & $42{,}49$ \\
+BCE + Tanimoto & $71{,}37$ & $74{,}03$ & $30{,}80$ & $42{,}46$ \\
+Dice & $71{,}35$ & $73{,}90$ & $28{,}74$ & $42{,}54$ \\
+BCE + Dice & $71{,}37$ & $74{,}03$ & $30{,}49$ & $42{,}39$ \\
+BCE + distância ao contorno & $71{,}37$ & $74{,}02$ & $30{,}86$ & $42{,}49$ \\
+BCE + Dice de contorno & $71{,}36$ & $74{,}01$ & $29{,}87$ & $42{,}43$ \\
+BCE + Edge & $71{,}34$ & $74{,}07$ & $28{,}93$ & $42{,}13$ \\
+BCE, dez bandas & $71{,}37$ & $74{,}02$ & $30{,}94$ & $42{,}50$ \\
+\midrule
+Pré-treino sintético: 12 combinações de entrada, otimizador e taxa & $71{,}38$--$71{,}41$ & $74{,}12$--$74{,}18$ & $30{,}38$--$31{,}76$ & $42{,}87$--$43{,}26$ \\
+\bottomrule
+\end{tabularx}
+\legend{Fonte: elaborado pelo autor a partir dos relatórios experimentais. Escala 0--100; 482 patches da partição 4 com máscaras HRNet. Cada triagem partiu dos pesos originais e treinou três épocas sobre máscaras HRNet das partições 1--3 (perdas, textura e bandas, com RGB salvo indicação) ou sobre máscaras sintéticas (última linha, faixa entre o menor e o maior valor). Não houve avaliação no teste.}
+\end{table}

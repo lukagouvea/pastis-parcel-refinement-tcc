@@ -1,0 +1,28 @@
+# Dependências que, nos experimentos, eram carregadas de pastas locais via sys.path
+# (.promptmoe-deps, .promptmoe-dense-deps, .samrefiner-deps, .test-deps) e de
+# requirements_ap_ar.txt. Versões lidas dos *.dist-info originais.
+
+# .promptmoe-deps / requirements_ap_ar.txt
+opencv-python-headless==5.0.0.93
+scikit-image==0.26.0
+imageio==2.38.1
+lazy_loader==0.6
+tifffile==2026.3.3
+
+# .promptmoe-dense-deps
+accelerate==1.11.0
+diffusers==0.35.1
+hf_xet==1.7.0
+huggingface_hub==0.36.0
+importlib_metadata==9.0.1
+regex==2026.9.29
+safetensors==0.6.2
+tokenizers==0.22.1
+transformers==4.57.1
+zipp==4.1.1
+
+# .test-deps
+iniconfig==2.3.0
+pluggy==1.6.0
+pyarrow==25.0.1
+pytest==9.1.1

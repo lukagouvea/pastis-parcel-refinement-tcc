@@ -1,0 +1,7 @@
+{
+  "manifest_sha256": "21bec7a41de01b5f440fa2e73ee0f6293db4ea7b8306557d9beba1fcb1bb6733",
+  "source_cache": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/hrnet_median_oof_20261031/inputs",
+  "shared_cache": true,
+  "contains_only_images_and_targets": true,
+  "producer_predictions_used": false
+}

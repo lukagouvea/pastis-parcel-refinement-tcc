@@ -1,0 +1,28 @@
+[
+  {
+    "name": "bce",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_tanimoto_pilot_20261101/code/scripts/run_segrefiner_texture_pilot.py",
+      "trial",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_tanimoto_pilot_20261101",
+      "--candidate",
+      "bce"
+    ]
+  },
+  {
+    "name": "bce_tanimoto",
+    "command": [
+      "/opt/venv/bin/python",
+      "-u",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_tanimoto_pilot_20261101/code/scripts/run_segrefiner_texture_pilot.py",
+      "trial",
+      "--root",
+      "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_tanimoto_pilot_20261101",
+      "--candidate",
+      "bce_tanimoto"
+    ]
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "valid": true,
+  "validation_patch_id": 10002,
+  "shape": [
+    1,
+    1,
+    128,
+    128
+  ],
+  "checkpoint_sha256": "27f31032b169bc92c1dfef82b7eccc903dde79146e1ff76d75e8eb4a1d2e100d",
+  "source_sha256": "d2c89fa4387c7c231ff14e3cf6a3c832a1580586a215c4083fa63709e90c8235",
+  "test_fold_not_used": true
+}

@@ -1,0 +1,102 @@
+{
+  "campaign": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/cascade_synthetic_counts_20261104",
+  "prepared_at": "2026-11-05T02:01:51.838235+00:00",
+  "cpu_tests_passed": 161,
+  "independent_review": "No blocking findings after NaN certificate gate correction; actual updates and AMP skips reported",
+  "synthetic_counts": [
+    1,
+    4,
+    8,
+    16
+  ],
+  "inputs": [
+    "rgb",
+    "10bands"
+  ],
+  "include_oof_control": true,
+  "candidates": [
+    {
+      "name": "rgb_synthetic_1",
+      "input": "rgb",
+      "loss": "bce",
+      "coarses_per_patch": 1,
+      "coarse_source": "synthetic"
+    },
+    {
+      "name": "10bands_synthetic_1",
+      "input": "10bands",
+      "loss": "bce",
+      "coarses_per_patch": 1,
+      "coarse_source": "synthetic"
+    },
+    {
+      "name": "rgb_synthetic_4",
+      "input": "rgb",
+      "loss": "bce",
+      "coarses_per_patch": 4,
+      "coarse_source": "synthetic"
+    },
+    {
+      "name": "10bands_synthetic_4",
+      "input": "10bands",
+      "loss": "bce",
+      "coarses_per_patch": 4,
+      "coarse_source": "synthetic"
+    },
+    {
+      "name": "rgb_synthetic_8",
+      "input": "rgb",
+      "loss": "bce",
+      "coarses_per_patch": 8,
+      "coarse_source": "synthetic"
+    },
+    {
+      "name": "10bands_synthetic_8",
+      "input": "10bands",
+      "loss": "bce",
+      "coarses_per_patch": 8,
+      "coarse_source": "synthetic"
+    },
+    {
+      "name": "rgb_synthetic_16",
+      "input": "rgb",
+      "loss": "bce",
+      "coarses_per_patch": 16,
+      "coarse_source": "synthetic"
+    },
+    {
+      "name": "10bands_synthetic_16",
+      "input": "10bands",
+      "loss": "bce",
+      "coarses_per_patch": 16,
+      "coarse_source": "synthetic"
+    },
+    {
+      "name": "rgb_oof_control",
+      "input": "rgb",
+      "loss": "bce",
+      "coarses_per_patch": 0,
+      "coarse_source": "oof"
+    },
+    {
+      "name": "10bands_oof_control",
+      "input": "10bands",
+      "loss": "bce",
+      "coarses_per_patch": 0,
+      "coarse_source": "oof"
+    }
+  ],
+  "epochs": 3,
+  "exposures_per_patch_per_epoch": 16,
+  "training_samples_per_epoch": 23280,
+  "batches_per_epoch": 5820,
+  "validation_patches": 482,
+  "gpu_preflight_status": "queued_after_segrefiner",
+  "test_evaluated": false,
+  "generation_matches_segrefiner": true,
+  "production_results_pending": true,
+  "estimated_execution_hours_after_gpu_release": [
+    8,
+    10
+  ]
+}

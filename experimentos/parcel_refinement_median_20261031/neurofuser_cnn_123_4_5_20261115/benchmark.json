@@ -1,0 +1,169 @@
+{
+  "valid": true,
+  "parameters": 1623853,
+  "peak_memory_gib": 0.8512539863586426,
+  "head_update_l1": 1.354944109916687,
+  "measurements": [
+    {
+      "iou": 0.4663820839561219,
+      "precision": 0.5496808867987907,
+      "recall": 0.7547583662173936,
+      "gtc": 0.6603412763386147,
+      "ap": 1.9331889885555213e-05,
+      "ar": 0.0010245901639344263,
+      "patches": 16,
+      "valid_pixels": 226943,
+      "tp": 73638,
+      "fp": 60327,
+      "fn": 23927,
+      "gtc_weighted": 88462.61908470253,
+      "prediction_area": 133965.0,
+      "target_objects4": 883,
+      "ap_sum": 0.0003093102381688834,
+      "ar_sum": 0.01639344262295082,
+      "predicted_objects8": 1219,
+      "target_objects8": 791,
+      "loss": 0.9680133385780928,
+      "seconds": 1.363404730000184,
+      "confusion_matrix_3class": [
+        [
+          41693,
+          23355,
+          4543
+        ],
+        [
+          16061,
+          73638,
+          7866
+        ],
+        [
+          15051,
+          36972,
+          7764
+        ]
+      ]
+    },
+    {
+      "iou": 0.5851156800515156,
+      "precision": 0.6198066388712944,
+      "recall": 0.9126941013683185,
+      "gtc": 0.6369379039855816,
+      "ap": 0.005842870771520808,
+      "ar": 0.014909226869975221,
+      "patches": 16,
+      "valid_pixels": 226943,
+      "tp": 89047,
+      "fp": 54622,
+      "fn": 8518,
+      "gtc_weighted": 91508.23172770452,
+      "prediction_area": 143669.0,
+      "target_objects4": 883,
+      "ap_sum": 0.09348593234433293,
+      "ar_sum": 0.23854762991960354,
+      "predicted_objects8": 435,
+      "target_objects8": 791,
+      "loss": 0.7742477265380293,
+      "seconds": 0.2811631919903448,
+      "confusion_matrix_3class": [
+        [
+          49837,
+          14046,
+          5708
+        ],
+        [
+          4263,
+          89047,
+          4255
+        ],
+        [
+          8522,
+          40576,
+          10689
+        ]
+      ]
+    }
+  ],
+  "train_evaluation": {
+    "iou": 0.4520874843612437,
+    "precision": 0.4520874843612437,
+    "recall": 1.0,
+    "gtc": 0.6653672407132729,
+    "ap": 0.0025,
+    "ar": 0.0025,
+    "patches": 16,
+    "valid_pixels": 226943,
+    "tp": 97565,
+    "fp": 118245,
+    "fn": 0,
+    "gtc_weighted": 143592.90421833142,
+    "prediction_area": 215810.0,
+    "target_objects4": 883,
+    "ap_sum": 0.04,
+    "ar_sum": 0.04,
+    "predicted_objects8": 82,
+    "target_objects8": 791,
+    "loss": 1.0748724653371196,
+    "seconds": 0.1933518500009086,
+    "confusion_matrix_3class": [
+      [
+        11133,
+        58458,
+        0
+      ],
+      [
+        0,
+        97565,
+        0
+      ],
+      [
+        0,
+        59787,
+        0
+      ]
+    ]
+  },
+  "validation": {
+    "iou": 0.39873960755377474,
+    "precision": 0.39873960755377474,
+    "recall": 1.0,
+    "gtc": 0.671689170295558,
+    "ap": 0.002726449275362319,
+    "ar": 0.003858695652173913,
+    "patches": 16,
+    "valid_pixels": 233102,
+    "tp": 92947,
+    "fp": 140155,
+    "fn": 0,
+    "gtc_weighted": 156572.08897423514,
+    "prediction_area": 233102.0,
+    "target_objects4": 924,
+    "ap_sum": 0.043623188405797104,
+    "ar_sum": 0.06173913043478261,
+    "predicted_objects8": 67,
+    "target_objects8": 768,
+    "loss": 1.0885528458483062,
+    "seconds": 0.19001938799920026,
+    "confusion_matrix_3class": [
+      [
+        0,
+        75011,
+        0
+      ],
+      [
+        0,
+        92947,
+        0
+      ],
+      [
+        0,
+        65144,
+        0
+      ]
+    ]
+  },
+  "estimated_epoch_seconds": 48.87554569455551,
+  "estimated_training_seconds": 4887.554569455551,
+  "source_sha256": "d2c89fa4387c7c231ff14e3cf6a3c832a1580586a215c4083fa63709e90c8235",
+  "production_weights_reused": false,
+  "created_at": "2026-11-15T18:08:32.718592+00:00"
+}

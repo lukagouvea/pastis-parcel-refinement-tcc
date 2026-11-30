@@ -1,0 +1,257 @@
+[
+  {
+    "id": 20214,
+    "fold": 1,
+    "split": 2,
+    "epoch": 2,
+    "checkpoint_sha256": "1a4e060a2ec5a88eb96ab90c3eeac9aebff1b80c99f1c328f33cfe5191adc40f",
+    "coverage": 0.6452293453110113,
+    "eligible": 448,
+    "metrics": {
+      "hrnet_before": {
+        "iou": 0.8207496413199427
+      },
+      "hrnet_after": {
+        "iou": 0.8164874551971326
+      },
+      "unet2d_before": {
+        "iou": 0.8180599016540009
+      },
+      "unet2d_after": {
+        "iou": 0.8149405772495756
+      }
+    },
+    "transitions": {
+      "hrnet": {
+        "valid_pixels": 14694,
+        "changed_valid_pixels": 357,
+        "fixed_errors": 154,
+        "introduced_errors": 203,
+        "net_errors_removed": -49,
+        "harmful_edit_fraction": 0.5686274509803921,
+        "original_errors": 1999,
+        "remaining_errors": 2048
+      },
+      "unet2d": {
+        "valid_pixels": 14694,
+        "changed_valid_pixels": 336,
+        "fixed_errors": 150,
+        "introduced_errors": 186,
+        "net_errors_removed": -36,
+        "harmful_edit_fraction": 0.5535714285714286,
+        "original_errors": 2035,
+        "remaining_errors": 2071
+      }
+    },
+    "roi": [
+      80,
+      79,
+      48,
+      48
+    ]
+  },
+  {
+    "id": 30497,
+    "fold": 2,
+    "split": 3,
+    "epoch": 2,
+    "checkpoint_sha256": "c3588d6f73b47a9724692f65296afe250ae45dff6647481c07198f941cacb3fa",
+    "coverage": 0.3464189965530448,
+    "eligible": 446,
+    "metrics": {
+      "hrnet_before": {
+        "iou": 0.7988924050632912
+      },
+      "hrnet_after": {
+        "iou": 0.8060152768936982
+      },
+      "unet2d_before": {
+        "iou": 0.795523098904588
+      },
+      "unet2d_after": {
+        "iou": 0.8100980865090851
+      }
+    },
+    "transitions": {
+      "hrnet": {
+        "valid_pixels": 15666,
+        "changed_valid_pixels": 256,
+        "fixed_errors": 154,
+        "introduced_errors": 102,
+        "net_errors_removed": 52,
+        "harmful_edit_fraction": 0.3984375,
+        "original_errors": 1271,
+        "remaining_errors": 1219
+      },
+      "unet2d": {
+        "valid_pixels": 15666,
+        "changed_valid_pixels": 287,
+        "fixed_errors": 197,
+        "introduced_errors": 90,
+        "net_errors_removed": 107,
+        "harmful_edit_fraction": 0.313588850174216,
+        "original_errors": 1288,
+        "remaining_errors": 1181
+      }
+    },
+    "roi": [
+      80,
+      80,
+      48,
+      48
+    ]
+  },
+  {
+    "id": 10146,
+    "fold": 3,
+    "split": 4,
+    "epoch": 3,
+    "checkpoint_sha256": "35255ed21ba2662831aa9ec84ec1645c0e693b0f57062c635d820f3ee0871063",
+    "coverage": 0.5275584686429317,
+    "eligible": 430,
+    "metrics": {
+      "hrnet_before": {
+        "iou": 0.7314885013899419
+      },
+      "hrnet_after": {
+        "iou": 0.7365139949109415
+      },
+      "unet2d_before": {
+        "iou": 0.7545520757465404
+      },
+      "unet2d_after": {
+        "iou": 0.7515543397164884
+      }
+    },
+    "transitions": {
+      "hrnet": {
+        "valid_pixels": 13426,
+        "changed_valid_pixels": 382,
+        "fixed_errors": 218,
+        "introduced_errors": 164,
+        "net_errors_removed": 54,
+        "harmful_edit_fraction": 0.4293193717277487,
+        "original_errors": 2125,
+        "remaining_errors": 2071
+      },
+      "unet2d": {
+        "valid_pixels": 13426,
+        "changed_valid_pixels": 534,
+        "fixed_errors": 279,
+        "introduced_errors": 255,
+        "net_errors_removed": 24,
+        "harmful_edit_fraction": 0.47752808988764045,
+        "original_errors": 2022,
+        "remaining_errors": 1998
+      }
+    },
+    "roi": [
+      9,
+      45,
+      48,
+      48
+    ]
+  },
+  {
+    "id": 20365,
+    "fold": 4,
+    "split": 5,
+    "epoch": 2,
+    "checkpoint_sha256": "9707cbfa05107e443bae4161a93168c995c38857c28861ec3f8e5ba06395eab9",
+    "coverage": 0.22814614343707712,
+    "eligible": 433,
+    "metrics": {
+      "hrnet_before": {
+        "iou": 0.45656565656565656
+      },
+      "hrnet_after": {
+        "iou": 0.44501466275659823
+      },
+      "unet2d_before": {
+        "iou": 0.40919158361018826
+      },
+      "unet2d_after": {
+        "iou": 0.4243487899501201
+      }
+    },
+    "transitions": {
+      "hrnet": {
+        "valid_pixels": 14780,
+        "changed_valid_pixels": 988,
+        "fixed_errors": 594,
+        "introduced_errors": 394,
+        "net_errors_removed": 200,
+        "harmful_edit_fraction": 0.39878542510121456,
+        "original_errors": 3228,
+        "remaining_errors": 3028
+      },
+      "unet2d": {
+        "valid_pixels": 14780,
+        "changed_valid_pixels": 703,
+        "fixed_errors": 394,
+        "introduced_errors": 309,
+        "net_errors_removed": 85,
+        "harmful_edit_fraction": 0.4395448079658606,
+        "original_errors": 3201,
+        "remaining_errors": 3116
+      }
+    },
+    "roi": [
+      56,
+      24,
+      48,
+      48
+    ]
+  },
+  {
+    "id": 30442,
+    "fold": 5,
+    "split": 1,
+    "epoch": 2,
+    "checkpoint_sha256": "27f31032b169bc92c1dfef82b7eccc903dde79146e1ff76d75e8eb4a1d2e100d",
+    "coverage": 0.35199847976182935,
+    "eligible": 440,
+    "metrics": {
+      "hrnet_before": {
+        "iou": 0.714197720973206
+      },
+      "hrnet_after": {
+        "iou": 0.7091364989813509
+      },
+      "unet2d_before": {
+        "iou": 0.6332136725456532
+      },
+      "unet2d_after": {
+        "iou": 0.6526615068709525
+      }
+    },
+    "transitions": {
+      "hrnet": {
+        "valid_pixels": 15787,
+        "changed_valid_pixels": 384,
+        "fixed_errors": 192,
+        "introduced_errors": 192,
+        "net_errors_removed": 0,
+        "harmful_edit_fraction": 0.5,
+        "original_errors": 1856,
+        "remaining_errors": 1856
+      },
+      "unet2d": {
+        "valid_pixels": 15787,
+        "changed_valid_pixels": 413,
+        "fixed_errors": 282,
+        "introduced_errors": 131,
+        "net_errors_removed": 151,
+        "harmful_edit_fraction": 0.3171912832929782,
+        "original_errors": 2350,
+        "remaining_errors": 2199
+      }
+    },
+    "roi": [
+      0,
+      0,
+      48,
+      48
+    ]
+  }
+]

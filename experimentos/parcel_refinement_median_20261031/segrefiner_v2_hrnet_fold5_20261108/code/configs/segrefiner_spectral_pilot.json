@@ -1,0 +1,10 @@
+{
+  "source_training_run": "/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/segrefiner_median_split123_4_5_20261031",
+  "channel_preflight": "/workspace/pastis-parcel-refinement/reports/segrefiner_spectral_gpu_preflight_20261102.json",
+  "loss_candidates": [
+    {"name": "rgb", "image_channels": 3, "texture_weight": 0.0, "tanimoto_weight": 0.0},
+    {"name": "ten_bands", "image_channels": 10, "texture_weight": 0.0, "tanimoto_weight": 0.0}
+  ],
+  "epochs_per_candidate": 3,
+  "validation_subset_size": 64
+}
