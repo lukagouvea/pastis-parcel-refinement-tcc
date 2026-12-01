@@ -24,4 +24,4 @@ grep -v '^#' "$HERE/upstreams.tsv" | while IFS=$'\t' read -r name url commit des
     fi
 done
 
-echo "Concluído. Pesos pré-treinados: ver README.md, seção 3."
+echo "Concluído. Pesos pré-treinados: ver reproducao/README.md, seção 3."

@@ -34,4 +34,4 @@ while read -r hash path; do
     if echo "$hash  $file" | sha256sum --check --status; then echo "ok: $file"
     else echo "SHA256 DIFERENTE: $file"; missing=1; fi
 done < "$REPO/reproducao/pesos.sha256"
-[ "$missing" = 0 ] && echo "Layout pronto." || echo "Complete os itens acima (ver README, seção 3)."
+[ "$missing" = 0 ] && echo "Layout pronto." || echo "Complete os itens acima (ver reproducao/README.md, seção 3)."

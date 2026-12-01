@@ -1,188 +1,76 @@
 # Refinamento de máscaras de parcelas agrícolas no PASTIS
 
-Código e registros experimentais do Trabalho de Conclusão de Curso
-**"Avaliação de refinadores de máscaras de segmentação agrícola no conjunto PASTIS"**
-(Luka Emanuell Freitas de Souza Gouvêa, Universidade Federal de Viçosa, 2026).
+**Quando refinar uma máscara melhora a separação entre parcelas vizinhas?**
 
-O trabalho avalia três refinadores externos de máscaras (**CascadePSP**,
-**SegRefiner** e **SAMRefiner++ com HyperFree**) aplicados às máscaras iniciais
-de interiores de parcelas produzidas por **HRNet + OCR** e **U-Net 2D**
-(Experimento I) e por uma **NeuroFuser CNN** não vista no ajuste (Experimento II),
-sobre a mediana temporal de dez bandas Sentinel-2 do PASTIS.
+Código, configurações e resultados do TCC *Avaliação de refinadores de máscaras de segmentação agrícola no conjunto PASTIS*, de **Luka Emanuell Freitas de Souza Gouvêa** (Universidade Federal de Viçosa, 2026).
 
-## Estrutura
+[Resultados](#resultados) · [Protocolo](#protocolo-experimental) · [Dados e código](#dados-e-código) · [Reprodução](#reprodução) · [Citação](#citação)
 
-| Pasta | Conteúdo |
-|---|---|
-| `parcel_hrnet/`, `parcel_unet2d/`, `parcel_neurofixer/`, `parcel_cascade/`, `parcel_segrefiner/`, `parcel_samrefiner/`, `parcel_mixed/`, `parcel_utae/` | Implementação atual de produtores, refinadores e avaliação |
-| `neurofixer/` | Cópia do [NeuroFixer](https://github.com/serdarch/NeuroFixer) (licença própria em `neurofixer/LICENSE`) |
-| `scripts/`, `configs/`, `tests/` | Scripts de execução, configurações e testes |
-| `experimentos/parcel_refinement_median_20261031/` | **Cópias congeladas do código (`code/`) e metadados de cada campanha usada no TCC** (ver abaixo) |
-| `analise_tcc/` | Scripts que geram tabelas, estatísticas e figuras do texto, e as tabelas resultantes (`tabelas/parcelas/`) |
-| `reports/` | Relatórios intermediários das campanhas |
-| `docs/historico/` | Diários de cada experimento, na ordem em que foram feitos (inclui variantes descartadas) |
-| `docker/` | Ambiente com versões fixadas |
-| `reproducao/` | Preparação do layout de dados e conferência dos pesos (SHA256) |
-| `third_party/` | Upstreams externos fixados por commit, com patches |
+[![Comparação visual em três patches do PASTIS. Da esquerda para a direita, imagem RGB mediana, máscara de referência, máscara inicial da HRNet e saídas de CascadePSP, SegRefiner e SAMRefiner++ HyperFree-B.](docs/figuras/refinamento-hrnet.png)](analise_tcc/figuras/complementares/qualitativo_hrnet.pdf)
 
-O código de `parcel_*/` evoluiu durante o trabalho. **Para reproduzir um resultado
-do TCC, use a cópia congelada em `experimentos/.../<campanha>/code/`**, que é
-exatamente o código executado naquela campanha.
+*Exemplos sobre máscaras iniciais da HRNet. Nas saídas dos refinadores, azul marca pixels corrigidos e vermelho marca novos erros. Consulte também a [comparação sobre NeuroFuser CNN](analise_tcc/figuras/complementares/qualitativo_neurofuser_cnn.pdf).*
 
-## Campanhas usadas no TCC
+## Resultados
 
-Pasta-base: `experimentos/parcel_refinement_median_20261031/`.
+- **CascadePSP** melhorou a Boundary IoU, a AP₅₀ e a AR₅₀ nas três origens. A contagem de pares de parcelas fundidas caiu de **27,3% a 38,9%**, conforme o produtor.
+- **SegRefiner** aumentou a AR₅₀ de **0,45 a 1,21 p.p.** e reduziu a Boundary IoU e a AP₅₀ nas três origens. O protocolo de seleção reteve os pesos do pré-treino nos cinco folds.
+- **SAMRefiner++ HyperFree-B (LoRA)** melhorou a seleção de máscaras candidatas. Em relação ao HyperFree-B congelado, a AP₅₀ subiu de **7,17 a 9,00 p.p.** Em relação às máscaras iniciais, a IoU caiu de **2,16 a 2,34 p.p.** e a contagem de pares fundidos aumentou nas três origens.
 
-| Etapa | Campanha | Ponto de entrada |
-|---|---|---|
-| Produtor HRNet + OCR (máscaras OOF) | `hrnet_median_oof_20261031` | `code/scripts/run_hrnet.py` |
-| Produtor U-Net 2D (máscaras OOF) | `unet2d_median_oof_20261108` | `code/scripts/run_unet2d.py` |
-| Produtor NeuroFuser CNN (Exp. II) | `neurofuser_cnn_123_4_5_20261115` (fold 1), `neurofuser_cnn_cross_validation_20261115` (folds 2–5) | `code/scripts/run_neurofuser_cnn.py`, `code/scripts/run_neurofuser_cv.py` |
-| CascadePSP | `cascade_mixed_losses_20261111` (fold 1), `cascade_cross_validation_80_20_20261112` (folds 2–5) | fold 1: código de `cascade_hrnet_unet_oof80_strong20_20261110` (ver `experimentos/README.md`); folds 2–5: `code/scripts/run_cascade_cross_validation.py` |
-| SegRefiner | `segrefiner_cross_validation_80_20_20261124` | `launch.sh {prepare\|verify\|run}` |
-| SAMRefiner++ HyperFree-B (resultado principal) | `hyperfree_base_lora_cross_validation_20261129` | `launch.sh` |
-| SAMRefiner++ HyperFree-H (ablação LoRA Base × Huge) | `hyperfree_lora_cross_validation_20261128` | `launch.sh` |
-| Ablações do CascadePSP (fold 1) | `cascade_mixed_losses_20261111`, `cascade_preservation_unet_oof80_20261110`, `cascade_synthetic_real100_edge_20261112`, `cascade_upstream_oof80_edge_20261112` | ver `README.md` de cada campanha |
-| Triagens curtas do SegRefiner | `segrefiner_texture_pilot_20261101`, `segrefiner_tanimoto_pilot_20261101`, `segrefiner_delineation_pilot_20261101` | ver `docs/historico/SEGREFINER_*_PILOT.md` |
+### Ganho médio sobre as máscaras iniciais
 
-As demais pastas em `experimentos/` são campanhas anteriores cujo código é
-importado pelas campanhas acima (cada `code/` congelado pode carregar o `code/`
-de outra campanha). Elas estão no repositório para que essa cadeia funcione.
-A correspondência exata entre campanhas, folds e tabelas do texto está em
-[`analise_tcc/tabelas/parcelas/fontes.json`](analise_tcc/tabelas/parcelas/fontes.json).
+Valores em pontos percentuais (p.p.), com média dos cinco folds. Valores positivos indicam melhora. Na GTC (*Global Total Error*), o ganho mede a redução do erro.
+
+| Produtor | Refinador | IoU | Boundary IoU | GTC | AP₅₀ | AR₅₀ |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| HRNet + OCR | CascadePSP | −0,15 | +0,65 | +1,08 | +0,79 | +1,26 |
+| HRNet + OCR | SegRefiner | +0,02 | −0,08 | +0,17 | −2,96 | +0,45 |
+| HRNet + OCR | SAMRefiner++ HyperFree-B | −2,34 | −1,52 | −4,52 | −14,00 | −11,85 |
+| U-Net 2D | CascadePSP | +0,13 | +0,80 | +1,96 | +2,60 | +3,23 |
+| U-Net 2D | SegRefiner | +0,05 | −0,10 | +0,37 | −2,03 | +0,92 |
+| U-Net 2D | SAMRefiner++ HyperFree-B | −2,21 | −1,53 | −4,46 | −13,06 | −10,85 |
+| NeuroFuser CNN | CascadePSP | +0,01 | +0,85 | +2,17 | +3,02 | +3,88 |
+| NeuroFuser CNN | SegRefiner | +0,08 | −0,12 | +0,40 | −1,95 | +1,21 |
+| NeuroFuser CNN | SAMRefiner++ HyperFree-B | −2,16 | −1,50 | −4,86 | −13,28 | −11,01 |
+
+[![Ganhos de CascadePSP e SegRefiner por produtor e métrica, com média dos cinco folds, intervalos de confiança de 95% e valores individuais por fold.](docs/figuras/ganhos-por-metrica.png)](analise_tcc/figuras/complementares/ganhos_forest.pdf)
+
+*O gráfico apresenta CascadePSP e SegRefiner. O CSV de comparações inclui os três refinadores e seus intervalos de confiança.* [Comparações pareadas (CSV)](analise_tcc/tabelas/parcelas/comparacoes.csv) · [Ganhos por faixa de IoU inicial (PDF)](analise_tcc/figuras/complementares/ganhos_faixas_completo.pdf) · [Análise de fusões (PDF)](analise_tcc/figuras/complementares/analise_fusoes_completa.pdf)
+
+## Protocolo experimental
+
+Os produtores recebem a mediana temporal de dez bandas Sentinel-2 do PASTIS. Cada refinador recebe a mesma imagem e a máscara inicial de interiores de parcelas. As margens derivadas das anotações de instância separam parcelas vizinhas nas máscaras de referência.
+
+| Experimento | Pergunta | Origem das máscaras iniciais |
+| --- | --- | --- |
+| **I · Avaliação dos refinadores** | Quanto o refinamento altera a máscara inicial? | HRNet + OCR e U-Net 2D, com predições fora da amostra para o ajuste dos refinadores |
+| **II · Transferência entre produtores** | Como os refinadores se saem sobre as máscaras de outro produtor? | NeuroFuser CNN, reservada para teste nos mesmos patches do PASTIS |
+
+A avaliação cobre **2.433 patches em cinco folds**. A Boundary IoU usa uma faixa de até dois pixels de cada lado do contorno. AP₅₀ e AR₅₀ usam um limiar de IoU de 50% na correspondência entre componentes. Os IC95% individuais foram estimados em **10.000 réplicas de bootstrap pareado**, com **94 blocos espaciais de 25 km**, estratificação por área e modelos fixos em cada fold.
+
+## Dados e código
+
+| Para consultar | Arquivos |
+| --- | --- |
+| Métricas por patch e por fold | [Estatísticas por patch (CSV, 13 MB)](analise_tcc/tabelas/parcelas/por_patch.csv) · [Métricas por fold (CSV)](analise_tcc/tabelas/parcelas/metricas_por_fold.csv) |
+| Ablações, análise de fusões e sensibilidade ao tamanho dos blocos | [Tabelas e dados](analise_tcc/tabelas/parcelas/) · [Figuras (PDF)](analise_tcc/figuras/complementares/) |
+| Código exato de cada execução | [Índice das campanhas](experimentos/README.md) · [Correspondência entre campanhas e tabelas](analise_tcc/tabelas/parcelas/fontes.json) |
+| Implementação dos modelos | [HRNet + OCR](parcel_hrnet/) · [U-Net 2D](parcel_unet2d/) · [NeuroFuser CNN](parcel_neurofixer/) · [CascadePSP](parcel_cascade/) · [SegRefiner](parcel_segrefiner/) · [SAMRefiner++](parcel_samrefiner/) |
+| Scripts de análise e histórico de desenvolvimento | [Guia de análise](analise_tcc/README.md) · [Diários experimentais](docs/historico/) |
 
 ## Reprodução
 
-### 1. Requisitos
-
-- GPU NVIDIA (experimentos numa RTX 5060, Blackwell sm_120, driver 580),
-  Docker e NVIDIA Container Toolkit.
-- Espaço: ~30 GB para o PASTIS, ~7 GB para pesos; as campanhas completas geram
-  ~150 GB de saídas.
-
-### 2. Ambiente
-
-A imagem segue [dconsorte/pytorch-tensorflow-gpu](https://github.com/dconsorte/pytorch-tensorflow-gpu)
-(Ubuntu 24.04, CUDA 12.8, Python 3.11, PyTorch nightly cu128, necessário para
-Blackwell), com as versões fixadas a partir da imagem usada nos experimentos:
-
-| Componente | Versão |
-|---|---|
-| Python | 3.11.15 |
-| CUDA / cuDNN | 12.8 / 9.8 |
-| torch / torchvision | 2.12.0.dev20260407+cu128 / 0.27.0.dev20260407+cu128 |
-| numpy | 2.4.4 |
-
-Lista completa: [`docker/pip-freeze-original.txt`](docker/pip-freeze-original.txt).
-Os scripts `launch.sh` das campanhas chamam a imagem pelo nome
-`pytorch-tensorflow-gpu:latest`, então construa com essa tag:
+Para recalcular as comparações pareadas em CPU, execute o comando abaixo na raiz do repositório, com Python e NumPy instalados. O sufixo grava os resultados em arquivos separados, como `analise_tcc/tabelas/parcelas/comparacoes_local.csv`.
 
 ```bash
-docker build -t pytorch-tensorflow-gpu:latest -f docker/Dockerfile docker/
+python3 -I analise_tcc/scripts/parcelas/estatistica_pareada.py --sufixo _local
 ```
 
-> **Wheels nightly saem do índice do PyTorch.** Em 2026-11-30 o torch
-> `dev20260407` já não estava disponível; o mais próximo era o do dia seguinte:
-> `--build-arg TORCH_VERSION=2.12.0.dev20260408+cu128`. Os resultados do TCC
-> foram obtidos com `dev20260407`. O TensorFlow da imagem original foi omitido
-> (não é usado).
+O [guia de análise](analise_tcc/README.md) reúne os scripts das demais tabelas e figuras.
 
-### 3. Dados, pesos e layout
+Para repetir o treinamento e a inferência, use o código congelado em `experimentos/<série>/<campanha>/code/`. O guia de reprodução descreve as campanhas, o ambiente Docker com GPU NVIDIA, a preparação dos dados e a verificação dos pesos por SHA256. O PASTIS e os pesos pré-treinados são obtidos nas fontes indicadas no guia. As máscaras intermediárias, os checkpoints treinados e os logs ficam nas saídas locais das campanhas. [Guia de reprodução](reproducao/README.md)
 
-O código usa caminhos absolutos. Os dados ficam em **`/mnt/ssd1tb/pastis`**,
-montado no container no mesmo caminho (crie esse diretório ou um link simbólico
-para ele no host):
+## Citação
 
-```
-/mnt/ssd1tb/pastis/
-├── PASTIS/                                   # dataset oficial
-├── checkpoints/
-│   ├── segrefiner/segrefiner_lr_latest.pth
-│   └── hyperfree/HyperFree-h.pth
-└── experiments/parcel_refinement_median_20261031/   # cópias de experimentos/ (passo 4)
+> GOUVÊA, Luka Emanuell Freitas de Souza. **Avaliação de refinadores de máscaras de segmentação agrícola no conjunto PASTIS**. 2026. Trabalho de Conclusão de Curso, Universidade Federal de Viçosa, Viçosa, MG, 2026.
 
-WORKSPACE/        # montado como /workspace (padrão: ~/Área de trabalho/tcc/algoritmos)
-├── pastis-parcel-refinement/                 # este repositório
-├── CascadePSP/  SAMRefiner/                  # third_party/setup_third_party.sh
-├── sam_vit_h_4b8939.pth  sam_vit_b_01ec64.pth
-```
-
-- **PASTIS**: [VSainteuf/pastis-benchmark](https://github.com/VSainteuf/pastis-benchmark).
-- **Pesos pré-treinados** (baixar das fontes oficiais e conferir o SHA256):
-
-| Arquivo | Destino | Fonte | SHA256 |
-|---|---|---|---|
-| `cascadepsp_pretrained.pth` | `WORKSPACE/CascadePSP/weights/` | [CascadePSP](https://github.com/hkchengrex/CascadePSP) | `fdfe793c9472c1e8209b834e8a63159498ee86a5a8d9bc4b09331a5e6e53276e` |
-| `segrefiner_lr_latest.pth` | `/mnt/ssd1tb/pastis/checkpoints/segrefiner/` | [SegRefiner](https://github.com/MengyuWang826/SegRefiner) | `d5806a41a4bff6f1e313d1a9dcf18d11dab28e3a8e1497871a156214cd8fe07a` |
-| `HyperFree-h.pth` | `/mnt/ssd1tb/pastis/checkpoints/hyperfree/` | [HyperFree](https://github.com/Jingtao-Li-CVer/HyperFree) | `587a70f7e8988f1d5d5f7e029a434cb2ef28186996e907fc0eb1efb4e78fe57c` |
-| `HyperFree-b.pth` | `<campanha hyperfree_base_lora…>/checkpoints/` | [HyperFree](https://github.com/Jingtao-Li-CVer/HyperFree) | `bf207bf0d6a64e5a5e939cffbb850b0c72e29dda894ef9eda8950958688664c3` |
-| `sam_vit_h_4b8939.pth` | `WORKSPACE/` | [segment-anything](https://github.com/facebookresearch/segment-anything#model-checkpoints) | `a7bf3b02f3ebf1267aba913ff637d9a2d5c33d3173bb679e46d9f338c26f262e` |
-| `sam_vit_b_01ec64.pth` | `WORKSPACE/` | [segment-anything](https://github.com/facebookresearch/segment-anything#model-checkpoints) | `ec2df62732614e57411cdcf32a23ffdf28910380d03139ee0f4fcbe91eb8c912` |
-
-### 4. Preparação
-
-```bash
-reproducao/preparar_layout.sh "$WORKSPACE"
-```
-
-O script clona CascadePSP e SAMRefiner nos commits usados (aplicando
-`third_party/patches/`), copia as campanhas de `experimentos/` para
-`/mnt/ssd1tb/pastis/experiments/` sem sobrescrever nada, cria o arquivo de
-trava que o `launch.sh` do SegRefiner espera (`milho_final_20261124/campaign.lock`,
-herdado de outra campanha que dividia a GPU) e confere os SHA256 dos pesos.
-
-### 5. Execução
-
-Ordem: produtores (HRNet, U-Net 2D, NeuroFuser CNN) → CascadePSP → SegRefiner →
-SAMRefiner++ HyperFree → análise. Cada campanha roda a partir da sua pasta em
-`/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/<campanha>`,
-com o ponto de entrada da tabela acima, dentro da imagem `pytorch-tensorflow-gpu`.
-Detalhes de hiperparâmetros e protocolo: `config.json` e `README.md` de cada
-campanha, e os diários em `docs/historico/`.
-
-Testes (CPU, ~1 min; 305 testes passam em 2026-11-30):
-
-```bash
-docker run --rm --network none -v "$WORKSPACE":/workspace \
-  -v /mnt/ssd1tb/pastis:/mnt/ssd1tb/pastis:ro -w /workspace/pastis-parcel-refinement \
-  --entrypoint /opt/venv/bin/python pytorch-tensorflow-gpu:latest -m pytest -q tests
-```
-
-`tests/test_synthetic_edge.py::test_coarses` aparece como erro de coleta: é uma
-função auxiliar com prefixo `test_`, não um teste.
-
-### 6. Tabelas e figuras do TCC
-
-Ver [`analise_tcc/README.md`](analise_tcc/README.md): qual script gera cada
-tabela e figura do texto, ordem de execução e lacunas conhecidas. As tabelas e
-as figuras finais estão versionadas, incluindo `por_patch.csv` com as métricas
-de cada patch, para conferência sem reexecutar as campanhas.
-
-## O que não está no repositório
-
-Por tamanho: o dataset, pesos (`*.pth`), máscaras e predições (`*.npy`, `*.npz`),
-saídas de execução (`runs/`, `logs/`, pastas de avaliação das campanhas) e
-logs do TensorBoard. Os diários em `docs/historico/` citam essas saídas; os
-links para elas não funcionam fora da máquina original.
-
-## Créditos
-
-Este trabalho usa código e pesos dos projetos abaixo, que mantêm suas licenças.
-Ao usar este repositório, cite também os trabalhos originais (referências em
-[`CITATION.cff`](CITATION.cff)).
-
-| Método | Artigo | Código de referência |
-|---|---|---|
-| PASTIS / U-TAE | Sainte Fare Garnot e Landrieu, ICCV 2021 | [VSainteuf/pastis-benchmark](https://github.com/VSainteuf/pastis-benchmark) |
-| HRNet + OCR¹ | Wang et al., TPAMI 2021; Yuan, Chen e Wang, ECCV 2020 | [HRNet/HRNet-Semantic-Segmentation](https://github.com/HRNet/HRNet-Semantic-Segmentation) |
-| NeuroFuser / NeuroFixer | Erişen, 2026 | [serdarch/NeuroFixer](https://github.com/serdarch/NeuroFixer/tree/9462835bb69dae53423b2982de0bc9250c77e238) |
-| CascadePSP | Cheng et al., CVPR 2020 | [hkchengrex/CascadePSP](https://github.com/hkchengrex/CascadePSP) (`481847c` + patch) |
-| SegRefiner | Wang et al., NeurIPS 2023 | [MengyuWang826/SegRefiner](https://github.com/MengyuWang826/SegRefiner) |
-| SAMRefiner | Lin et al., ICLR 2025 | [linyq2117/SAMRefiner](https://github.com/linyq2117/SAMRefiner) (`4bb7f95` + patch) |
-| HyperFree | Li et al., CVPR 2025 | [Jingtao-Li-CVer/HyperFree](https://github.com/Jingtao-Li-CVer/HyperFree) |
-| Segment Anything | Kirillov et al., ICCV 2023 | [facebookresearch/segment-anything](https://github.com/facebookresearch/segment-anything) |
-
-¹ A implementação usada está em
-`experimentos/parcel_refinement_median_20261031/code/architecture.py`.
-
-Código deste repositório: licença [MIT](LICENSE).
+Os metadados do TCC e as referências dos métodos estão em [CITATION.cff](CITATION.cff). O código próprio usa a licença [MIT](LICENSE). Os componentes de terceiros mantêm suas respectivas licenças.

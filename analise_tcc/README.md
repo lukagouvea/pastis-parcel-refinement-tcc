@@ -65,7 +65,7 @@ preservado**:
 
 | Item | Observação |
 |---|---|
-| `tabelas/parcelas/ablacao_cascadepsp.tex`, `ablacao_segrefiner.tex`, `triagem_segrefiner.tex`, `ablacoes_por_patch.csv`, `ablacoes_resumo.csv` | Cabeçalho indica `scripts/parcelas/ablacoes.py`, que não existe mais. Dados de origem: campanhas de ablação listadas no README principal. |
+| `tabelas/parcelas/ablacao_cascadepsp.tex`, `ablacao_segrefiner.tex`, `triagem_segrefiner.tex`, `ablacoes_por_patch.csv`, `ablacoes_resumo.csv` | Cabeçalho indica `scripts/parcelas/ablacoes.py`, que não existe mais. Dados de origem: campanhas de ablação listadas no [guia de reprodução](../reproducao/README.md#campanhas-usadas-no-tcc). |
 | `tabelas/parcelas/correlograma.csv` | Sem gerador identificado. |
 | `figuras/complementares/00_localizacao_pastis`, `03_mascaras_iniciais_parcelas`, `bandas_sentinel2_pastis`, `perdas_bce_edge`, `qualitativo_hrnet`, `qualitativo_neurofuser_cnn` | Geradas com Matplotlib em 27–29/11/2026, sem script salvo. Dados de apoio em `figuras/complementares/dados/`. |
 | `figuras/revisao/*.pdf` | Diagramas da revisão bibliográfica (não dependem dos experimentos). |

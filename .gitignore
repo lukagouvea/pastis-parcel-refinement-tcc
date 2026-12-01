@@ -3,7 +3,7 @@ __pycache__/
 .pytest_cache/
 *.egg-info/
 
-# Pesos, checkpoints e arrays (ver README > Pesos)
+# Pesos, checkpoints e arrays (ver reproducao/README.md)
 *.pth
 *.pt
 *.ckpt
