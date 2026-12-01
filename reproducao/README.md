@@ -62,21 +62,27 @@ docker build -t pytorch-tensorflow-gpu:latest -f docker/Dockerfile docker/
 
 ### 3. Dados, pesos e layout
 
-Execute os comandos a partir da raiz do repositório. Defina `WORKSPACE` como o caminho absoluto da pasta que contém a cópia local e as dependências externas. Dentro dessa pasta, use o nome `pastis-parcel-refinement` para a cópia, pois os scripts esperam esse nome no Docker.
+Execute os comandos a partir da raiz do repositório. Escolha caminhos absolutos no seu computador para a pasta de dados (`PASTIS_ROOT`) e para a pasta que contém a cópia do repositório e as dependências externas (`WORKSPACE`). Por exemplo, se a cópia se chama `pastis-parcel-refinement` e está em `~/projetos`:
 
-O código usa caminhos absolutos. Os dados ficam em **`/mnt/ssd1tb/pastis`**,
-montado no container no mesmo caminho (crie esse diretório ou um link simbólico
-para ele no host):
+```bash
+export PASTIS_ROOT="$HOME/dados/pastis"
+export WORKSPACE="$HOME/projetos"
+```
+
+O Docker monta `PASTIS_ROOT` em `/mnt/ssd1tb/pastis` e `WORKSPACE` em
+`/workspace` dentro do contêiner. Esses destinos preservam os caminhos das
+campanhas originais. Use o nome `pastis-parcel-refinement` para a cópia do
+repositório dentro de `WORKSPACE`.
 
 ```
-/mnt/ssd1tb/pastis/
+PASTIS_ROOT/
 ├── PASTIS/                                   # dataset oficial
 ├── checkpoints/
 │   ├── segrefiner/segrefiner_lr_latest.pth
 │   └── hyperfree/HyperFree-h.pth
 └── experiments/parcel_refinement_median_20261031/   # cópias de experimentos/ (passo 4)
 
-WORKSPACE/        # montado como /workspace (padrão: ~/Área de trabalho/tcc/algoritmos)
+WORKSPACE/
 ├── pastis-parcel-refinement/                 # este repositório
 ├── CascadePSP/  SAMRefiner/                  # third_party/setup_third_party.sh
 ├── sam_vit_h_4b8939.pth  sam_vit_b_01ec64.pth
@@ -88,8 +94,8 @@ WORKSPACE/        # montado como /workspace (padrão: ~/Área de trabalho/tcc/al
 | Arquivo | Destino | Fonte | SHA256 |
 |---|---|---|---|
 | `cascadepsp_pretrained.pth` | `WORKSPACE/CascadePSP/weights/` | [CascadePSP](https://github.com/hkchengrex/CascadePSP) | `fdfe793c9472c1e8209b834e8a63159498ee86a5a8d9bc4b09331a5e6e53276e` |
-| `segrefiner_lr_latest.pth` | `/mnt/ssd1tb/pastis/checkpoints/segrefiner/` | [SegRefiner](https://github.com/MengyuWang826/SegRefiner) | `d5806a41a4bff6f1e313d1a9dcf18d11dab28e3a8e1497871a156214cd8fe07a` |
-| `HyperFree-h.pth` | `/mnt/ssd1tb/pastis/checkpoints/hyperfree/` | [HyperFree](https://github.com/Jingtao-Li-CVer/HyperFree) | `587a70f7e8988f1d5d5f7e029a434cb2ef28186996e907fc0eb1efb4e78fe57c` |
+| `segrefiner_lr_latest.pth` | `$PASTIS_ROOT/checkpoints/segrefiner/` | [SegRefiner](https://github.com/MengyuWang826/SegRefiner) | `d5806a41a4bff6f1e313d1a9dcf18d11dab28e3a8e1497871a156214cd8fe07a` |
+| `HyperFree-h.pth` | `$PASTIS_ROOT/checkpoints/hyperfree/` | [HyperFree](https://github.com/Jingtao-Li-CVer/HyperFree) | `587a70f7e8988f1d5d5f7e029a434cb2ef28186996e907fc0eb1efb4e78fe57c` |
 | `HyperFree-b.pth` | `<campanha hyperfree_base_lora…>/checkpoints/` | [HyperFree](https://github.com/Jingtao-Li-CVer/HyperFree) | `bf207bf0d6a64e5a5e939cffbb850b0c72e29dda894ef9eda8950958688664c3` |
 | `sam_vit_h_4b8939.pth` | `WORKSPACE/` | [segment-anything](https://github.com/facebookresearch/segment-anything#model-checkpoints) | `a7bf3b02f3ebf1267aba913ff637d9a2d5c33d3173bb679e46d9f338c26f262e` |
 | `sam_vit_b_01ec64.pth` | `WORKSPACE/` | [segment-anything](https://github.com/facebookresearch/segment-anything#model-checkpoints) | `ec2df62732614e57411cdcf32a23ffdf28910380d03139ee0f4fcbe91eb8c912` |
@@ -102,16 +108,33 @@ reproducao/preparar_layout.sh "$WORKSPACE"
 
 O script clona CascadePSP e SAMRefiner nos commits usados (aplicando
 `third_party/patches/`), copia as campanhas de `experimentos/` para
-`/mnt/ssd1tb/pastis/experiments/` sem sobrescrever nada, cria o arquivo de
+`$PASTIS_ROOT/experiments/` sem sobrescrever nada, cria o arquivo de
 trava que o `launch.sh` do SegRefiner espera (`milho_final_20261124/campaign.lock`,
 herdado de outra campanha que dividia a GPU) e confere os SHA256 dos pesos.
+Se você já preparou as campanhas com uma versão anterior, atualize os três
+`launch.sh` nas cópias sob `$PASTIS_ROOT/experiments/` com os do repositório.
 
 ### 5. Execução
 
 Ordem: produtores (HRNet, U-Net 2D, NeuroFuser CNN) → CascadePSP → SegRefiner →
-SAMRefiner++ HyperFree → análise. Os pontos de entrada em Python rodam dentro do container. Execute os `launch.sh` no host, pois eles abrem o container. Cada campanha roda a partir da sua pasta em
-`/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/<campanha>`,
-com o ponto de entrada da tabela acima. Nos lançadores do HyperFree, defina `LORA_WORKSPACE="$WORKSPACE"`. Antes do modo `run` do HyperFree-B, execute o modo `prepare` do HyperFree-H para criar o arquivo de trava esperado pelo lançador do Base.
+SAMRefiner++ HyperFree → análise. Para rodar os pontos de entrada em Python,
+monte os dados com permissão de escrita. O exemplo abaixo mostra como abrir
+a ajuda da campanha da HRNet com os caminhos do contêiner:
+
+```bash
+docker run --rm --gpus all --network none \
+  --user "$(id -u):$(id -g)" --env HOME=/tmp \
+  --mount "type=bind,src=$WORKSPACE,dst=/workspace,readonly" \
+  --mount "type=bind,src=$PASTIS_ROOT,dst=/mnt/ssd1tb/pastis" \
+  --workdir /mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/hrnet_median_oof_20261031 \
+  --entrypoint /opt/venv/bin/python pytorch-tensorflow-gpu:latest code/scripts/run_hrnet.py --help
+```
+
+Execute os `launch.sh` do SegRefiner e do HyperFree no host, a partir das
+campanhas copiadas para `$PASTIS_ROOT/experiments/parcel_refinement_median_20261031/`.
+Os lançadores usam as variáveis exportadas na etapa 3. Antes do modo `run`
+do HyperFree-B, execute o modo `prepare` do HyperFree-H para criar o arquivo
+de trava esperado pelo lançador do Base.
 Detalhes de hiperparâmetros e protocolo: `config.json` e `README.md` de cada
 campanha, e os diários em `docs/historico/`.
 
@@ -119,7 +142,8 @@ Testes (CPU, ~1 min; 305 testes passam em 2026-11-30):
 
 ```bash
 docker run --rm --network none -v "$WORKSPACE":/workspace \
-  -v /mnt/ssd1tb/pastis:/mnt/ssd1tb/pastis:ro -w /workspace/pastis-parcel-refinement \
+  --mount "type=bind,src=$PASTIS_ROOT,dst=/mnt/ssd1tb/pastis,readonly" \
+  -w /workspace/pastis-parcel-refinement \
   --entrypoint /opt/venv/bin/python pytorch-tensorflow-gpu:latest -m pytest -q tests
 ```
 

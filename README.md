@@ -67,7 +67,7 @@ python3 -I analise_tcc/scripts/parcelas/estatistica_pareada.py --sufixo _local
 
 O [guia de análise](analise_tcc/README.md) reúne os scripts das demais tabelas e figuras.
 
-Para repetir o treinamento e a inferência, use o código congelado em `experimentos/<série>/<campanha>/code/`. O guia de reprodução descreve as campanhas, o ambiente Docker com GPU NVIDIA, a preparação dos dados e a verificação dos pesos por SHA256. O PASTIS e os pesos pré-treinados são obtidos nas fontes indicadas no guia. As máscaras intermediárias, os checkpoints treinados e os logs ficam nas saídas locais das campanhas. [Guia de reprodução](reproducao/README.md)
+Para repetir o treinamento e a inferência, use o código congelado em `experimentos/<série>/<campanha>/code/`. Defina `PASTIS_ROOT` com a pasta onde você guardou os dados. O guia de reprodução descreve as campanhas, o ambiente Docker com GPU NVIDIA, a preparação dos dados e a verificação dos pesos por SHA256. As máscaras intermediárias, os checkpoints treinados e os logs ficam nas saídas locais das campanhas. [Guia de reprodução](reproducao/README.md)
 
 ## Citação
 

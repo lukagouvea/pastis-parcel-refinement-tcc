@@ -3,13 +3,16 @@
 Esta pasta reproduz a estrutura de `tabelas/` e `figuras/` do texto do TCC.
 Os scripts resolvem os caminhos a partir dela (`Path(__file__).parents[...]`)
 e leem as avaliações das campanhas em
-`/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/` (somente leitura).
+`/mnt/ssd1tb/pastis/experiments/parcel_refinement_median_20261031/` dentro do contêiner.
 As saídas versionadas são exatamente as usadas no texto.
 
-Rodar a partir desta pasta, na imagem do projeto:
+Para os scripts que leem as campanhas, exporte `PASTIS_ROOT` com a pasta de
+dados do seu computador, conforme o [guia de reprodução](../reproducao/README.md).
+Execute a partir de `analise_tcc/`, na imagem do projeto:
 
 ```bash
-docker run --rm -v "$PWD":/a -v /mnt/ssd1tb/pastis:/mnt/ssd1tb/pastis:ro -w /a \
+docker run --rm -v "$PWD":/a -w /a \
+  --mount "type=bind,src=$PASTIS_ROOT,dst=/mnt/ssd1tb/pastis,readonly" \
   --entrypoint /opt/venv/bin/python pytorch-tensorflow-gpu:latest scripts/parcelas/<script>.py
 ```
 

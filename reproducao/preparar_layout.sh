@@ -2,13 +2,12 @@
 # Prepara o layout esperado pelas campanhas do TCC.
 # Uso: reproducao/preparar_layout.sh WORKSPACE
 #   WORKSPACE   pasta montada como /workspace (recebe CascadePSP e SAMRefiner)
-# Os dados ficam em /mnt/ssd1tb/pastis (caminho fixo no código das campanhas).
-# PASTIS_ROOT só deve ser alterado para testar este script.
+# PASTIS_ROOT  pasta de dados no host (padrão: $HOME/pastis)
 set -euo pipefail
 
 REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 WORKSPACE="${1:?informe a pasta WORKSPACE}"
-PASTIS_ROOT="${PASTIS_ROOT:-/mnt/ssd1tb/pastis}"
+PASTIS_ROOT="${PASTIS_ROOT:-$HOME/pastis}"
 CAMPAIGN=experiments/parcel_refinement_median_20261031
 
 echo "== Upstreams (CascadePSP, SAMRefiner)"
